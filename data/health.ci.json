@@ -4,34 +4,34 @@
     "pausedUntil": null,
     "lastError": null,
     "lastFail": null,
-    "lastOk": "2026-11-30"
+    "lastOk": "2026-12-01"
   },
   "steam": {
     "failStreak": 0,
     "pausedUntil": null,
     "lastError": null,
     "lastFail": null,
-    "lastOk": "2026-11-30"
+    "lastOk": "2026-12-01"
   },
   "steam-specials": {
     "failStreak": 0,
     "pausedUntil": null,
     "lastError": null,
     "lastFail": null,
-    "lastOk": "2026-11-30"
+    "lastOk": "2026-12-01"
   },
   "epic": {
     "failStreak": 0,
     "pausedUntil": null,
     "lastError": null,
     "lastFail": null,
-    "lastOk": "2026-11-30"
+    "lastOk": "2026-12-01"
   },
   "gog": {
     "failStreak": 0,
     "pausedUntil": null,
     "lastError": null,
     "lastFail": null,
-    "lastOk": "2026-11-30"
+    "lastOk": "2026-12-01"
   }
 }
