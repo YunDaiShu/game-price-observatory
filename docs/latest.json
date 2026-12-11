@@ -1,44 +1,24 @@
 {
-  "generated_at": "2026-12-10T14:20:03.086Z",
-  "generated_at_bj": "2026-12-10 22:20",
+  "generated_at": "2026-12-11T14:56:25.390Z",
+  "generated_at_bj": "2026-12-11 22:56",
   "timezone_display": "Asia/Shanghai (UTC+8)",
   "region": "CN",
   "counts": {
-    "total": 132,
-    "limited_free": 2,
-    "new_low": 0,
+    "total": 136,
+    "limited_free": 1,
+    "new_low": 2,
     "failed": 0
   },
   "by_source": {
-    "epic": 10,
     "appstore": 8,
-    "gog": 16,
+    "epic": 9,
+    "gog": 21,
     "steam-specials": 10,
     "xbox": 40,
-    "steam": 8,
-    "switch": 40
+    "switch": 40,
+    "steam": 8
   },
   "items": [
-    {
-      "promo_start": "2026-12-03T16:00:00.000Z",
-      "promo_end": "2026-12-10T16:00:00.000Z",
-      "tags": [],
-      "supports_zh": "unknown",
-      "lowest_price": null,
-      "is_new_low": null,
-      "players_online": null,
-      "free_kind": "limited",
-      "currency": "CNY",
-      "source": "epic",
-      "id": "72bd05148adb4e2cacb8b2efaa4c0297",
-      "name": "Strange Antiquities",
-      "price": 0,
-      "initial": 56,
-      "cut": 100,
-      "url": "https://store.epicgames.com/zh-CN/p/strange-antiquities-e37660",
-      "cover": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
-      "name_en": "Strange Antiquities"
-    },
     {
       "promo_start": null,
       "promo_end": null,
@@ -63,6 +43,129 @@
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/13/ad/d913ad35-2380-e383-614b-8642bfe8eeda/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "note": "付费榜曾出现，现价 0（判定为限时免费）",
       "name_en": "旋转音律 Rotaeno"
+    },
+    {
+      "promo_start": "2026-12-10T17:00:00.000Z",
+      "promo_end": "2027-01-07T23:59:00.000Z",
+      "tags": [],
+      "supports_zh": "unknown",
+      "lowest_price": 33.8,
+      "is_new_low": true,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "CNY",
+      "source": "epic",
+      "id": "be5600439b434624802764f704755cde",
+      "name": "《幽灵行者 2》",
+      "price": 33.8,
+      "initial": 169,
+      "cut": 80,
+      "url": "https://store.epicgames.com/zh-CN/p/ghostrunner-2",
+      "cover": "https://cdn1.epicgames.com/offer/708f57aaa04b42ef885be16c8288f0ac/EGS_Ghostrunner2_OneMoreLevel_S1_2560x1440-15845148fae1d0cfd7f3e98c9b3ba6ba",
+      "name_en": "Ghostrunner 2"
+    },
+    {
+      "promo_start": "2026-12-10T16:00:00.000Z",
+      "promo_end": "2027-01-07T16:00:00.000Z",
+      "tags": [],
+      "supports_zh": "unknown",
+      "lowest_price": 59.4,
+      "is_new_low": true,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "CNY",
+      "source": "epic",
+      "id": "944b5b5d646d46bc92bc33edfe983d26",
+      "name": "《LISA: Definitive Edition》",
+      "price": 59.4,
+      "initial": 108,
+      "cut": 45,
+      "url": "https://store.epicgames.com/zh-CN/p/lisa-the-definitive-edition",
+      "cover": "https://cdn2.unrealengine.com/egs-lisathedefinitiveedition-dingalingproductions-bundles-s1-2560x1440-5be18c558828.jpg",
+      "name_en": "LISA: The Definitive Edition"
+    },
+    {
+      "promo_start": null,
+      "promo_end": null,
+      "tags": [
+        "Adventure",
+        "Indie",
+        "Puzzle",
+        "Point&Click",
+        "Logic",
+        "Puzzle Platformer"
+      ],
+      "supports_zh": "unknown",
+      "lowest_price": 1,
+      "is_new_low": false,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "CNY",
+      "source": "gog",
+      "id": "1948839141",
+      "name": "Apocalipsis: Wormwood Edition",
+      "price": 1,
+      "initial": 37,
+      "cut": 97,
+      "url": "https://www.gog.com/en/game/apocalipsis_wormwood_edition",
+      "cover": "https://images.gog-statics.com/0a342a76ed1894f65d74ffbed39e2a8e27a72d34c80c85a2d7701a04a172a43c.png",
+      "name_en": "Apocalipsis: Wormwood Edition"
+    },
+    {
+      "promo_start": null,
+      "promo_end": null,
+      "tags": [
+        "Indie",
+        "Atmospheric",
+        "Exploration",
+        "First-Person",
+        "Dark",
+        "Horror",
+        "Mystery",
+        "Realistic"
+      ],
+      "supports_zh": "unknown",
+      "lowest_price": 1,
+      "is_new_low": null,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "CNY",
+      "source": "gog",
+      "id": "2130069707",
+      "name": "As Long As She Forgot",
+      "price": 1,
+      "initial": 29,
+      "cut": 97,
+      "url": "https://www.gog.com/en/game/as_long_as_she_forgot",
+      "cover": "https://images.gog-statics.com/0969f4c9d8bc1960d8cfde6ad4618ac22cb90919e26efc37fd41ebab5afe5d15.png",
+      "name_en": "As Long As She Forgot"
+    },
+    {
+      "promo_start": null,
+      "promo_end": null,
+      "tags": [
+        "Adventure",
+        "Indie",
+        "Exploration",
+        "Puzzle",
+        "Logic",
+        "Puzzle Platformer"
+      ],
+      "supports_zh": "unknown",
+      "lowest_price": 3,
+      "is_new_low": false,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "CNY",
+      "source": "gog",
+      "id": "1810099340",
+      "name": "SPACE ACCIDENT",
+      "price": 3,
+      "initial": 67,
+      "cut": 96,
+      "url": "https://www.gog.com/en/game/space_accident",
+      "cover": "https://images.gog-statics.com/12543a169e884194c7ae45725c1efd53dd54e727631793fd112af463c3f64d0b.png",
+      "name_en": "SPACE ACCIDENT"
     },
     {
       "promo_start": null,
@@ -152,28 +255,28 @@
       "tags": [
         "Adventure",
         "Indie",
-        "Story Rich",
-        "Exploration",
+        "Atmospheric",
         "Puzzle",
-        "Mystery",
-        "Logic",
-        "Narrative"
+        "Dark",
+        "Horror",
+        "Platformer",
+        "Violent"
       ],
       "supports_zh": "unknown",
-      "lowest_price": 2,
-      "is_new_low": false,
+      "lowest_price": 3,
+      "is_new_low": null,
       "players_online": null,
       "free_kind": null,
       "currency": "CNY",
       "source": "gog",
-      "id": "1170675521",
-      "name": "Alice VR",
-      "price": 2,
-      "initial": 42,
-      "cut": 95,
-      "url": "https://www.gog.com/en/game/alice_vr",
-      "cover": "https://images.gog-statics.com/19a75d19f7bef65cc300e89a11b7061e2e9f13d8bbb2376a1a88f825a6ca6a1f.png",
-      "name_en": "Alice VR"
+      "id": "1922431071",
+      "name": "White Shadows",
+      "price": 3,
+      "initial": 70,
+      "cut": 96,
+      "url": "https://www.gog.com/en/game/white_shadows",
+      "cover": "https://images.gog-statics.com/b15fcd85a172f13f137ab3c46290ca2e9fe86de17c64124b82e2db3e2c344805.png",
+      "name_en": "White Shadows"
     },
     {
       "promo_start": null,
@@ -377,30 +480,146 @@
       "promo_start": null,
       "promo_end": null,
       "tags": [
-        "Strategy",
-        "Exploration",
-        "Simulation",
+        "Indie",
+        "Fantasy",
+        "Role-playing",
+        "Turn-Based",
+        "Dark",
         "Tactical",
-        "Open World",
-        "Management",
-        "Sandbox",
-        "Historical"
+        "Medieval",
+        "Procedural Generation"
       ],
       "supports_zh": "unknown",
       "lowest_price": 5,
+      "is_new_low": null,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "CNY",
+      "source": "gog",
+      "id": "1848744423",
+      "name": "Mordheim: City of the Damned",
+      "price": 5,
+      "initial": 78,
+      "cut": 94,
+      "url": "https://www.gog.com/en/game/mordheim_city_of_the_damned",
+      "cover": "https://images.gog-statics.com/883e6d09daaf73b4ed7fa623273204c4af18d8a408ae31b556920cd6c0459ed0.png",
+      "name_en": "Mordheim: City of the Damned"
+    },
+    {
+      "promo_start": null,
+      "promo_end": null,
+      "tags": [
+        "Adventure",
+        "Indie",
+        "Atmospheric",
+        "Puzzle",
+        "Casual",
+        "Platformer",
+        "Arcade",
+        "Puzzle Platformer"
+      ],
+      "supports_zh": "unknown",
+      "lowest_price": 3,
+      "is_new_low": null,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "CNY",
+      "source": "gog",
+      "id": "1613568205",
+      "name": "Onde",
+      "price": 3,
+      "initial": 47,
+      "cut": 94,
+      "url": "https://www.gog.com/en/game/onde",
+      "cover": "https://images.gog-statics.com/edb847b211fdf1c66fab2cb91267c7ef24aa0928e530477e43680fdfb86ff42c.png",
+      "name_en": "Onde"
+    },
+    {
+      "promo_start": null,
+      "promo_end": null,
+      "tags": [
+        "Adventure",
+        "Indie",
+        "Fantasy",
+        "Strategy",
+        "2D",
+        "Turn-Based",
+        "Tactical",
+        "Roguelike"
+      ],
+      "supports_zh": "unknown",
+      "lowest_price": 5,
+      "is_new_low": null,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "CNY",
+      "source": "gog",
+      "id": "1497661846",
+      "name": "Roguebook",
+      "price": 5,
+      "initial": 80,
+      "cut": 94,
+      "url": "https://www.gog.com/en/game/roguebook",
+      "cover": "https://images.gog-statics.com/a5db61a811a0f10475f8f728071e70fca45d4bf508ec6f9bbf4e0321bfde6a00.png",
+      "name_en": "Roguebook"
+    },
+    {
+      "promo_start": null,
+      "promo_end": null,
+      "tags": [
+        "Adventure",
+        "Indie",
+        "Story Rich",
+        "Exploration",
+        "Puzzle",
+        "Mystery",
+        "Logic",
+        "Narrative"
+      ],
+      "supports_zh": "unknown",
+      "lowest_price": 2,
       "is_new_low": false,
       "players_online": null,
       "free_kind": null,
       "currency": "CNY",
       "source": "gog",
-      "id": "1870324793",
-      "name": "Aircraft Carrier Survival",
-      "price": 5,
-      "initial": 70,
+      "id": "1170675521",
+      "name": "Alice VR",
+      "price": 3,
+      "initial": 42,
       "cut": 93,
-      "url": "https://www.gog.com/en/game/aircraft_carrier_survival",
-      "cover": "https://images.gog-statics.com/6a320099958eeb3477b225563645f5b12bb419182bb8501e009dce908d6d8a43.png",
-      "name_en": "Aircraft Carrier Survival"
+      "url": "https://www.gog.com/en/game/alice_vr",
+      "cover": "https://images.gog-statics.com/19a75d19f7bef65cc300e89a11b7061e2e9f13d8bbb2376a1a88f825a6ca6a1f.png",
+      "name_en": "Alice VR"
+    },
+    {
+      "promo_start": null,
+      "promo_end": null,
+      "tags": [
+        "Strategy",
+        "Classic",
+        "Tactical",
+        "Real-Time",
+        "Isometric",
+        "RTS",
+        "Board Game",
+        "Tabletop"
+      ],
+      "supports_zh": "unknown",
+      "lowest_price": 2,
+      "is_new_low": false,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "CNY",
+      "source": "gog",
+      "id": "1985820356",
+      "name": "Crusade in Europe",
+      "price": 2,
+      "initial": 28,
+      "cut": 93,
+      "url": "https://www.gog.com/en/game/crusade_in_europe",
+      "cover": "https://images.gog-statics.com/9e52338f583effb2e443224400cbca2cf9823d31ba2f1015042c2dab0cc15ea0.png",
+      "name_en": "Crusade in Europe"
     },
     {
       "promo_start": null,
@@ -435,84 +654,47 @@
       "promo_start": null,
       "promo_end": null,
       "tags": [
-        "Action",
-        "Indie",
-        "Story Rich",
-        "Atmospheric",
-        "Role-playing",
-        "2D",
-        "Sci-fi",
-        "Science"
+        "Simulation",
+        "Classic",
+        "War",
+        "Combat",
+        "Military"
       ],
       "supports_zh": "unknown",
-      "lowest_price": 5,
+      "lowest_price": 2,
       "is_new_low": false,
       "players_online": null,
       "free_kind": null,
       "currency": "CNY",
       "source": "gog",
-      "id": "1929434313",
-      "name": "Dex",
-      "price": 5,
-      "initial": 68,
+      "id": "1313679424",
+      "name": "Dogfight: 80 Years of Aerial Warfare",
+      "price": 2,
+      "initial": 28,
       "cut": 93,
-      "url": "https://www.gog.com/en/game/dex",
-      "cover": "https://images.gog-statics.com/e9029c481d84815c77706610f11af8af6bdb64f793124bd02b70a8da2871d90f.png",
-      "name_en": "Dex"
+      "url": "https://www.gog.com/en/game/dogfight_80_years_of_aerial_warfare",
+      "cover": "https://images.gog-statics.com/70411763d7f3b9755f29fa9fdcf7b09366018e77e05efb2232edaf55db41d3a7.png",
+      "name_en": "Dogfight: 80 Years of Aerial Warfare"
     },
     {
       "promo_start": null,
-      "promo_end": null,
-      "tags": [
-        "Adventure",
-        "Action",
-        "2D",
-        "Platformer",
-        "Cartoony",
-        "Dinosaurs"
-      ],
+      "promo_end": "2026-12-17T18:00:00.000Z",
+      "tags": [],
       "supports_zh": "unknown",
-      "lowest_price": 7,
-      "is_new_low": false,
+      "lowest_price": 10.8,
+      "is_new_low": null,
       "players_online": null,
       "free_kind": null,
       "currency": "CNY",
-      "source": "gog",
-      "id": "1084856569",
-      "name": "Jet Kave Adventure",
-      "price": 7,
-      "initial": 99,
-      "cut": 93,
-      "url": "https://www.gog.com/en/game/jet_kave_adventure",
-      "cover": "https://images.gog-statics.com/32abf667d00a0b88304344e7ec35aad85a595af569ed28ec1190a97286c3e4d9.png",
-      "name_en": "Jet Kave Adventure"
-    },
-    {
-      "promo_start": null,
-      "promo_end": null,
-      "tags": [
-        "Action",
-        "First-Person",
-        "FPS",
-        "Shooter",
-        "Shoot'EmUp",
-        "Western"
-      ],
-      "supports_zh": "unknown",
-      "lowest_price": 5,
-      "is_new_low": false,
-      "players_online": null,
-      "free_kind": null,
-      "currency": "CNY",
-      "source": "gog",
-      "id": "1249359495",
-      "name": "PolyClassic: Wild",
-      "price": 5,
-      "initial": 67,
-      "cut": 93,
-      "url": "https://www.gog.com/en/game/polyclassic_wild",
-      "cover": "https://images.gog-statics.com/da3dfdd6592fb6068907abe93ce54a6382c4c0899abe074e12631d05eab02175.png",
-      "name_en": "PolyClassic: Wild"
+      "source": "steam-specials",
+      "id": "361420",
+      "name": "ASTRONEER",
+      "free": false,
+      "price": 10.8,
+      "initial": 108,
+      "cut": 90,
+      "url": "https://store.steampowered.com/app/361420/",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/361420/header.jpg"
     },
     {
       "promo_start": null,
@@ -520,7 +702,7 @@
       "tags": [],
       "supports_zh": "unknown",
       "lowest_price": 19.8,
-      "is_new_low": null,
+      "is_new_low": false,
       "players_online": null,
       "free_kind": null,
       "currency": "CNY",
@@ -534,48 +716,6 @@
       "url": "https://store.steampowered.com/app/129576/",
       "cover": null,
       "cover_missing": true
-    },
-    {
-      "promo_start": null,
-      "promo_end": "2026-12-17T18:00:00.000Z",
-      "tags": [],
-      "supports_zh": "unknown",
-      "lowest_price": 23.8,
-      "is_new_low": null,
-      "players_online": null,
-      "free_kind": null,
-      "currency": "CNY",
-      "source": "steam-specials",
-      "id": "1150220",
-      "name": "Dying Light 2: Stay Human Digital Extras Edition",
-      "free": false,
-      "price": 23.8,
-      "initial": 238,
-      "cut": 90,
-      "url": "https://store.steampowered.com/app/1150220/",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1150220/header.jpg"
-    },
-    {
-      "promo_start": null,
-      "promo_end": null,
-      "tags": [
-        "Action & adventure"
-      ],
-      "supports_zh": "unknown",
-      "lowest_price": null,
-      "is_new_low": null,
-      "players_online": null,
-      "free_kind": null,
-      "currency": "USD",
-      "source": "xbox",
-      "id": "9MW10GX140N1",
-      "name": "Hogwarts Legacy: Digital Deluxe Edition",
-      "price": 7.99,
-      "initial": 79.99,
-      "cut": 90,
-      "url": "https://www.microsoft.com/store/productId/9MW10GX140N1",
-      "cover": "https://store-images.s-microsoft.com/image/apps.64128.13853283465555502.df9a42b7-95ee-4088-89b3-08a50204f8ef.da71d8cf-7bb7-4f0d-a0e0-9df90aba8b88",
-      "region": "US"
     },
     {
       "promo_start": null,
@@ -666,24 +806,24 @@
       "region": "US"
     },
     {
-      "promo_start": null,
-      "promo_end": "2026-12-17T18:00:00.000Z",
+      "promo_start": "2026-12-10T16:00:00.000Z",
+      "promo_end": "2027-01-07T16:00:00.000Z",
       "tags": [],
       "supports_zh": "unknown",
-      "lowest_price": 22,
-      "is_new_low": null,
+      "lowest_price": 12.4,
+      "is_new_low": false,
       "players_online": null,
       "free_kind": null,
       "currency": "CNY",
-      "source": "steam-specials",
-      "id": "1092790",
-      "name": "邪恶冥刻",
-      "free": false,
-      "price": 22,
-      "initial": 88,
-      "cut": 75,
-      "url": "https://store.steampowered.com/app/1092790/",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1092790/header.jpg"
+      "source": "epic",
+      "id": "921e40c4c69f4d728914ca2a4f0aa407",
+      "name": "Eternal Threads",
+      "price": 12.4,
+      "initial": 62,
+      "cut": 80,
+      "url": "https://store.epicgames.com/zh-CN/p/eternal-threads-197169",
+      "cover": "https://cdn1.epicgames.com/spt-assets/08813e055af64315b8a55b2e521f4e04/eternal-threads-1vm6i.jpg",
+      "name_en": "Eternal Threads"
     },
     {
       "promo_start": null,
@@ -706,60 +846,6 @@
       "url": "https://www.microsoft.com/store/productId/9PLSBTJB87Q7",
       "cover": "https://store-images.s-microsoft.com/image/apps.7812.14307168999728048.1152921504737161583.876003c9-7e73-4649-8708-466f009bc2e1",
       "region": "US"
-    },
-    {
-      "promo_start": null,
-      "promo_end": null,
-      "tags": [
-        "角色扮演",
-        "单人",
-        "Steam 成就",
-        "完全支持控制器",
-        "Steam 集换式卡牌",
-        "可调整文字大小"
-      ],
-      "supports_zh": true,
-      "lowest_price": 89.4,
-      "is_new_low": false,
-      "players_online": 64782,
-      "free_kind": null,
-      "currency": "CNY",
-      "source": "steam",
-      "id": "1091500",
-      "name": "赛博朋克 2077",
-      "url": "https://store.steampowered.com/app/1091500/",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg",
-      "developer": "CD PROJEKT RED",
-      "publishers": "CD PROJEKT RED",
-      "release_date": "2020 年 12 月 9 日",
-      "short_desc": "《赛博朋克 2077》是一款开放世界动作冒险 RPG 游戏。故事发生在暗黑未来的夜之城，一座五光十色、危机四伏的超级大都会，权力更迭和无尽的身体改造是这里不变的主题。",
-      "metacritic": 86,
-      "always_show": false,
-      "free": false,
-      "price": 89.4,
-      "initial": 298,
-      "cut": 70,
-      "name_en": "Cyberpunk 2077"
-    },
-    {
-      "promo_start": null,
-      "promo_end": "2026-12-11T01:00:00.000Z",
-      "tags": [],
-      "supports_zh": "unknown",
-      "lowest_price": 89.4,
-      "is_new_low": false,
-      "players_online": null,
-      "free_kind": null,
-      "currency": "CNY",
-      "source": "steam-specials",
-      "id": "1091500",
-      "name": "赛博朋克 2077",
-      "free": false,
-      "price": 89.4,
-      "initial": 298,
-      "cut": 70,
-      "url": "https://store.steampowered.com/app/1091500/",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
     },
     {
       "promo_start": null,
@@ -811,30 +897,24 @@
       "region": "JP"
     },
     {
-      "promo_start": null,
-      "promo_end": "2027-02-07T14:59:59.000Z",
-      "tags": [
-        "パズル",
-        "テーブル",
-        "学習"
-      ],
+      "promo_start": "2026-12-10T16:00:00.000Z",
+      "promo_end": "2027-01-07T16:00:00.000Z",
+      "tags": [],
       "supports_zh": "unknown",
-      "lowest_price": null,
-      "is_new_low": null,
+      "lowest_price": 11.55,
+      "is_new_low": false,
       "players_online": null,
       "free_kind": null,
-      "currency": "JPY",
-      "source": "switch",
-      "id": "70010000145257",
-      "name": "ブレインロット 神経衰弱2",
-      "price": 299,
-      "initial": 894,
-      "cut": 67,
-      "url": "https://store-jp.nintendo.com/list/software/70010000145257.html",
-      "cover": "https://img-eshop.cdn.nintendo.net/i/0d778c5ad19f01b3835ea524fac47ccad69004355f32ce431d7205c4afa3a8d7.jpg",
-      "needs_base": null,
-      "release_date": "2026.12.17",
-      "region": "JP"
+      "currency": "CNY",
+      "source": "epic",
+      "id": "f967cff9761c4198b4e972cfd71e40d7",
+      "name": "纪念碑谷（Monument Valley）",
+      "price": 11.55,
+      "initial": 33,
+      "cut": 65,
+      "url": "https://store.epicgames.com/zh-CN/p/monument-valley-02",
+      "cover": "https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-1gys5.jpg",
+      "name_en": "Monument Valley"
     },
     {
       "promo_start": null,
@@ -928,40 +1008,6 @@
       "promo_start": null,
       "promo_end": null,
       "tags": [
-        "角色扮演",
-        "单人",
-        "Steam 成就",
-        "Steam 集换式卡牌",
-        "Steam 创意工坊",
-        "可调整文字大小"
-      ],
-      "supports_zh": true,
-      "lowest_price": 79.6,
-      "is_new_low": false,
-      "players_online": 21341,
-      "free_kind": null,
-      "currency": "CNY",
-      "source": "steam",
-      "id": "292030",
-      "name": "巫师3：狂猎 — 重制版",
-      "url": "https://store.steampowered.com/app/292030/",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/292030/header.jpg",
-      "developer": "CD PROJEKT RED",
-      "publishers": "CD PROJEKT RED",
-      "release_date": "2015 年 5 月 18 日",
-      "short_desc": "《巫师 3：狂猎 — 重制版》为这款广受好评的角色扮演游戏带来了全方位的升级和优化。扮演猎魔人利维亚的杰洛特，在黑暗的奇幻开放世界中踏上追寻养女希里的史诗之旅。",
-      "metacritic": 93,
-      "always_show": false,
-      "free": false,
-      "price": 79.6,
-      "initial": 199,
-      "cut": 60,
-      "name_en": "The Witcher 3: Wild Hunt — Remastered"
-    },
-    {
-      "promo_start": null,
-      "promo_end": null,
-      "tags": [
         "Racing & flying"
       ],
       "supports_zh": "unknown",
@@ -1023,6 +1069,26 @@
       "url": "https://www.microsoft.com/store/productId/9PNSZ7GMWCQZ",
       "cover": "https://store-images.s-microsoft.com/image/apps.39564.14337700501983954.bd1bedb1-636e-4cb5-9fb9-6bda5bd998e8.dbc769de-db5a-4dd9-9298-04874b1b40ff",
       "region": "US"
+    },
+    {
+      "promo_start": null,
+      "promo_end": "2026-12-17T17:00:00.000Z",
+      "tags": [],
+      "supports_zh": "unknown",
+      "lowest_price": 99.2,
+      "is_new_low": null,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "CNY",
+      "source": "steam-specials",
+      "id": "261550",
+      "name": "Mount & Blade II: Bannerlord",
+      "free": false,
+      "price": 99.2,
+      "initial": 248,
+      "cut": 60,
+      "url": "https://store.steampowered.com/app/261550/",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/261550/header.jpg"
     },
     {
       "promo_start": null,
@@ -1267,26 +1333,6 @@
     },
     {
       "promo_start": null,
-      "promo_end": "2026-12-14T18:00:00.000Z",
-      "tags": [],
-      "supports_zh": "unknown",
-      "lowest_price": 29,
-      "is_new_low": false,
-      "players_online": null,
-      "free_kind": null,
-      "currency": "CNY",
-      "source": "steam-specials",
-      "id": "367520",
-      "name": "Hollow Knight",
-      "free": false,
-      "price": 29,
-      "initial": 58,
-      "cut": 50,
-      "url": "https://store.steampowered.com/app/367520/",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/367520/header.jpg"
-    },
-    {
-      "promo_start": null,
       "promo_end": "2027-02-07T14:59:59.000Z",
       "tags": [
         "パズル",
@@ -1339,23 +1385,24 @@
     },
     {
       "promo_start": null,
-      "promo_end": "2026-12-11T01:00:00.000Z",
+      "promo_end": "2026-12-17T18:00:00.000Z",
       "tags": [],
       "supports_zh": "unknown",
-      "lowest_price": 89.4,
+      "lowest_price": 198.36,
       "is_new_low": false,
       "players_online": null,
       "free_kind": null,
       "currency": "CNY",
       "source": "steam-specials",
-      "id": "2138330",
-      "name": "《赛博朋克 2077：往日之影》",
+      "id": "3764200",
+      "name": "Resident Evil Requiem",
       "free": false,
-      "price": 89.4,
-      "initial": 149,
-      "cut": 40,
-      "url": "https://store.steampowered.com/app/2138330/",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2138330/header.jpg"
+      "price": 198.36,
+      "initial": 348,
+      "cut": 43,
+      "url": "https://store.steampowered.com/app/3764200/",
+      "cover": null,
+      "cover_missing": true
     },
     {
       "promo_start": null,
@@ -1450,6 +1497,27 @@
       "url": "https://www.microsoft.com/store/productId/9NS8C5ZNSR7F",
       "cover": "https://store-images.s-microsoft.com/image/apps.38735.14372511402739004.9f2157fa-87e8-4f6e-98cf-60b05f9be573.236dd0dd-34c7-46b9-82a1-1b1c5c37523a",
       "region": "US"
+    },
+    {
+      "promo_start": null,
+      "promo_end": "2026-12-17T18:00:00.000Z",
+      "tags": [],
+      "supports_zh": "unknown",
+      "lowest_price": 208.6,
+      "is_new_low": null,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "CNY",
+      "source": "steam-specials",
+      "id": "2288340",
+      "name": "空战奇兵8 希孚之翼 (ACE COMBAT 8: WINGS OF THEVE)",
+      "free": false,
+      "price": 208.6,
+      "initial": 298,
+      "cut": 30,
+      "url": "https://store.steampowered.com/app/2288340/",
+      "cover": null,
+      "cover_missing": true
     },
     {
       "promo_start": null,
@@ -1633,6 +1701,54 @@
       "region": "US"
     },
     {
+      "promo_start": null,
+      "promo_end": "2026-12-30T14:59:59.000Z",
+      "tags": [
+        "シミュレーション",
+        "アドベンチャー",
+        "その他"
+      ],
+      "supports_zh": "unknown",
+      "lowest_price": null,
+      "is_new_low": null,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "JPY",
+      "source": "switch",
+      "id": "70010000140489",
+      "name": "Sugardew Island - 島の生活と農園のお店 - Nintendo Switch™ 2 Edition",
+      "price": 1900,
+      "initial": 2714,
+      "cut": 30,
+      "url": "https://store-jp.nintendo.com/list/software/70010000140489.html",
+      "cover": "https://img-eshop.cdn.nintendo.net/i/3ac919710a0ce3be2e8060f213acf0285340e3633c14f40d40ec9c9cfed01f72.jpg",
+      "needs_base": null,
+      "release_date": "2026.12.10",
+      "region": "JP"
+    },
+    {
+      "promo_start": null,
+      "promo_end": "2026-12-30T14:59:59.000Z",
+      "tags": [],
+      "supports_zh": "unknown",
+      "lowest_price": null,
+      "is_new_low": null,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "JPY",
+      "source": "switch",
+      "id": "70070000041442",
+      "name": "Sugardews Island - Nintendo Switch™ 2 Edition - Complete Collection",
+      "price": 2470,
+      "initial": 3529,
+      "cut": 30,
+      "url": "https://store-jp.nintendo.com/list/software/70070000041442.html",
+      "cover": "https://img-eshop.cdn.nintendo.net/i/e8a517d21ac00e53080f275ca428ecf86b2b38c3d86765a91657e9e4c8719746.jpg",
+      "needs_base": null,
+      "release_date": "2026.12.10",
+      "region": "JP"
+    },
+    {
       "promo_start": "2026-11-21T16:00:00.000Z",
       "promo_end": "2026-12-21T16:00:00.000Z",
       "tags": [],
@@ -1698,6 +1814,26 @@
       "needs_base": null,
       "release_date": "2026.12.9",
       "region": "JP"
+    },
+    {
+      "promo_start": null,
+      "promo_end": "2026-12-17T18:00:00.000Z",
+      "tags": [],
+      "supports_zh": "unknown",
+      "lowest_price": 58.5,
+      "is_new_low": null,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "CNY",
+      "source": "steam-specials",
+      "id": "1478500",
+      "name": "Big Walk",
+      "free": false,
+      "price": 58.5,
+      "initial": 78,
+      "cut": 25,
+      "url": "https://store.steampowered.com/app/1478500/",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1478500/header.jpg"
     },
     {
       "promo_start": null,
@@ -2128,6 +2264,28 @@
       "free_kind": null,
       "currency": "USD",
       "source": "xbox",
+      "id": "9NFQKM3LQNNX",
+      "name": "RESIDENT EVIL 7 biohazard Gold Edition",
+      "price": 31.99,
+      "initial": 39.99,
+      "cut": 20,
+      "url": "https://www.microsoft.com/store/productId/9NFQKM3LQNNX",
+      "cover": "https://store-images.s-microsoft.com/image/apps.6814.13590137741186419.1152921504743540642.02959298-38f3-4771-914f-3f23a3763ffb",
+      "region": "US"
+    },
+    {
+      "promo_start": null,
+      "promo_end": null,
+      "tags": [
+        "Action & adventure"
+      ],
+      "supports_zh": "unknown",
+      "lowest_price": null,
+      "is_new_low": null,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "USD",
+      "source": "xbox",
       "id": "9N1WWHGKBX3P",
       "name": "Sea of Thieves: 2026 Deluxe Edition",
       "price": 39.99,
@@ -2183,29 +2341,24 @@
     },
     {
       "promo_start": null,
-      "promo_end": "2026-12-10T14:59:59.000Z",
-      "tags": [
-        "パズル",
-        "シミュレーション",
-        "ストラテジー"
-      ],
+      "promo_end": "2026-12-24T18:00:37.000Z",
+      "tags": [],
       "supports_zh": "unknown",
-      "lowest_price": null,
+      "lowest_price": 15.2,
       "is_new_low": null,
       "players_online": null,
       "free_kind": null,
-      "currency": "JPY",
-      "source": "switch",
-      "id": "70010000130832",
-      "name": "Station to Station",
-      "price": 1990,
-      "initial": 2488,
+      "currency": "CNY",
+      "source": "steam-specials",
+      "id": "5589670",
+      "name": "Stuck On Me",
+      "free": false,
+      "price": 15.2,
+      "initial": 19,
       "cut": 20,
-      "url": "https://store-jp.nintendo.com/list/software/70010000130832.html",
-      "cover": "https://img-eshop.cdn.nintendo.net/i/5401795418bb024d0c82a6cf5dbe97c3b9dfb5477ad1ca7ff1dcf883c5d7792a.jpg",
-      "needs_base": null,
-      "release_date": "2026.11.26",
-      "region": "JP"
+      "url": "https://store.steampowered.com/app/5589670/",
+      "cover": null,
+      "cover_missing": true
     },
     {
       "promo_start": null,
@@ -2350,27 +2503,6 @@
       "needs_base": null,
       "release_date": "2026.12.1",
       "region": "JP"
-    },
-    {
-      "promo_start": null,
-      "promo_end": "2026-12-23T18:00:53.000Z",
-      "tags": [],
-      "supports_zh": "unknown",
-      "lowest_price": 48.4,
-      "is_new_low": null,
-      "players_online": null,
-      "free_kind": null,
-      "currency": "CNY",
-      "source": "steam-specials",
-      "id": "3797790",
-      "name": "地渊珠宝匠",
-      "free": false,
-      "price": 48.4,
-      "initial": 55,
-      "cut": 12,
-      "url": "https://store.steampowered.com/app/3797790/",
-      "cover": null,
-      "cover_missing": true
     },
     {
       "promo_start": null,
@@ -2691,46 +2823,6 @@
     {
       "promo_start": null,
       "promo_end": null,
-      "tags": [],
-      "supports_zh": "unknown",
-      "lowest_price": 169,
-      "is_new_low": false,
-      "players_online": null,
-      "free_kind": null,
-      "currency": "CNY",
-      "source": "epic",
-      "id": "be5600439b434624802764f704755cde",
-      "name": "《幽灵行者 2》",
-      "price": 169,
-      "initial": 169,
-      "cut": 0,
-      "url": "https://store.epicgames.com/zh-CN/p/ghostrunner-2",
-      "cover": "https://cdn1.epicgames.com/offer/708f57aaa04b42ef885be16c8288f0ac/EGS_Ghostrunner2_OneMoreLevel_S1_2560x1440-15845148fae1d0cfd7f3e98c9b3ba6ba",
-      "name_en": "Ghostrunner 2"
-    },
-    {
-      "promo_start": null,
-      "promo_end": null,
-      "tags": [],
-      "supports_zh": "unknown",
-      "lowest_price": 64.8,
-      "is_new_low": false,
-      "players_online": null,
-      "free_kind": null,
-      "currency": "CNY",
-      "source": "epic",
-      "id": "944b5b5d646d46bc92bc33edfe983d26",
-      "name": "《LISA: Definitive Edition》",
-      "price": 108,
-      "initial": 108,
-      "cut": 0,
-      "url": "https://store.epicgames.com/zh-CN/p/lisa-the-definitive-edition",
-      "cover": "https://cdn2.unrealengine.com/egs-lisathedefinitiveedition-dingalingproductions-bundles-s1-2560x1440-5be18c558828.jpg",
-      "name_en": "LISA: The Definitive Edition"
-    },
-    {
-      "promo_start": null,
-      "promo_end": null,
       "tags": [
         "动作",
         "角色扮演",
@@ -2742,7 +2834,7 @@
       "supports_zh": true,
       "lowest_price": 298,
       "is_new_low": false,
-      "players_online": 25678,
+      "players_online": 26248,
       "free_kind": null,
       "currency": "CNY",
       "source": "steam",
@@ -2801,7 +2893,7 @@
       "supports_zh": true,
       "lowest_price": 187.6,
       "is_new_low": false,
-      "players_online": 31870,
+      "players_online": 32990,
       "free_kind": null,
       "currency": "CNY",
       "source": "steam",
@@ -2835,7 +2927,7 @@
       "supports_zh": true,
       "lowest_price": 268,
       "is_new_low": false,
-      "players_online": 13888,
+      "players_online": 14064,
       "free_kind": null,
       "currency": "CNY",
       "source": "steam",
@@ -2879,26 +2971,6 @@
       "seller": "X.D. Network Inc.",
       "note": "App Store 无折扣字段，此为当前售价",
       "name_en": "画中世界"
-    },
-    {
-      "promo_start": null,
-      "promo_end": null,
-      "tags": [],
-      "supports_zh": "unknown",
-      "lowest_price": 11.55,
-      "is_new_low": false,
-      "players_online": null,
-      "free_kind": null,
-      "currency": "CNY",
-      "source": "epic",
-      "id": "f967cff9761c4198b4e972cfd71e40d7",
-      "name": "纪念碑谷（Monument Valley）",
-      "price": 33,
-      "initial": 33,
-      "cut": 0,
-      "url": "https://store.epicgames.com/zh-CN/p/monument-valley-02",
-      "cover": "https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-1gys5.jpg",
-      "name_en": "Monument Valley"
     },
     {
       "promo_start": null,
@@ -2949,6 +3021,40 @@
       "seller": "DIVASKY LIMITED",
       "note": "App Store 无折扣字段，此为当前售价",
       "name_en": "劫后公司"
+    },
+    {
+      "promo_start": null,
+      "promo_end": null,
+      "tags": [
+        "角色扮演",
+        "单人",
+        "Steam 成就",
+        "完全支持控制器",
+        "Steam 集换式卡牌",
+        "可调整文字大小"
+      ],
+      "supports_zh": true,
+      "lowest_price": 89.4,
+      "is_new_low": false,
+      "players_online": 67822,
+      "free_kind": null,
+      "currency": "CNY",
+      "source": "steam",
+      "id": "1091500",
+      "name": "赛博朋克 2077",
+      "url": "https://store.steampowered.com/app/1091500/",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg",
+      "developer": "CD PROJEKT RED",
+      "publishers": "CD PROJEKT RED",
+      "release_date": "2020 年 12 月 9 日",
+      "short_desc": "《赛博朋克 2077》是一款开放世界动作冒险 RPG 游戏。故事发生在暗黑未来的夜之城，一座五光十色、危机四伏的超级大都会，权力更迭和无尽的身体改造是这里不变的主题。",
+      "metacritic": 86,
+      "always_show": false,
+      "free": false,
+      "price": 298,
+      "initial": 298,
+      "cut": 0,
+      "name_en": "Cyberpunk 2077"
     },
     {
       "promo_start": null,
@@ -3048,22 +3154,36 @@
     {
       "promo_start": null,
       "promo_end": null,
-      "tags": [],
-      "supports_zh": "unknown",
-      "lowest_price": 12.4,
+      "tags": [
+        "角色扮演",
+        "单人",
+        "Steam 成就",
+        "Steam 集换式卡牌",
+        "Steam 创意工坊",
+        "可调整文字大小"
+      ],
+      "supports_zh": true,
+      "lowest_price": 79.6,
       "is_new_low": false,
-      "players_online": null,
+      "players_online": 24805,
       "free_kind": null,
       "currency": "CNY",
-      "source": "epic",
-      "id": "921e40c4c69f4d728914ca2a4f0aa407",
-      "name": "Eternal Threads",
-      "price": 62,
-      "initial": 62,
+      "source": "steam",
+      "id": "292030",
+      "name": "巫师3：狂猎 — 重制版",
+      "url": "https://store.steampowered.com/app/292030/",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/292030/header.jpg",
+      "developer": "CD PROJEKT RED",
+      "publishers": "CD PROJEKT RED",
+      "release_date": "2015 年 5 月 18 日",
+      "short_desc": "《巫师 3：狂猎 — 重制版》为这款广受好评的角色扮演游戏带来了全方位的升级和优化。扮演猎魔人利维亚的杰洛特，在黑暗的奇幻开放世界中踏上追寻养女希里的史诗之旅。",
+      "metacritic": 93,
+      "always_show": false,
+      "free": false,
+      "price": 199,
+      "initial": 199,
       "cut": 0,
-      "url": "https://store.epicgames.com/zh-CN/p/eternal-threads-197169",
-      "cover": "https://cdn1.epicgames.com/spt-assets/08813e055af64315b8a55b2e521f4e04/eternal-threads-1vm6i.jpg",
-      "name_en": "Eternal Threads"
+      "name_en": "The Witcher 3: Wild Hunt — Remastered"
     },
     {
       "promo_start": null,
@@ -3119,7 +3239,7 @@
       "supports_zh": true,
       "lowest_price": null,
       "is_new_low": null,
-      "players_online": 4190,
+      "players_online": 4279,
       "free_kind": "permanent",
       "currency": "CNY",
       "source": "steam",
@@ -3153,7 +3273,7 @@
       "supports_zh": true,
       "lowest_price": 48,
       "is_new_low": false,
-      "players_online": 63848,
+      "players_online": 62954,
       "free_kind": null,
       "currency": "CNY",
       "source": "steam",
@@ -3187,7 +3307,7 @@
       "supports_zh": true,
       "lowest_price": 42,
       "is_new_low": false,
-      "players_online": 30959,
+      "players_online": 32994,
       "free_kind": null,
       "currency": "CNY",
       "source": "steam",
@@ -3606,6 +3726,11 @@
         "2026-12-09",
         62,
         null
+      ],
+      [
+        "2026-12-10",
+        62,
+        null
       ]
     ],
     "steam-specials:242760": [
@@ -3926,6 +4051,11 @@
         "2026-12-09",
         33,
         null
+      ],
+      [
+        "2026-12-10",
+        33,
+        null
       ]
     ],
     "switch:70010000127180": [
@@ -4094,6 +4224,11 @@
       ],
       [
         "2026-12-09",
+        74.5,
+        null
+      ],
+      [
+        "2026-12-10",
         74.5,
         null
       ]
@@ -5556,6 +5691,11 @@
         "2026-12-09",
         169,
         null
+      ],
+      [
+        "2026-12-10",
+        169,
+        null
       ]
     ],
     "epic:944b5b5d646d46bc92bc33edfe983d26": [
@@ -5771,6 +5911,11 @@
       ],
       [
         "2026-12-09",
+        108,
+        null
+      ],
+      [
+        "2026-12-10",
         108,
         null
       ]
@@ -5990,6 +6135,11 @@
         "2026-12-09",
         6,
         null
+      ],
+      [
+        "2026-12-10",
+        6,
+        null
       ]
     ],
     "appstore:6446614518": [
@@ -6205,6 +6355,11 @@
       ],
       [
         "2026-12-09",
+        20,
+        null
+      ],
+      [
+        "2026-12-10",
         20,
         null
       ]
@@ -6424,6 +6579,11 @@
         "2026-12-09",
         24,
         null
+      ],
+      [
+        "2026-12-10",
+        24,
+        null
       ]
     ],
     "appstore:6757729278": [
@@ -6639,6 +6799,11 @@
       ],
       [
         "2026-12-09",
+        12,
+        null
+      ],
+      [
+        "2026-12-10",
         12,
         null
       ]
@@ -6858,6 +7023,11 @@
         "2026-12-09",
         12,
         null
+      ],
+      [
+        "2026-12-10",
+        12,
+        null
       ]
     ],
     "appstore:1157863540": [
@@ -7073,6 +7243,11 @@
       ],
       [
         "2026-12-09",
+        18,
+        null
+      ],
+      [
+        "2026-12-10",
         18,
         null
       ]
@@ -7292,6 +7467,11 @@
         "2026-12-09",
         12,
         null
+      ],
+      [
+        "2026-12-10",
+        12,
+        null
       ]
     ],
     "appstore:1452113719": [
@@ -7507,6 +7687,11 @@
       ],
       [
         "2026-12-09",
+        6,
+        null
+      ],
+      [
+        "2026-12-10",
         6,
         null
       ]
@@ -7726,6 +7911,11 @@
         "2026-12-09",
         31,
         null
+      ],
+      [
+        "2026-12-10",
+        31,
+        null
       ]
     ],
     "epic:d3e5b556640144bfa5de2d5d3b283d68": [
@@ -7941,6 +8131,11 @@
       ],
       [
         "2026-12-09",
+        70,
+        null
+      ],
+      [
+        "2026-12-10",
         70,
         null
       ]
@@ -8160,6 +8355,11 @@
         "2026-12-09",
         37.1,
         null
+      ],
+      [
+        "2026-12-10",
+        37.1,
+        null
       ]
     ],
     "epic:1f723b00df58467998c4984ca39915ad": [
@@ -8377,6 +8577,11 @@
         "2026-12-09",
         60,
         null
+      ],
+      [
+        "2026-12-10",
+        60,
+        null
       ]
     ],
     "xbox:BNQQ3WVBNZCQ": [
@@ -8422,6 +8627,11 @@
       ],
       [
         "2026-11-05",
+        3.99,
+        null
+      ],
+      [
+        "2026-12-10",
         3.99,
         null
       ]
@@ -8570,6 +8780,11 @@
       [
         "2026-12-09",
         63.99,
+        null
+      ],
+      [
+        "2026-12-10",
+        7.99,
         null
       ]
     ],
@@ -8781,6 +8996,11 @@
       ],
       [
         "2026-12-09",
+        39.99,
+        null
+      ],
+      [
+        "2026-12-10",
         39.99,
         null
       ]
@@ -8995,6 +9215,11 @@
         "2026-12-09",
         63.99,
         null
+      ],
+      [
+        "2026-12-10",
+        27.99,
+        null
       ]
     ],
     "xbox:9P6ZXP2ZRQCV": [
@@ -9071,6 +9296,11 @@
       [
         "2026-12-09",
         20.25,
+        null
+      ],
+      [
+        "2026-12-10",
+        20.24,
         null
       ]
     ],
@@ -9197,6 +9427,11 @@
       ],
       [
         "2026-12-09",
+        35.59,
+        null
+      ],
+      [
+        "2026-12-10",
         35.59,
         null
       ]
@@ -9518,6 +9753,11 @@
         "2026-12-09",
         95.99,
         null
+      ],
+      [
+        "2026-12-10",
+        95.99,
+        null
       ]
     ],
     "xbox:9NN144QSW0T0": [
@@ -9728,6 +9968,11 @@
       ],
       [
         "2026-12-09",
+        39.99,
+        null
+      ],
+      [
+        "2026-12-10",
         39.99,
         null
       ]
@@ -9942,6 +10187,11 @@
         "2026-12-09",
         39.99,
         null
+      ],
+      [
+        "2026-12-10",
+        39.99,
+        null
       ]
     ],
     "xbox:9PFRG44XZCFJ": [
@@ -10152,6 +10402,11 @@
       ],
       [
         "2026-12-09",
+        47.99,
+        null
+      ],
+      [
+        "2026-12-10",
         47.99,
         null
       ]
@@ -10366,6 +10621,11 @@
         "2026-12-09",
         31.99,
         null
+      ],
+      [
+        "2026-12-10",
+        31.99,
+        null
       ]
     ],
     "xbox:9MTLKM2DJMZ2": [
@@ -10578,6 +10838,11 @@
         "2026-12-09",
         39.99,
         null
+      ],
+      [
+        "2026-12-10",
+        39.99,
+        null
       ]
     ],
     "xbox:9N4XW3N02MNJ": [
@@ -10788,6 +11053,11 @@
       ],
       [
         "2026-12-09",
+        89.99,
+        null
+      ],
+      [
+        "2026-12-10",
         89.99,
         null
       ]
@@ -11156,6 +11426,11 @@
         "2026-12-09",
         31.99,
         null
+      ],
+      [
+        "2026-12-10",
+        31.99,
+        null
       ]
     ],
     "xbox:9PLSBTJB87Q7": [
@@ -11367,6 +11642,11 @@
       [
         "2026-12-09",
         47.99,
+        null
+      ],
+      [
+        "2026-12-10",
+        14.99,
         null
       ]
     ],
@@ -11580,6 +11860,11 @@
         "2026-12-09",
         79.99,
         null
+      ],
+      [
+        "2026-12-10",
+        79.99,
+        null
       ]
     ],
     "xbox:9NJN1MC1X5FK": [
@@ -11764,6 +12049,11 @@
         "2026-12-02",
         7.99,
         null
+      ],
+      [
+        "2026-12-10",
+        7.99,
+        null
       ]
     ],
     "xbox:9PJRSMJ5PSD1": [
@@ -11790,6 +12080,11 @@
       [
         "2026-11-01",
         55.99,
+        null
+      ],
+      [
+        "2026-12-10",
+        6.99,
         null
       ]
     ],
@@ -12001,6 +12296,11 @@
       ],
       [
         "2026-12-09",
+        31.49,
+        null
+      ],
+      [
+        "2026-12-10",
         31.49,
         null
       ]
@@ -12215,6 +12515,11 @@
         "2026-12-09",
         41.99,
         null
+      ],
+      [
+        "2026-12-10",
+        41.99,
+        null
       ]
     ],
     "xbox:9NV2Q5P1L5CC": [
@@ -12425,6 +12730,11 @@
       ],
       [
         "2026-12-09",
+        139.99,
+        null
+      ],
+      [
+        "2026-12-10",
         139.99,
         null
       ]
@@ -12639,6 +12949,11 @@
         "2026-12-09",
         69.99,
         null
+      ],
+      [
+        "2026-12-10",
+        69.99,
+        null
       ]
     ],
     "xbox:9N7J4DKK7V15": [
@@ -12849,6 +13164,11 @@
       ],
       [
         "2026-12-09",
+        90.99,
+        null
+      ],
+      [
+        "2026-12-10",
         90.99,
         null
       ]
@@ -13063,6 +13383,11 @@
         "2026-12-09",
         39.99,
         null
+      ],
+      [
+        "2026-12-10",
+        39.99,
+        null
       ]
     ],
     "xbox:BZ271JBBZ9DC": [
@@ -13273,6 +13598,11 @@
       ],
       [
         "2026-12-09",
+        39.99,
+        null
+      ],
+      [
+        "2026-12-10",
         39.99,
         null
       ]
@@ -13487,6 +13817,11 @@
         "2026-12-09",
         47.99,
         null
+      ],
+      [
+        "2026-12-10",
+        47.99,
+        null
       ]
     ],
     "xbox:9PL9P3QZMRBM": [
@@ -13699,6 +14034,11 @@
         "2026-12-09",
         55.99,
         null
+      ],
+      [
+        "2026-12-10",
+        55.99,
+        null
       ]
     ],
     "xbox:9NF62X1QH3CM": [
@@ -13909,6 +14249,11 @@
       ],
       [
         "2026-12-09",
+        47.99,
+        null
+      ],
+      [
+        "2026-12-10",
         47.99,
         null
       ]
@@ -14417,6 +14762,11 @@
         "2026-12-09",
         47.99,
         null
+      ],
+      [
+        "2026-12-10",
+        47.99,
+        null
       ]
     ],
     "switch:70010000137931": [
@@ -14688,6 +15038,11 @@
         "2026-12-09",
         2,
         null
+      ],
+      [
+        "2026-12-10",
+        2,
+        null
       ]
     ],
     "gog:2137859649": [
@@ -14813,6 +15168,11 @@
       ],
       [
         "2026-12-09",
+        2,
+        null
+      ],
+      [
+        "2026-12-10",
         2,
         null
       ]
@@ -15000,6 +15360,11 @@
       ],
       [
         "2026-12-09",
+        2,
+        null
+      ],
+      [
+        "2026-12-10",
         2,
         null
       ]
@@ -15199,6 +15564,11 @@
         "2026-12-09",
         1,
         null
+      ],
+      [
+        "2026-12-10",
+        1,
+        null
       ]
     ],
     "gog:1462182139": [
@@ -15339,6 +15709,11 @@
       ],
       [
         "2026-12-09",
+        3,
+        null
+      ],
+      [
+        "2026-12-10",
         3,
         null
       ]
@@ -15483,6 +15858,11 @@
         "2026-12-09",
         2,
         null
+      ],
+      [
+        "2026-12-10",
+        2,
+        null
       ]
     ],
     "gog:1323998332": [
@@ -15623,6 +16003,11 @@
       ],
       [
         "2026-12-09",
+        2,
+        null
+      ],
+      [
+        "2026-12-10",
         2,
         null
       ]
@@ -15770,6 +16155,11 @@
       ],
       [
         "2026-12-09",
+        7,
+        null
+      ],
+      [
+        "2026-12-10",
         7,
         null
       ]
@@ -15979,6 +16369,11 @@
         "2026-12-09",
         5,
         null
+      ],
+      [
+        "2026-12-10",
+        5,
+        null
       ]
     ],
     "gog:1599346921": [
@@ -16186,6 +16581,11 @@
         "2026-12-09",
         8,
         null
+      ],
+      [
+        "2026-12-10",
+        8,
+        null
       ]
     ],
     "gog:1170675521": [
@@ -16388,6 +16788,11 @@
         "2026-12-09",
         2,
         null
+      ],
+      [
+        "2026-12-10",
+        2,
+        null
       ]
     ],
     "gog:1638321975": [
@@ -16528,6 +16933,11 @@
       ],
       [
         "2026-12-09",
+        5,
+        null
+      ],
+      [
+        "2026-12-10",
         5,
         null
       ]
@@ -16727,6 +17137,11 @@
         "2026-12-09",
         7,
         null
+      ],
+      [
+        "2026-12-10",
+        7,
+        null
       ]
     ],
     "gog:1207658897": [
@@ -16899,6 +17314,11 @@
       ],
       [
         "2026-12-09",
+        5,
+        null
+      ],
+      [
+        "2026-12-10",
         5,
         null
       ]
@@ -17804,6 +18224,11 @@
         "2026-12-09",
         3290,
         null
+      ],
+      [
+        "2026-12-10",
+        3290,
+        null
       ]
     ],
     "switch:70070000039556": [
@@ -18009,6 +18434,11 @@
       ],
       [
         "2026-12-09",
+        4156,
+        null
+      ],
+      [
+        "2026-12-10",
         4156,
         null
       ]
@@ -18376,6 +18806,11 @@
         "2026-12-09",
         4180,
         null
+      ],
+      [
+        "2026-12-10",
+        4180,
+        null
       ]
     ],
     "switch:70010000137502": [
@@ -18609,6 +19044,11 @@
         "2026-12-09",
         298,
         17324
+      ],
+      [
+        "2026-12-10",
+        298,
+        25678
       ]
     ],
     "steam:1086940": [
@@ -18816,6 +19256,11 @@
         "2026-12-09",
         268,
         21336
+      ],
+      [
+        "2026-12-10",
+        268,
+        31870
       ]
     ],
     "steam:2358720": [
@@ -19023,6 +19468,11 @@
         "2026-12-09",
         268,
         9317
+      ],
+      [
+        "2026-12-10",
+        268,
+        13888
       ]
     ],
     "steam:1091500": [
@@ -19230,6 +19680,11 @@
         "2026-12-09",
         89.4,
         45011
+      ],
+      [
+        "2026-12-10",
+        89.4,
+        64782
       ]
     ],
     "steam:292030": [
@@ -19437,6 +19892,11 @@
         "2026-12-09",
         79.6,
         14919
+      ],
+      [
+        "2026-12-10",
+        79.6,
+        21341
       ]
     ],
     "steam:413150": [
@@ -19644,6 +20104,11 @@
         "2026-12-09",
         48,
         40220
+      ],
+      [
+        "2026-12-10",
+        48,
+        63848
       ]
     ],
     "steam:105600": [
@@ -19851,6 +20316,11 @@
         "2026-12-09",
         42,
         20904
+      ],
+      [
+        "2026-12-10",
+        42,
+        30959
       ]
     ],
     "switch:70050000081337": [
@@ -20452,6 +20922,11 @@
         "2026-12-09",
         44.99,
         null
+      ],
+      [
+        "2026-12-10",
+        44.99,
+        null
       ]
     ],
     "epic:3be0a0d8479946d78f60d90c9442a0b4": [
@@ -20693,6 +21168,11 @@
       ],
       [
         "2026-12-09",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-10",
         69.99,
         null
       ]
@@ -21960,6 +22440,11 @@
       ],
       [
         "2026-12-09",
+        5,
+        null
+      ],
+      [
+        "2026-12-10",
         5,
         null
       ]
@@ -23434,6 +23919,11 @@
         "2026-12-09",
         990,
         null
+      ],
+      [
+        "2026-12-10",
+        990,
+        null
       ]
     ],
     "steam-specials:4521650": [
@@ -23576,6 +24066,11 @@
       ],
       [
         "2026-12-09",
+        1990,
+        null
+      ],
+      [
+        "2026-12-10",
         1990,
         null
       ]
@@ -24504,6 +24999,11 @@
         "2026-12-09",
         7.99,
         null
+      ],
+      [
+        "2026-12-10",
+        7.99,
+        null
       ]
     ],
     "switch:70010000118238": [
@@ -25069,6 +25569,11 @@
       ],
       [
         "2026-12-09",
+        5,
+        null
+      ],
+      [
+        "2026-12-10",
         5,
         null
       ]
@@ -25872,6 +26377,11 @@
         "2026-12-09",
         990,
         null
+      ],
+      [
+        "2026-12-10",
+        990,
+        null
       ]
     ],
     "switch:70010000137027": [
@@ -26011,6 +26521,11 @@
         "2026-12-09",
         800,
         null
+      ],
+      [
+        "2026-12-10",
+        800,
+        null
       ]
     ],
     "switch:70010000138606": [
@@ -26113,6 +26628,11 @@
         "2026-12-09",
         2749,
         null
+      ],
+      [
+        "2026-12-10",
+        2749,
+        null
       ]
     ],
     "switch:70010000138612": [
@@ -26213,6 +26733,11 @@
       ],
       [
         "2026-12-09",
+        2999,
+        null
+      ],
+      [
+        "2026-12-10",
         2999,
         null
       ]
@@ -26713,6 +27238,11 @@
         "2026-12-09",
         8.99,
         null
+      ],
+      [
+        "2026-12-10",
+        8.99,
+        null
       ]
     ],
     "switch:70070000042194": [
@@ -26852,6 +27382,11 @@
       ],
       [
         "2026-12-02",
+        14.99,
+        null
+      ],
+      [
+        "2026-12-10",
         14.99,
         null
       ]
@@ -27386,6 +27921,11 @@
         "2026-12-02",
         69.99,
         null
+      ],
+      [
+        "2026-12-10",
+        69.99,
+        null
       ]
     ],
     "xbox:9NFC7H34D632": [
@@ -27451,6 +27991,11 @@
       ],
       [
         "2026-12-02",
+        21,
+        null
+      ],
+      [
+        "2026-12-10",
         21,
         null
       ]
@@ -28966,6 +29511,11 @@
         "2026-12-09",
         2000,
         null
+      ],
+      [
+        "2026-12-10",
+        2000,
+        null
       ]
     ],
     "switch:70050000085388": [
@@ -29033,6 +29583,11 @@
         "2026-12-09",
         500,
         null
+      ],
+      [
+        "2026-12-10",
+        500,
+        null
       ]
     ],
     "steam-specials:1091500": [
@@ -29093,6 +29648,11 @@
       ],
       [
         "2026-12-09",
+        89.4,
+        null
+      ],
+      [
+        "2026-12-10",
         89.4,
         null
       ]
@@ -29184,6 +29744,11 @@
         "2026-12-09",
         89.4,
         null
+      ],
+      [
+        "2026-12-10",
+        89.4,
+        null
       ]
     ],
     "epic:72bd05148adb4e2cacb8b2efaa4c0297": [
@@ -29271,6 +29836,11 @@
       ],
       [
         "2026-12-09",
+        10300,
+        null
+      ],
+      [
+        "2026-12-10",
         10300,
         null
       ]
@@ -29361,6 +29931,11 @@
       ],
       [
         "2026-12-09",
+        3500,
+        null
+      ],
+      [
+        "2026-12-10",
         3500,
         null
       ]
@@ -29727,6 +30302,11 @@
         "2026-12-09",
         1640,
         null
+      ],
+      [
+        "2026-12-10",
+        1640,
+        null
       ]
     ],
     "switch:70070000042712": [
@@ -29799,6 +30379,11 @@
       ],
       [
         "2026-12-09",
+        1740,
+        null
+      ],
+      [
+        "2026-12-10",
         1740,
         null
       ]
@@ -29880,6 +30465,11 @@
       ],
       [
         "2026-12-09",
+        1200,
+        null
+      ],
+      [
+        "2026-12-10",
         1200,
         null
       ]
@@ -30298,6 +30888,11 @@
         "2026-12-09",
         13.49,
         null
+      ],
+      [
+        "2026-12-10",
+        13.49,
+        null
       ]
     ],
     "xbox:9NS8C5ZNSR7F": [
@@ -30328,6 +30923,11 @@
       ],
       [
         "2026-12-09",
+        51.99,
+        null
+      ],
+      [
+        "2026-12-10",
         51.99,
         null
       ]
@@ -30362,6 +30962,11 @@
         "2026-12-09",
         13.99,
         null
+      ],
+      [
+        "2026-12-10",
+        13.99,
+        null
       ]
     ],
     "xbox:9MVJ1KSRJQJQ": [
@@ -30392,6 +30997,11 @@
       ],
       [
         "2026-12-09",
+        7.49,
+        null
+      ],
+      [
+        "2026-12-10",
         7.49,
         null
       ]
@@ -30524,6 +31134,11 @@
         "2026-12-09",
         1640,
         null
+      ],
+      [
+        "2026-12-10",
+        1640,
+        null
       ]
     ],
     "steam-specials:1623730": [
@@ -30557,6 +31172,11 @@
         "2026-12-09",
         29,
         null
+      ],
+      [
+        "2026-12-10",
+        29,
+        null
       ]
     ],
     "steam-specials:108600": [
@@ -30569,6 +31189,11 @@
         "2026-12-09",
         55.8,
         null
+      ],
+      [
+        "2026-12-10",
+        55.8,
+        null
       ]
     ],
     "steam-specials:1030300": [
@@ -30579,6 +31204,11 @@
       ],
       [
         "2026-12-09",
+        57,
+        null
+      ],
+      [
+        "2026-12-10",
         57,
         null
       ]
@@ -30595,11 +31225,21 @@
         "2026-12-09",
         5380,
         null
+      ],
+      [
+        "2026-12-10",
+        5380,
+        null
       ]
     ],
     "switch:70070000041640": [
       [
         "2026-12-09",
+        5610,
+        null
+      ],
+      [
+        "2026-12-10",
         5610,
         null
       ]
@@ -30608,6 +31248,181 @@
       [
         "2026-12-09",
         1980,
+        null
+      ]
+    ],
+    "steam-specials:129576": [
+      [
+        "2026-12-10",
+        19.8,
+        null
+      ]
+    ],
+    "steam-specials:1150220": [
+      [
+        "2026-12-10",
+        23.8,
+        null
+      ]
+    ],
+    "steam-specials:1092790": [
+      [
+        "2026-12-10",
+        22,
+        null
+      ]
+    ],
+    "switch:70010000145324": [
+      [
+        "2026-12-10",
+        299,
+        null
+      ]
+    ],
+    "switch:70010000145257": [
+      [
+        "2026-12-10",
+        299,
+        null
+      ]
+    ],
+    "switch:70010000141107": [
+      [
+        "2026-12-10",
+        3990,
+        null
+      ]
+    ],
+    "switch:70010000141113": [
+      [
+        "2026-12-10",
+        3990,
+        null
+      ]
+    ],
+    "switch:70010000140890": [
+      [
+        "2026-12-10",
+        3990,
+        null
+      ]
+    ],
+    "switch:70010000140896": [
+      [
+        "2026-12-10",
+        3990,
+        null
+      ]
+    ],
+    "switch:70010000133954": [
+      [
+        "2026-12-10",
+        1199,
+        null
+      ]
+    ],
+    "switch:70010000137208": [
+      [
+        "2026-12-10",
+        399,
+        null
+      ]
+    ],
+    "switch:70010000145150": [
+      [
+        "2026-12-10",
+        700,
+        null
+      ]
+    ],
+    "switch:70010000144022": [
+      [
+        "2026-12-10",
+        2060,
+        null
+      ]
+    ],
+    "switch:70010000136376": [
+      [
+        "2026-12-10",
+        2060,
+        null
+      ]
+    ],
+    "switch:70010000129555": [
+      [
+        "2026-12-10",
+        1372,
+        null
+      ]
+    ],
+    "switch:70010000130078": [
+      [
+        "2026-12-10",
+        2550,
+        null
+      ]
+    ],
+    "switch:70010000135330": [
+      [
+        "2026-12-10",
+        600,
+        null
+      ]
+    ],
+    "switch:70010000128192": [
+      [
+        "2026-12-10",
+        1380,
+        null
+      ]
+    ],
+    "steam-specials:3797790": [
+      [
+        "2026-12-10",
+        48.4,
+        null
+      ]
+    ],
+    "switch:70010000120973": [
+      [
+        "2026-12-10",
+        4980,
+        null
+      ]
+    ],
+    "switch:70070000042179": [
+      [
+        "2026-12-10",
+        5980,
+        null
+      ]
+    ],
+    "switch:70010000138873": [
+      [
+        "2026-12-10",
+        4980,
+        null
+      ]
+    ],
+    "switch:70010000143296": [
+      [
+        "2026-12-10",
+        680,
+        null
+      ]
+    ],
+    "switch:70010000135308": [
+      [
+        "2026-12-10",
+        990,
+        null
+      ]
+    ],
+    "switch:70010000139789": [
+      [
+        "2026-12-10",
+        2200,
         null
       ]
     ]
