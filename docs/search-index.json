@@ -398,7 +398,7 @@
     "c": 35,
     "u": "https://store.steampowered.com/app/1245620/",
     "e": null,
-    "pl": 22950,
+    "pl": 25168,
     "lo": 193.7,
     "fk": null,
     "tg": [
@@ -804,7 +804,7 @@
     "c": 35,
     "u": "https://store.steampowered.com/app/1086940/",
     "e": null,
-    "pl": 26953,
+    "pl": 30716,
     "lo": 174.2,
     "fk": null,
     "tg": [
@@ -2140,7 +2140,7 @@
     "c": 30,
     "u": "https://store.steampowered.com/app/2358720/",
     "e": null,
-    "pl": 8719,
+    "pl": 9153,
     "lo": 187.6,
     "fk": null,
     "tg": [
@@ -4471,7 +4471,7 @@
     "c": 70,
     "u": "https://store.steampowered.com/app/1091500/",
     "e": null,
-    "pl": 34747,
+    "pl": 37151,
     "lo": 89.4,
     "fk": null,
     "tg": [
@@ -5016,6 +5016,29 @@
     "sd": null
   },
   {
+    "s": "appstore",
+    "i": "6826134864",
+    "n": "天临混元",
+    "ne": null,
+    "cur": "CNY",
+    "cv": null,
+    "p": 18,
+    "o": 18,
+    "c": 0,
+    "u": "https://apps.apple.com/cn/app/6826134864",
+    "e": null,
+    "pl": null,
+    "lo": null,
+    "fk": null,
+    "tg": [],
+    "zh": null,
+    "dv": null,
+    "pb": null,
+    "rd": null,
+    "mc": null,
+    "sd": null
+  },
+  {
     "s": "switch",
     "i": "70010000131895",
     "n": "天下統一恋の乱 LoveBallad～華の章～",
@@ -5384,7 +5407,7 @@
     "c": 60,
     "u": "https://store.steampowered.com/app/292030/",
     "e": null,
-    "pl": 10611,
+    "pl": 10996,
     "lo": 79.6,
     "fk": null,
     "tg": [
@@ -6850,6 +6873,31 @@
       "First-Person",
       "Dark",
       "Horror"
+    ],
+    "zh": "unknown",
+    "dv": null,
+    "pb": null,
+    "rd": null,
+    "mc": null,
+    "sd": null
+  },
+  {
+    "s": "xbox",
+    "i": "9NM8JC2ZNKMT",
+    "n": "Asterix & Obelix XXL Collection",
+    "ne": null,
+    "cur": "USD",
+    "cv": "https://store-images.s-microsoft.com/image/apps.3913.13692015384587424.21ccbc67-167c-42a1-ae96-bcb3dc11f91f.684ae167-bce7-4c98-b936-28f4bd7f9f58",
+    "p": 3.99,
+    "o": 39.99,
+    "c": 90,
+    "u": "https://www.microsoft.com/store/productId/9NM8JC2ZNKMT",
+    "e": null,
+    "pl": null,
+    "lo": null,
+    "fk": null,
+    "tg": [
+      "Action & adventure"
     ],
     "zh": "unknown",
     "dv": null,
@@ -12736,7 +12784,7 @@
     "c": 0,
     "u": "https://store.steampowered.com/app/2325290/",
     "e": null,
-    "pl": 2430,
+    "pl": 2219,
     "lo": null,
     "fk": "permanent",
     "tg": [
@@ -12861,6 +12909,36 @@
     "sd": null
   },
   {
+    "s": "steam",
+    "i": "413150",
+    "n": "Stardew Valley",
+    "ne": "Stardew Valley",
+    "cur": "CNY",
+    "cv": "https://cdn.cloudflare.steamstatic.com/steam/apps/413150/header.jpg",
+    "p": 28.8,
+    "o": 48,
+    "c": 40,
+    "u": "https://store.steampowered.com/app/413150/",
+    "e": null,
+    "pl": 53648,
+    "lo": 28.8,
+    "fk": null,
+    "tg": [
+      "独立",
+      "角色扮演",
+      "模拟",
+      "单人",
+      "多人",
+      "合作"
+    ],
+    "zh": true,
+    "dv": "ConcernedApe",
+    "pb": "ConcernedApe",
+    "rd": "2016 年 2 月 26 日",
+    "mc": 89,
+    "sd": "你继承了你爷爷在星露谷留下的老旧农场。带着爷爷留下的残旧工具和几枚硬币开始了你的新生活。你能适应这小镇上的生活并且将这个杂草丛生的老旧农场变成一个繁荣的家吗？"
+  },
+  {
     "s": "steam-specials",
     "i": "413150",
     "n": "Stardew Valley",
@@ -12882,36 +12960,6 @@
     "rd": null,
     "mc": null,
     "sd": null
-  },
-  {
-    "s": "steam",
-    "i": "413150",
-    "n": "Stardew Valley",
-    "ne": "Stardew Valley",
-    "cur": "CNY",
-    "cv": "https://cdn.cloudflare.steamstatic.com/steam/apps/413150/header.jpg",
-    "p": 28.8,
-    "o": 48,
-    "c": 40,
-    "u": "https://store.steampowered.com/app/413150/",
-    "e": null,
-    "pl": 50873,
-    "lo": 28.8,
-    "fk": null,
-    "tg": [
-      "独立",
-      "角色扮演",
-      "模拟",
-      "单人",
-      "多人",
-      "合作"
-    ],
-    "zh": true,
-    "dv": "ConcernedApe",
-    "pb": "ConcernedApe",
-    "rd": "2016 年 2 月 26 日",
-    "mc": 89,
-    "sd": "你继承了你爷爷在星露谷留下的老旧农场。带着爷爷留下的残旧工具和几枚硬币开始了你的新生活。你能适应这小镇上的生活并且将这个杂草丛生的老旧农场变成一个繁荣的家吗？"
   },
   {
     "s": "switch",
@@ -13524,7 +13572,7 @@
     "c": 50,
     "u": "https://store.steampowered.com/app/105600/",
     "e": null,
-    "pl": 25466,
+    "pl": 27568,
     "lo": 21,
     "fk": null,
     "tg": [
