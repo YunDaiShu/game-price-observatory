@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T05:51:52.742Z",
-  "generated_at_bj": "2026-12-23 13:51",
+  "generated_at": "2026-12-24T05:56:28.481Z",
+  "generated_at_bj": "2026-12-24 13:56",
   "timezone_display": "Asia/Shanghai (UTC+8)",
   "region": "CN",
   "counts": {
@@ -39,7 +39,7 @@
       "initial": 0,
       "cut": 0,
       "url": "https://apps.apple.com/cn/app/%E6%97%8B%E8%BD%AC%E9%9F%B3%E5%BE%8B-rotaeno/id6466390901?uo=4",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/13/ad/d913ad35-2380-e383-614b-8642bfe8eeda/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/1a/60/a71a6054-b004-20c9-27d2-a12ad96e79df/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "note": "付费榜曾出现，现价 0（判定为限时免费）",
       "name_en": "旋转音律 Rotaeno"
     },
@@ -437,6 +437,28 @@
     },
     {
       "promo_start": null,
+      "promo_end": "2027-01-19T14:59:59.000Z",
+      "tags": [],
+      "supports_zh": "unknown",
+      "lowest_price": null,
+      "is_new_low": null,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "JPY",
+      "source": "switch",
+      "id": "70070000042724",
+      "name": "Bowling Fever Deluxe Edition",
+      "price": 1600,
+      "initial": 25600,
+      "cut": 94,
+      "url": "https://store-jp.nintendo.com/list/software/70070000042724.html",
+      "cover": "https://img-eshop.cdn.nintendo.net/i/9d495ac5f1977284d20d3cc956dafadcf2127c63dded8926f1b528cc5c3de3e4.jpg",
+      "needs_base": null,
+      "release_date": "2026.12.24",
+      "region": "JP"
+    },
+    {
+      "promo_start": null,
       "promo_end": null,
       "tags": [
         "Indie",
@@ -637,7 +659,7 @@
     },
     {
       "promo_start": null,
-      "promo_end": "2027-01-16T14:59:59.000Z",
+      "promo_end": "2027-01-19T14:59:59.000Z",
       "tags": [],
       "supports_zh": "unknown",
       "lowest_price": null,
@@ -646,15 +668,15 @@
       "free_kind": null,
       "currency": "JPY",
       "source": "switch",
-      "id": "70070000043224",
-      "name": "nOS ニューオペレーティングシステム ウルトラレジェンド",
-      "price": 5857,
-      "initial": 85976,
-      "cut": 93,
-      "url": "https://store-jp.nintendo.com/list/software/70070000043224.html",
-      "cover": "https://img-eshop.cdn.nintendo.net/i/f0a4777d92978d740b8ea1297644b6958caee231712cfaf91c3eecab07947912.jpg",
+      "id": "70070000042370",
+      "name": "Urban Flow Legacy Edition",
+      "price": 1250,
+      "initial": 15625,
+      "cut": 92,
+      "url": "https://store-jp.nintendo.com/list/software/70070000042370.html",
+      "cover": "https://img-eshop.cdn.nintendo.net/i/1ca795d5cff586ea2ab22a29e6b81a4061dda93f4959d31bd60124c3440e25a4.jpg",
       "needs_base": null,
-      "release_date": "2026.12.21",
+      "release_date": "2026.12.24",
       "region": "JP"
     },
     {
@@ -725,28 +747,6 @@
     },
     {
       "promo_start": null,
-      "promo_end": "2027-01-16T14:59:59.000Z",
-      "tags": [],
-      "supports_zh": "unknown",
-      "lowest_price": null,
-      "is_new_low": null,
-      "players_online": null,
-      "free_kind": null,
-      "currency": "JPY",
-      "source": "switch",
-      "id": "70070000043227",
-      "name": "My Cozy Aquarium バイキング　コレクター　パック",
-      "price": 2124,
-      "initial": 15088,
-      "cut": 86,
-      "url": "https://store-jp.nintendo.com/list/software/70070000043227.html",
-      "cover": "https://img-eshop.cdn.nintendo.net/i/0a71f3a95ddf5d7c207b26b77feec4552e83af799317f7e1ec2d135a4392114f.jpg",
-      "needs_base": null,
-      "release_date": "2026.12.21",
-      "region": "JP"
-    },
-    {
-      "promo_start": null,
       "promo_end": null,
       "tags": [
         "Action & adventure",
@@ -792,8 +792,12 @@
     },
     {
       "promo_start": null,
-      "promo_end": "2027-01-15T14:59:59.000Z",
-      "tags": [],
+      "promo_end": "2027-01-17T13:59:59.000Z",
+      "tags": [
+        "アクション",
+        "アドベンチャー",
+        "アーケード"
+      ],
       "supports_zh": "unknown",
       "lowest_price": null,
       "is_new_low": null,
@@ -801,15 +805,15 @@
       "free_kind": null,
       "currency": "JPY",
       "source": "switch",
-      "id": "70070000042983",
-      "name": "Stuff it! 野菜　パック",
-      "price": 1099,
-      "initial": 6069,
-      "cut": 82,
-      "url": "https://store-jp.nintendo.com/list/software/70070000042983.html",
-      "cover": "https://img-eshop.cdn.nintendo.net/i/1c2b32611985c7b16f3f24b48059a8505f6614546005ab318998e51f39595168.jpg",
+      "id": "70010000071477",
+      "name": "サメ・サル・リス・恐竜・鳥・ハチの大バトル！",
+      "price": 599,
+      "initial": 3588,
+      "cut": 83,
+      "url": "https://store-jp.nintendo.com/list/software/70010000071477.html",
+      "cover": "https://img-eshop.cdn.nintendo.net/i/73f8e90a10ef183d627c77bd4639df6e8554e1fc4536ab0fa5207744ce1ad4e6.jpg",
       "needs_base": null,
-      "release_date": "2026.12.20",
+      "release_date": "2027.1.7",
       "region": "JP"
     },
     {
@@ -879,107 +883,11 @@
     },
     {
       "promo_start": null,
-      "promo_end": "2027-01-10T13:59:59.000Z",
-      "tags": [
-        "アドベンチャー",
-        "パズル",
-        "アクション"
-      ],
-      "supports_zh": "unknown",
-      "lowest_price": null,
-      "is_new_low": null,
-      "players_online": null,
-      "free_kind": null,
-      "currency": "JPY",
-      "source": "switch",
-      "id": "70010000134167",
-      "name": "Forgotten Treasures",
-      "price": 999,
-      "initial": 4990,
-      "cut": 80,
-      "url": "https://store-jp.nintendo.com/list/software/70010000134167.html",
-      "cover": "https://img-eshop.cdn.nintendo.net/i/5bc318a4d80dc14525b6ba31efc6f33db3081460b37c8166c26deb2589a4a1d5.jpg",
-      "needs_base": null,
-      "release_date": "2026.12.25",
-      "region": "JP"
-    },
-    {
-      "promo_start": null,
-      "promo_end": "2027-01-12T13:59:59.000Z",
-      "tags": [
-        "シューティング",
-        "アクション",
-        "アーケード"
-      ],
-      "supports_zh": "unknown",
-      "lowest_price": null,
-      "is_new_low": null,
-      "players_online": null,
-      "free_kind": null,
-      "currency": "JPY",
-      "source": "switch",
-      "id": "70010000123070",
-      "name": "Misbloody Definitive Edition",
-      "price": 1450,
-      "initial": 7200,
-      "cut": 80,
-      "url": "https://store-jp.nintendo.com/list/software/70010000123070.html",
-      "cover": "https://img-eshop.cdn.nintendo.net/i/0fab9207e3cb388eab6bcd3f12528beeeb4b1662b7cff0cd8df5c2507d0933b9.jpg",
-      "needs_base": null,
-      "release_date": "2026.12.25",
-      "region": "JP"
-    },
-    {
-      "promo_start": null,
-      "promo_end": "2027-01-15T14:59:59.000Z",
-      "tags": [],
-      "supports_zh": "unknown",
-      "lowest_price": null,
-      "is_new_low": null,
-      "players_online": null,
-      "free_kind": null,
-      "currency": "JPY",
-      "source": "switch",
-      "id": "70070000043218",
-      "name": "My Cozy Room 植物好き　エディション",
-      "price": 1489,
-      "initial": 7415,
-      "cut": 80,
-      "url": "https://store-jp.nintendo.com/list/software/70070000043218.html",
-      "cover": "https://img-eshop.cdn.nintendo.net/i/82244f33d5a3e553ad33ef1f80759b16e64cfc7e0c34c9ddcd3111f4945b9892.jpg",
-      "needs_base": null,
-      "release_date": "2026.12.20",
-      "region": "JP"
-    },
-    {
-      "promo_start": null,
-      "promo_end": "2027-01-17T14:59:59.000Z",
-      "tags": [],
-      "supports_zh": "unknown",
-      "lowest_price": null,
-      "is_new_low": null,
-      "players_online": null,
-      "free_kind": null,
-      "currency": "JPY",
-      "source": "switch",
-      "id": "70070000043230",
-      "name": "ザ・トレフリックファミリー. 完全版",
-      "price": 1754,
-      "initial": 7711,
-      "cut": 77,
-      "url": "https://store-jp.nintendo.com/list/software/70070000043230.html",
-      "cover": "https://img-eshop.cdn.nintendo.net/i/cee9411e923280f6a620183478997d6608963c457cbcf94e90b7ad2098897e59.jpg",
-      "needs_base": null,
-      "release_date": "2026.12.22",
-      "region": "JP"
-    },
-    {
-      "promo_start": null,
-      "promo_end": "2027-02-14T14:59:59.000Z",
+      "promo_end": "2027-01-19T14:59:59.000Z",
       "tags": [
         "シミュレーション",
-        "アーケード",
-        "学習"
+        "実用",
+        "ストラテジー"
       ],
       "supports_zh": "unknown",
       "lowest_price": null,
@@ -988,13 +896,39 @@
       "free_kind": null,
       "currency": "JPY",
       "source": "switch",
-      "id": "70010000137185",
-      "name": "Dino Park Sims",
-      "price": 1999,
-      "initial": 8008,
+      "id": "70010000138815",
+      "name": "Toy Wash",
+      "price": 1098,
+      "initial": 4842,
+      "cut": 77,
+      "url": "https://store-jp.nintendo.com/list/software/70010000138815.html",
+      "cover": "https://img-eshop.cdn.nintendo.net/i/8bd01f223b1e75fb501453f39e0ddf934032bd9320f5d0b8471376c03fc5136e.jpg",
+      "needs_base": null,
+      "release_date": "2026.12.24",
+      "region": "JP"
+    },
+    {
+      "promo_start": null,
+      "promo_end": "2027-01-17T13:59:59.000Z",
+      "tags": [
+        "ストラテジー",
+        "シミュレーション",
+        "アドベンチャー"
+      ],
+      "supports_zh": "unknown",
+      "lowest_price": null,
+      "is_new_low": null,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "JPY",
+      "source": "switch",
+      "id": "70010000137989",
+      "name": "100th Dawn: Farm & Defense",
+      "price": 1000,
+      "initial": 4000,
       "cut": 75,
-      "url": "https://store-jp.nintendo.com/list/software/70010000137185.html",
-      "cover": "https://img-eshop.cdn.nintendo.net/i/376a86eb34a718d357e4af554034e51686831d3076310ba96403243bf0e3acd5.jpg",
+      "url": "https://store-jp.nintendo.com/list/software/70010000137989.html",
+      "cover": "https://img-eshop.cdn.nintendo.net/i/b4290a4ba6fb0f22141ec5c32c5a1303576f3f001f087aa147f7dfedbf04d72b.jpg",
       "needs_base": null,
       "release_date": "2027.1.7",
       "region": "JP"
@@ -1109,28 +1043,6 @@
     },
     {
       "promo_start": null,
-      "promo_end": "2027-01-17T14:59:59.000Z",
-      "tags": [],
-      "supports_zh": "unknown",
-      "lowest_price": null,
-      "is_new_low": null,
-      "players_online": null,
-      "free_kind": null,
-      "currency": "JPY",
-      "source": "switch",
-      "id": "70070000043221",
-      "name": "フィット　マイ　キャット キティクルー エディション",
-      "price": 1564,
-      "initial": 6131,
-      "cut": 74,
-      "url": "https://store-jp.nintendo.com/list/software/70070000043221.html",
-      "cover": "https://img-eshop.cdn.nintendo.net/i/92029cae5f6fd4a770ca853785843e8b9d637cc143ab348fd42cebaf3c861a5d.jpg",
-      "needs_base": null,
-      "release_date": "2026.12.22",
-      "region": "JP"
-    },
-    {
-      "promo_start": null,
       "promo_end": "2027-01-04T18:00:00.000Z",
       "tags": [],
       "supports_zh": "unknown",
@@ -1151,6 +1063,32 @@
     },
     {
       "promo_start": null,
+      "promo_end": "2027-01-13T14:59:59.000Z",
+      "tags": [
+        "アーケード",
+        "シミュレーション",
+        "スポーツ"
+      ],
+      "supports_zh": "unknown",
+      "lowest_price": null,
+      "is_new_low": null,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "JPY",
+      "source": "switch",
+      "id": "70010000114508",
+      "name": "3D MiniGolf - Makeover-Edition",
+      "price": 3490,
+      "initial": 11633,
+      "cut": 70,
+      "url": "https://store-jp.nintendo.com/list/software/70010000114508.html",
+      "cover": "https://img-eshop.cdn.nintendo.net/i/8585af234ca4845bac014357fd4866eb050c9d22924efce47005f2b4a914130f.jpg",
+      "needs_base": null,
+      "release_date": "2026.12.24",
+      "region": "JP"
+    },
+    {
+      "promo_start": null,
       "promo_end": null,
       "tags": [
         "角色扮演",
@@ -1163,7 +1101,7 @@
       "supports_zh": true,
       "lowest_price": 89.4,
       "is_new_low": false,
-      "players_online": 37151,
+      "players_online": 37876,
       "free_kind": null,
       "currency": "CNY",
       "source": "steam",
@@ -1224,6 +1162,32 @@
       "url": "https://www.microsoft.com/store/productId/9NDW00T8MN1Z",
       "cover": "https://store-images.s-microsoft.com/image/apps.9278.13611289990736308.d204dd3f-8e5c-46d8-9dfe-f2f33356ef93.6cac9593-13f8-4ae2-aeb3-0a58d83648ad",
       "region": "US"
+    },
+    {
+      "promo_start": null,
+      "promo_end": "2027-01-27T14:59:59.000Z",
+      "tags": [
+        "パズル",
+        "実用",
+        "その他"
+      ],
+      "supports_zh": "unknown",
+      "lowest_price": null,
+      "is_new_low": null,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "JPY",
+      "source": "switch",
+      "id": "70010000147125",
+      "name": "Kawaii Girls 2: College Cutie",
+      "price": 1200,
+      "initial": 3609,
+      "cut": 67,
+      "url": "https://store-jp.nintendo.com/list/software/70010000147125.html",
+      "cover": "https://img-eshop.cdn.nintendo.net/i/d938bb43b6915d15c4f6802da2ef38ab4290acf66764b05e9f0b11b6eb7b3d9f.jpg",
+      "needs_base": null,
+      "release_date": "2026.12.24",
+      "region": "JP"
     },
     {
       "promo_start": null,
@@ -1315,32 +1279,6 @@
     },
     {
       "promo_start": null,
-      "promo_end": "2027-01-09T13:59:59.000Z",
-      "tags": [
-        "パズル",
-        "その他",
-        "ストラテジー"
-      ],
-      "supports_zh": "unknown",
-      "lowest_price": null,
-      "is_new_low": null,
-      "players_online": null,
-      "free_kind": null,
-      "currency": "JPY",
-      "source": "switch",
-      "id": "70010000139809",
-      "name": "Miracles of Jesus",
-      "price": 777,
-      "initial": 2033,
-      "cut": 62,
-      "url": "https://store-jp.nintendo.com/list/software/70010000139809.html",
-      "cover": "https://img-eshop.cdn.nintendo.net/i/1f24334fda5445db521e30015daae17f1bc246ad7c2e99d3078675e2277d8a91.jpg",
-      "needs_base": null,
-      "release_date": "2026.12.25",
-      "region": "JP"
-    },
-    {
-      "promo_start": null,
       "promo_end": null,
       "tags": [
         "角色扮演",
@@ -1353,7 +1291,7 @@
       "supports_zh": true,
       "lowest_price": 79.6,
       "is_new_low": false,
-      "players_online": 10996,
+      "players_online": 11226,
       "free_kind": null,
       "currency": "CNY",
       "source": "steam",
@@ -1372,6 +1310,32 @@
       "initial": 199,
       "cut": 60,
       "name_en": "The Witcher 3: Wild Hunt — Remastered"
+    },
+    {
+      "promo_start": null,
+      "promo_end": "2027-01-14T14:59:59.000Z",
+      "tags": [
+        "パズル",
+        "シミュレーション",
+        "ストラテジー"
+      ],
+      "supports_zh": "unknown",
+      "lowest_price": null,
+      "is_new_low": null,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "JPY",
+      "source": "switch",
+      "id": "70010000142414",
+      "name": "Dark Fantasy Girls 4",
+      "price": 1499,
+      "initial": 3751,
+      "cut": 60,
+      "url": "https://store-jp.nintendo.com/list/software/70010000142414.html",
+      "cover": "https://img-eshop.cdn.nintendo.net/i/823449b508c0936cb37defc25371fd31aae34dfb52cc9f2215b8c75a0844c92b.jpg",
+      "needs_base": null,
+      "release_date": "2026.12.24",
+      "region": "JP"
     },
     {
       "promo_start": null,
@@ -1485,6 +1449,28 @@
     },
     {
       "promo_start": null,
+      "promo_end": "2027-01-19T14:59:59.000Z",
+      "tags": [],
+      "supports_zh": "unknown",
+      "lowest_price": null,
+      "is_new_low": null,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "JPY",
+      "source": "switch",
+      "id": "70050000085175",
+      "name": "Lumi: 霧の中の猫 - 毛色パック",
+      "price": 449,
+      "initial": 916,
+      "cut": 51,
+      "url": "https://store-jp.nintendo.com/list/software/70050000085175.html",
+      "cover": "https://img-eshop.cdn.nintendo.net/i/3ab81ecc8e9c9782bed8f36ed04677c799dc7e854f1eaf5e7402eb02ee1539e2.jpg",
+      "needs_base": null,
+      "release_date": "2026.12.24",
+      "region": "JP"
+    },
+    {
+      "promo_start": null,
       "promo_end": "2027-01-08T14:59:59.000Z",
       "tags": [
         "ロールプレイング",
@@ -1510,6 +1496,31 @@
     },
     {
       "promo_start": null,
+      "promo_end": "2027-01-13T14:59:59.000Z",
+      "tags": [
+        "アーケード",
+        "パズル"
+      ],
+      "supports_zh": "unknown",
+      "lowest_price": null,
+      "is_new_low": null,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "JPY",
+      "source": "switch",
+      "id": "70010000087788",
+      "name": "排水大作戦 (Ready, Set, Plumb!)",
+      "price": 1179,
+      "initial": 2360,
+      "cut": 50,
+      "url": "https://store-jp.nintendo.com/list/software/70010000087788.html",
+      "cover": "https://img-eshop.cdn.nintendo.net/i/4ef15f980baee7ac549734ce1afe4da100f568854824ba1027ba1c3e381290bd.jpg",
+      "needs_base": null,
+      "release_date": "2026.12.24",
+      "region": "JP"
+    },
+    {
+      "promo_start": null,
       "promo_end": null,
       "tags": [
         "Strategy"
@@ -1529,31 +1540,6 @@
       "url": "https://www.microsoft.com/store/productId/9NN144QSW0T0",
       "cover": "https://store-images.s-microsoft.com/image/apps.11424.13752337963608113.3c47c041-f989-44b0-87bf-b7fd43360a66.e07102a4-ad1e-4312-a9b6-404362943ce4",
       "region": "US"
-    },
-    {
-      "promo_start": null,
-      "promo_end": "2027-01-04T14:59:59.000Z",
-      "tags": [
-        "アドベンチャー",
-        "アクション"
-      ],
-      "supports_zh": "unknown",
-      "lowest_price": null,
-      "is_new_low": null,
-      "players_online": null,
-      "free_kind": null,
-      "currency": "JPY",
-      "source": "switch",
-      "id": "70010000126737",
-      "name": "Ancestors: The Humankind Odyssey",
-      "price": 5380,
-      "initial": 10800,
-      "cut": 50,
-      "url": "https://store-jp.nintendo.com/list/software/70010000126737.html",
-      "cover": "https://img-eshop.cdn.nintendo.net/i/d3e4c16c2c5595a2478536a87f01b72a32454472e3bdfadb71bea02cd005fcbf.jpg",
-      "needs_base": null,
-      "release_date": "2026.12.9",
-      "region": "JP"
     },
     {
       "promo_start": null,
@@ -1699,7 +1685,7 @@
       "supports_zh": true,
       "lowest_price": 21,
       "is_new_low": false,
-      "players_online": 27568,
+      "players_online": 27979,
       "free_kind": null,
       "currency": "CNY",
       "source": "steam",
@@ -1763,6 +1749,32 @@
     },
     {
       "promo_start": null,
+      "promo_end": "2026-12-31T14:59:59.000Z",
+      "tags": [
+        "アクション",
+        "アドベンチャー",
+        "パズル"
+      ],
+      "supports_zh": "unknown",
+      "lowest_price": null,
+      "is_new_low": null,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "JPY",
+      "source": "switch",
+      "id": "70010000135171",
+      "name": "Big Hops Together",
+      "price": 2300,
+      "initial": 3833,
+      "cut": 40,
+      "url": "https://store-jp.nintendo.com/list/software/70010000135171.html",
+      "cover": "https://img-eshop.cdn.nintendo.net/i/8468fcbd1f36c8b88615fb87a6b84fd4b4860a6d6d28b1b2a8098c3a69cc6423.jpg",
+      "needs_base": null,
+      "release_date": "2026.12.24",
+      "region": "JP"
+    },
+    {
+      "promo_start": null,
       "promo_end": null,
       "tags": [
         "Shooter",
@@ -1799,7 +1811,7 @@
       "supports_zh": true,
       "lowest_price": 28.8,
       "is_new_low": false,
-      "players_online": 53648,
+      "players_online": 53310,
       "free_kind": null,
       "currency": "CNY",
       "source": "steam",
@@ -1863,62 +1875,6 @@
     },
     {
       "promo_start": null,
-      "promo_end": "2027-03-09T14:59:59.000Z",
-      "tags": [],
-      "supports_zh": "unknown",
-      "lowest_price": null,
-      "is_new_low": null,
-      "players_online": null,
-      "free_kind": null,
-      "currency": "JPY",
-      "source": "switch",
-      "id": "70050000086189",
-      "name": "もっと新春あそびパック",
-      "price": 500,
-      "initial": 833,
-      "cut": 40,
-      "url": "https://store-jp.nintendo.com/list/software/70050000086189.html",
-      "cover": "https://img-eshop.cdn.nintendo.net/i/13794517a23de12b8dd6b0d91ee059d4ca186f3a51ae44bcfeef1feb267579ca.jpg",
-      "needs_base": null,
-      "release_date": "2026.12.25",
-      "region": "JP"
-    },
-    {
-      "promo_start": null,
-      "promo_end": null,
-      "tags": [
-        "动作",
-        "角色扮演",
-        "单人",
-        "多人",
-        "玩家对战",
-        "线上玩家对战"
-      ],
-      "supports_zh": true,
-      "lowest_price": 193.7,
-      "is_new_low": false,
-      "players_online": 25168,
-      "free_kind": null,
-      "currency": "CNY",
-      "source": "steam",
-      "id": "1245620",
-      "name": "艾尔登法环",
-      "url": "https://store.steampowered.com/app/1245620/",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg",
-      "developer": "FromSoftware, Inc.",
-      "publishers": "FromSoftware, Inc.、Bandai Namco Entertainment",
-      "release_date": "2022 年 2 月 24 日",
-      "short_desc": "艾尔登法环是以正统黑暗奇幻世界为舞台的动作RPG游戏。 走进辽阔的场景与地下迷宫探索未知，挑战困难重重的险境，享受克服困境时的成就感吧。 不仅如此，登场角色之间的利害关系谱成的群像剧，更是不容错过。",
-      "metacritic": 94,
-      "always_show": false,
-      "free": false,
-      "price": 193.7,
-      "initial": 298,
-      "cut": 35,
-      "name_en": "ELDEN RING"
-    },
-    {
-      "promo_start": null,
       "promo_end": "2027-01-04T18:00:00.000Z",
       "tags": [],
       "supports_zh": "unknown",
@@ -1941,6 +1897,40 @@
       "promo_start": null,
       "promo_end": null,
       "tags": [
+        "动作",
+        "角色扮演",
+        "单人",
+        "多人",
+        "玩家对战",
+        "线上玩家对战"
+      ],
+      "supports_zh": true,
+      "lowest_price": 193.7,
+      "is_new_low": false,
+      "players_online": 26115,
+      "free_kind": null,
+      "currency": "CNY",
+      "source": "steam",
+      "id": "1245620",
+      "name": "艾尔登法环",
+      "url": "https://store.steampowered.com/app/1245620/",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg",
+      "developer": "FromSoftware, Inc.",
+      "publishers": "FromSoftware, Inc.、Bandai Namco Entertainment",
+      "release_date": "2022 年 2 月 24 日",
+      "short_desc": "艾尔登法环是以正统黑暗奇幻世界为舞台的动作RPG游戏。 走进辽阔的场景与地下迷宫探索未知，挑战困难重重的险境，享受克服困境时的成就感吧。 不仅如此，登场角色之间的利害关系谱成的群像剧，更是不容错过。",
+      "metacritic": 94,
+      "always_show": false,
+      "free": false,
+      "price": 193.7,
+      "initial": 298,
+      "cut": 35,
+      "name_en": "ELDEN RING"
+    },
+    {
+      "promo_start": null,
+      "promo_end": null,
+      "tags": [
         "冒险",
         "角色扮演",
         "策略",
@@ -1951,7 +1941,7 @@
       "supports_zh": true,
       "lowest_price": 174.2,
       "is_new_low": false,
-      "players_online": 30716,
+      "players_online": 31735,
       "free_kind": null,
       "currency": "CNY",
       "source": "steam",
@@ -2015,28 +2005,6 @@
     },
     {
       "promo_start": null,
-      "promo_end": "2027-03-09T14:59:59.000Z",
-      "tags": [],
-      "supports_zh": "unknown",
-      "lowest_price": null,
-      "is_new_low": null,
-      "players_online": null,
-      "free_kind": null,
-      "currency": "JPY",
-      "source": "switch",
-      "id": "70070000042936",
-      "name": "すごろくお正月パーティ＋もっと新春あそびセット",
-      "price": 1500,
-      "initial": 2250,
-      "cut": 33,
-      "url": "https://store-jp.nintendo.com/list/software/70070000042936.html",
-      "cover": "https://img-eshop.cdn.nintendo.net/i/5c34455d61a7be8517f631270bce60335066aa0e8e1f8366b9944067a7746890.jpg",
-      "needs_base": null,
-      "release_date": "2026.12.25",
-      "region": "JP"
-    },
-    {
-      "promo_start": null,
       "promo_end": null,
       "tags": [
         "动作",
@@ -2049,7 +2017,7 @@
       "supports_zh": true,
       "lowest_price": 187.6,
       "is_new_low": false,
-      "players_online": 9153,
+      "players_online": 9317,
       "free_kind": null,
       "currency": "CNY",
       "source": "steam",
@@ -2071,32 +2039,7 @@
     },
     {
       "promo_start": null,
-      "promo_end": "2027-01-10T14:59:59.000Z",
-      "tags": [
-        "シミュレーション",
-        "アクション"
-      ],
-      "supports_zh": "unknown",
-      "lowest_price": null,
-      "is_new_low": null,
-      "players_online": null,
-      "free_kind": null,
-      "currency": "JPY",
-      "source": "switch",
-      "id": "70010000141608",
-      "name": "絨毯を洗うゲーム",
-      "price": 990,
-      "initial": 1420,
-      "cut": 30,
-      "url": "https://store-jp.nintendo.com/list/software/70010000141608.html",
-      "cover": "https://img-eshop.cdn.nintendo.net/i/2f6e646a5bc5701e5cd26591c33d469887d801b87277d021daf2d5047f726e00.jpg",
-      "needs_base": null,
-      "release_date": "2026.11.19",
-      "region": "JP"
-    },
-    {
-      "promo_start": null,
-      "promo_end": "2027-02-17T14:59:59.000Z",
+      "promo_end": "2027-02-14T14:59:59.000Z",
       "tags": [
         "アドベンチャー"
       ],
@@ -2107,15 +2050,39 @@
       "free_kind": null,
       "currency": "JPY",
       "source": "switch",
-      "id": "70010000129555",
-      "name": "BatteryNote",
-      "price": 1372,
-      "initial": 1961,
+      "id": "70010000144752",
+      "name": "例外配達",
+      "price": 990,
+      "initial": 1420,
       "cut": 30,
-      "url": "https://store-jp.nintendo.com/list/software/70010000129555.html",
-      "cover": "https://img-eshop.cdn.nintendo.net/i/f81acca1fd4f7e5a7abb2c091816826df0af6a82cccaa4afc916ae040e28a67c.jpg",
+      "url": "https://store-jp.nintendo.com/list/software/70010000144752.html",
+      "cover": "https://img-eshop.cdn.nintendo.net/i/ce61f4d41c2f7c9f481765644d748e190aba7872fa3f0c61ad374f913249764b.jpg",
       "needs_base": null,
-      "release_date": "2027.2.4",
+      "release_date": "2026.12.24",
+      "region": "JP"
+    },
+    {
+      "promo_start": null,
+      "promo_end": "2027-02-14T14:59:59.000Z",
+      "tags": [
+        "アドベンチャー"
+      ],
+      "supports_zh": "unknown",
+      "lowest_price": null,
+      "is_new_low": null,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "JPY",
+      "source": "switch",
+      "id": "70010000145814",
+      "name": "例外配達",
+      "price": 990,
+      "initial": 1420,
+      "cut": 30,
+      "url": "https://store-jp.nintendo.com/list/software/70010000145814.html",
+      "cover": "https://img-eshop.cdn.nintendo.net/i/ce61f4d41c2f7c9f481765644d748e190aba7872fa3f0c61ad374f913249764b.jpg",
+      "needs_base": null,
+      "release_date": "2026.12.24",
       "region": "JP"
     },
     {
@@ -2350,6 +2317,32 @@
     },
     {
       "promo_start": null,
+      "promo_end": "2027-03-09T14:59:59.000Z",
+      "tags": [
+        "アクション",
+        "パーティー",
+        "パズル"
+      ],
+      "supports_zh": "unknown",
+      "lowest_price": null,
+      "is_new_low": null,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "JPY",
+      "source": "switch",
+      "id": "70010000145423",
+      "name": "作って！ステーキ",
+      "price": 700,
+      "initial": 980,
+      "cut": 29,
+      "url": "https://store-jp.nintendo.com/list/software/70010000145423.html",
+      "cover": "https://img-eshop.cdn.nintendo.net/i/fc47cf3086fcf6d56c00b59de2973246b531a88ef73e7ccd00b0b5063fef90c1.jpg",
+      "needs_base": null,
+      "release_date": "2027.1.7",
+      "region": "JP"
+    },
+    {
+      "promo_start": null,
       "promo_end": "2026-12-27T14:59:59.000Z",
       "tags": [],
       "supports_zh": "unknown",
@@ -2394,11 +2387,11 @@
     },
     {
       "promo_start": null,
-      "promo_end": "2027-01-19T14:59:59.000Z",
+      "promo_end": "2027-01-19T13:59:59.000Z",
       "tags": [
-        "アクション",
-        "パーティー",
-        "コミュニケーション"
+        "シミュレーション",
+        "ストラテジー",
+        "その他"
       ],
       "supports_zh": "unknown",
       "lowest_price": null,
@@ -2407,15 +2400,41 @@
       "free_kind": null,
       "currency": "JPY",
       "source": "switch",
-      "id": "70010000144144",
-      "name": "ボクらの消しゴム落とし4 オンラインバトル Nintendo Switch 2 Edition",
-      "price": 800,
-      "initial": 1067,
+      "id": "70010000147886",
+      "name": "コースタル コージー ファーム Coastal Cozy Farm",
+      "price": 1340,
+      "initial": 1797,
       "cut": 25,
-      "url": "https://store-jp.nintendo.com/list/software/70010000144144.html",
-      "cover": "https://img-eshop.cdn.nintendo.net/i/f4c33ddd3db7386246e74c1924c022667971700927bb89aefb8e314df7417769.jpg",
+      "url": "https://store-jp.nintendo.com/list/software/70010000147886.html",
+      "cover": "https://img-eshop.cdn.nintendo.net/i/483ecb9d3ba3bae6abfbdc186bd76fc8371c06f8ec3bdf4e47c0d9a2369ca723.jpg",
       "needs_base": null,
-      "release_date": "2026.11.19",
+      "release_date": "2027.1.7",
+      "region": "JP"
+    },
+    {
+      "promo_start": null,
+      "promo_end": "2027-01-20T14:59:59.000Z",
+      "tags": [
+        "パーティー",
+        "アクション",
+        "テーブル"
+      ],
+      "supports_zh": "unknown",
+      "lowest_price": null,
+      "is_new_low": null,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "JPY",
+      "source": "switch",
+      "id": "70010000146378",
+      "name": "みんなでわいわいむかし遊び 30種類のパーティーゲーム",
+      "price": 990,
+      "initial": 1321,
+      "cut": 25,
+      "url": "https://store-jp.nintendo.com/list/software/70010000146378.html",
+      "cover": "https://img-eshop.cdn.nintendo.net/i/1cb906eb9647b961767390651b8373e9ce8ef7d00898bc7f95a144846621907e.jpg",
+      "needs_base": null,
+      "release_date": "2026.12.24",
       "region": "JP"
     },
     {
@@ -2486,58 +2505,6 @@
     },
     {
       "promo_start": null,
-      "promo_end": "2027-01-12T13:59:59.000Z",
-      "tags": [
-        "ストラテジー",
-        "アクション",
-        "その他"
-      ],
-      "supports_zh": "unknown",
-      "lowest_price": null,
-      "is_new_low": null,
-      "players_online": null,
-      "free_kind": null,
-      "currency": "JPY",
-      "source": "switch",
-      "id": "70010000117072",
-      "name": "Dice People",
-      "price": 980,
-      "initial": 1231,
-      "cut": 20,
-      "url": "https://store-jp.nintendo.com/list/software/70010000117072.html",
-      "cover": "https://img-eshop.cdn.nintendo.net/i/10051edb7facd1c2d0b6a0017c4423bed90130f6ed0932679dd60c8e851a9975.jpg",
-      "needs_base": null,
-      "release_date": "2026.12.25",
-      "region": "JP"
-    },
-    {
-      "promo_start": null,
-      "promo_end": "2027-01-20T14:59:59.000Z",
-      "tags": [
-        "シミュレーション",
-        "アドベンチャー",
-        "ロールプレイング"
-      ],
-      "supports_zh": "unknown",
-      "lowest_price": null,
-      "is_new_low": null,
-      "players_online": null,
-      "free_kind": null,
-      "currency": "JPY",
-      "source": "switch",
-      "id": "70010000073325",
-      "name": "Everholm",
-      "price": 1700,
-      "initial": 2125,
-      "cut": 20,
-      "url": "https://store-jp.nintendo.com/list/software/70010000073325.html",
-      "cover": "https://img-eshop.cdn.nintendo.net/i/c089f9f50ebabe317d0c0df2a77a56d746154279266f5425b017b6c60cf39a3e.jpg",
-      "needs_base": null,
-      "release_date": "2027.1.7",
-      "region": "JP"
-    },
-    {
-      "promo_start": null,
       "promo_end": "2027-01-04T14:59:59.000Z",
       "tags": [
         "ロールプレイング",
@@ -2590,6 +2557,32 @@
     },
     {
       "promo_start": null,
+      "promo_end": "2027-01-06T14:59:59.000Z",
+      "tags": [
+        "シミュレーション",
+        "ストラテジー",
+        "ロールプレイング"
+      ],
+      "supports_zh": "unknown",
+      "lowest_price": null,
+      "is_new_low": null,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "JPY",
+      "source": "switch",
+      "id": "70010000119725",
+      "name": "Vivid World / ビビッドワールド",
+      "price": 2300,
+      "initial": 2875,
+      "cut": 20,
+      "url": "https://store-jp.nintendo.com/list/software/70010000119725.html",
+      "cover": "https://img-eshop.cdn.nintendo.net/i/f977952359f33a03f3928188bf6eb20e922be67d37c66566eb28f3f09c4dea11.jpg",
+      "needs_base": null,
+      "release_date": "2026.12.24",
+      "region": "JP"
+    },
+    {
+      "promo_start": null,
       "promo_end": "2027-01-04T14:59:59.000Z",
       "tags": [
         "コミュニケーション",
@@ -2616,9 +2609,11 @@
     },
     {
       "promo_start": null,
-      "promo_end": "2027-02-15T14:59:59.000Z",
+      "promo_end": "2027-01-16T13:59:59.000Z",
       "tags": [
-        "アドベンチャー"
+        "シミュレーション",
+        "アクション",
+        "その他"
       ],
       "supports_zh": "unknown",
       "lowest_price": null,
@@ -2627,15 +2622,15 @@
       "free_kind": null,
       "currency": "JPY",
       "source": "switch",
-      "id": "70010000147245",
-      "name": "ミカクテイ事件の観測者-Demons'Timeline-",
-      "price": 1500,
-      "initial": 1875,
-      "cut": 20,
-      "url": "https://store-jp.nintendo.com/list/software/70010000147245.html",
-      "cover": "https://img-eshop.cdn.nintendo.net/i/c939d4f67f8bd9e219dd71cf0cc3468b9116321e9e8dcf9b8f1f892011163381.jpg",
+      "id": "70010000137240",
+      "name": "Garbage Man",
+      "price": 400,
+      "initial": 447,
+      "cut": 11,
+      "url": "https://store-jp.nintendo.com/list/software/70010000137240.html",
+      "cover": "https://img-eshop.cdn.nintendo.net/i/f7331a7aadcd6a20d6201f447a2181e62b61a8f5b798fbd9d57053a18c745d58.jpg",
       "needs_base": null,
-      "release_date": "2026.12.24",
+      "release_date": "2027.1.7",
       "region": "JP"
     },
     {
@@ -2682,6 +2677,54 @@
       "cut": 10,
       "url": "https://store-jp.nintendo.com/list/software/70070000042179.html",
       "cover": "https://img-eshop.cdn.nintendo.net/i/2eb8afbd28cda5e7d7432af7cc8f22f13b3f694dd7beb18873cd4a5f61c400d8.jpg",
+      "needs_base": null,
+      "release_date": "2027.1.28",
+      "region": "JP"
+    },
+    {
+      "promo_start": null,
+      "promo_end": "2027-01-27T14:59:59.000Z",
+      "tags": [
+        "アドベンチャー"
+      ],
+      "supports_zh": "unknown",
+      "lowest_price": null,
+      "is_new_low": null,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "JPY",
+      "source": "switch",
+      "id": "70010000133067",
+      "name": "君色パトラIF",
+      "price": 3300,
+      "initial": 3667,
+      "cut": 10,
+      "url": "https://store-jp.nintendo.com/list/software/70010000133067.html",
+      "cover": "https://img-eshop.cdn.nintendo.net/i/18f1937ee0a958bc2282b5e20b5713b1463642b4cb14b9a857162b6bf37c108e.jpg",
+      "needs_base": null,
+      "release_date": "2027.1.28",
+      "region": "JP"
+    },
+    {
+      "promo_start": null,
+      "promo_end": "2027-01-27T14:59:59.000Z",
+      "tags": [
+        "アドベンチャー"
+      ],
+      "supports_zh": "unknown",
+      "lowest_price": null,
+      "is_new_low": null,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "JPY",
+      "source": "switch",
+      "id": "70010000138714",
+      "name": "VIRTUAL ENCORE",
+      "price": 3960,
+      "initial": 4405,
+      "cut": 10,
+      "url": "https://store-jp.nintendo.com/list/software/70010000138714.html",
+      "cover": "https://img-eshop.cdn.nintendo.net/i/63ed68de80a90b1d3b7f02cca79ea0086dd906a5f749b4eba8cfd8dc543049e8.jpg",
       "needs_base": null,
       "release_date": "2027.1.28",
       "region": "JP"
@@ -2737,12 +2780,8 @@
     },
     {
       "promo_start": null,
-      "promo_end": "2027-01-17T14:59:59.000Z",
-      "tags": [
-        "学習",
-        "実用",
-        "トレーニング"
-      ],
+      "promo_end": "2027-03-08T14:59:59.000Z",
+      "tags": [],
       "supports_zh": "unknown",
       "lowest_price": null,
       "is_new_low": null,
@@ -2750,15 +2789,15 @@
       "free_kind": null,
       "currency": "JPY",
       "source": "switch",
-      "id": "70010000139507",
-      "name": "この国旗、本物？世界の国旗常識クイズ",
-      "price": 420,
-      "initial": 467,
+      "id": "70070000040473",
+      "name": "エイリアン：ファイアーチーム エリート2 - 40th Anniversaryプレミアムエディション",
+      "price": 6490,
+      "initial": 7212,
       "cut": 10,
-      "url": "https://store-jp.nintendo.com/list/software/70010000139507.html",
-      "cover": "https://img-eshop.cdn.nintendo.net/i/0ff5a6fdb808023d4386f55b168427820c099517df698b8f74e74c9ae8361a31.jpg",
+      "url": "https://store-jp.nintendo.com/list/software/70070000040473.html",
+      "cover": "https://img-eshop.cdn.nintendo.net/i/cf918ecbb01907392fe040352ab04d337e094d0bb4c44f7e2c48f3546a8e4067.jpg",
       "needs_base": null,
-      "release_date": "2026.12.24",
+      "release_date": "2027.3.9",
       "region": "JP"
     },
     {
@@ -2876,32 +2915,6 @@
       "cover": "https://img-eshop.cdn.nintendo.net/i/99717833d710d37e3da5183ae2aadd82438fe2bb4f2f15bde2e7fab437c616f7.jpg",
       "needs_base": null,
       "release_date": "2026.12.17",
-      "region": "JP"
-    },
-    {
-      "promo_start": null,
-      "promo_end": "2026-12-23T14:59:59.000Z",
-      "tags": [
-        "パーティー",
-        "コミュニケーション",
-        "パズル"
-      ],
-      "supports_zh": "unknown",
-      "lowest_price": null,
-      "is_new_low": null,
-      "players_online": null,
-      "free_kind": null,
-      "currency": "JPY",
-      "source": "switch",
-      "id": "70010000137715",
-      "name": "みんなで探せ！マドリカ不動産の出口",
-      "price": 1650,
-      "initial": 1833,
-      "cut": 10,
-      "url": "https://store-jp.nintendo.com/list/software/70010000137715.html",
-      "cover": "https://img-eshop.cdn.nintendo.net/i/e4661542bec1aecd86107cc359b008428fe9b4ba8419fccfa813b860d840f471.jpg",
-      "needs_base": null,
-      "release_date": "2026.12.24",
       "region": "JP"
     },
     {
@@ -3093,7 +3106,7 @@
       "supports_zh": true,
       "lowest_price": null,
       "is_new_low": null,
-      "players_online": 2219,
+      "players_online": 2185,
       "free_kind": "permanent",
       "currency": "CNY",
       "source": "steam",
@@ -3593,6 +3606,11 @@
         "2026-12-22",
         29.16,
         null
+      ],
+      [
+        "2026-12-23",
+        29.16,
+        null
       ]
     ],
     "steam-specials:1304930": [
@@ -4085,6 +4103,11 @@
       ],
       [
         "2026-12-22",
+        74.5,
+        null
+      ],
+      [
+        "2026-12-23",
         74.5,
         null
       ]
@@ -6066,6 +6089,11 @@
         "2026-12-22",
         6,
         null
+      ],
+      [
+        "2026-12-23",
+        6,
+        null
       ]
     ],
     "appstore:6446614518": [
@@ -6346,6 +6374,11 @@
       ],
       [
         "2026-12-22",
+        15,
+        null
+      ],
+      [
+        "2026-12-23",
         15,
         null
       ]
@@ -6630,6 +6663,11 @@
         "2026-12-22",
         24,
         null
+      ],
+      [
+        "2026-12-23",
+        24,
+        null
       ]
     ],
     "appstore:6757729278": [
@@ -6910,6 +6948,11 @@
       ],
       [
         "2026-12-22",
+        12,
+        null
+      ],
+      [
+        "2026-12-23",
         12,
         null
       ]
@@ -7421,6 +7464,11 @@
         "2026-12-22",
         12,
         null
+      ],
+      [
+        "2026-12-23",
+        12,
+        null
       ]
     ],
     "appstore:6749045841": [
@@ -7703,6 +7751,11 @@
         "2026-12-22",
         15,
         null
+      ],
+      [
+        "2026-12-23",
+        15,
+        null
       ]
     ],
     "appstore:1452113719": [
@@ -7983,6 +8036,11 @@
       ],
       [
         "2026-12-22",
+        6,
+        null
+      ],
+      [
+        "2026-12-23",
         6,
         null
       ]
@@ -9005,6 +9063,11 @@
         "2026-12-22",
         3.99,
         null
+      ],
+      [
+        "2026-12-23",
+        3.99,
+        null
       ]
     ],
     "xbox:9MW10GX140N1": [
@@ -9434,6 +9497,11 @@
         "2026-12-22",
         12.49,
         null
+      ],
+      [
+        "2026-12-23",
+        12.49,
+        null
       ]
     ],
     "xbox:9MWNNM41MB6D": [
@@ -9709,6 +9777,11 @@
       ],
       [
         "2026-12-22",
+        19.99,
+        null
+      ],
+      [
+        "2026-12-23",
         19.99,
         null
       ]
@@ -10132,6 +10205,11 @@
         "2026-12-22",
         23.99,
         null
+      ],
+      [
+        "2026-12-23",
+        23.99,
+        null
       ]
     ],
     "xbox:9NBH81H3VB7P": [
@@ -10409,6 +10487,11 @@
         "2026-12-22",
         95.99,
         null
+      ],
+      [
+        "2026-12-23",
+        95.99,
+        null
       ]
     ],
     "xbox:9NN144QSW0T0": [
@@ -10684,6 +10767,11 @@
       ],
       [
         "2026-12-22",
+        24.99,
+        null
+      ],
+      [
+        "2026-12-23",
         24.99,
         null
       ]
@@ -11457,6 +11545,11 @@
         "2026-12-22",
         31.99,
         null
+      ],
+      [
+        "2026-12-23",
+        31.99,
+        null
       ]
     ],
     "xbox:9MTLKM2DJMZ2": [
@@ -11734,6 +11827,11 @@
         "2026-12-22",
         39.99,
         null
+      ],
+      [
+        "2026-12-23",
+        39.99,
+        null
       ]
     ],
     "xbox:9N4XW3N02MNJ": [
@@ -12009,6 +12107,11 @@
       ],
       [
         "2026-12-22",
+        89.99,
+        null
+      ],
+      [
+        "2026-12-23",
         89.99,
         null
       ]
@@ -12941,6 +13044,11 @@
         "2026-12-22",
         49.99,
         null
+      ],
+      [
+        "2026-12-23",
+        49.99,
+        null
       ]
     ],
     "xbox:9NJN1MC1X5FK": [
@@ -13509,6 +13617,11 @@
         "2026-12-22",
         31.49,
         null
+      ],
+      [
+        "2026-12-23",
+        31.49,
+        null
       ]
     ],
     "xbox:9PJ15D3RDXMV": [
@@ -13784,6 +13897,11 @@
       ],
       [
         "2026-12-22",
+        41.99,
+        null
+      ],
+      [
+        "2026-12-23",
         41.99,
         null
       ]
@@ -14063,6 +14181,11 @@
         "2026-12-22",
         139.99,
         null
+      ],
+      [
+        "2026-12-23",
+        139.99,
+        null
       ]
     ],
     "xbox:9N7MNF1QC3X4": [
@@ -14338,6 +14461,11 @@
       ],
       [
         "2026-12-22",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-23",
         69.99,
         null
       ]
@@ -14617,6 +14745,11 @@
         "2026-12-22",
         90.99,
         null
+      ],
+      [
+        "2026-12-23",
+        90.99,
+        null
       ]
     ],
     "xbox:9MV69L4JSD31": [
@@ -14892,6 +15025,11 @@
       ],
       [
         "2026-12-22",
+        19.99,
+        null
+      ],
+      [
+        "2026-12-23",
         19.99,
         null
       ]
@@ -15421,6 +15559,11 @@
       ],
       [
         "2026-12-22",
+        14.99,
+        null
+      ],
+      [
+        "2026-12-23",
         14.99,
         null
       ]
@@ -16478,6 +16621,11 @@
         "2026-12-22",
         8.99,
         null
+      ],
+      [
+        "2026-12-23",
+        8.99,
+        null
       ]
     ],
     "switch:70010000137931": [
@@ -16660,6 +16808,11 @@
       ],
       [
         "2026-12-22",
+        3,
+        null
+      ],
+      [
+        "2026-12-23",
         3,
         null
       ]
@@ -16874,6 +17027,11 @@
         "2026-12-22",
         2,
         null
+      ],
+      [
+        "2026-12-23",
+        2,
+        null
       ]
     ],
     "gog:2137859649": [
@@ -17064,6 +17222,11 @@
       ],
       [
         "2026-12-22",
+        2,
+        null
+      ],
+      [
+        "2026-12-23",
         2,
         null
       ]
@@ -17316,6 +17479,11 @@
       ],
       [
         "2026-12-22",
+        2,
+        null
+      ],
+      [
+        "2026-12-23",
         2,
         null
       ]
@@ -17580,6 +17748,11 @@
         "2026-12-22",
         1,
         null
+      ],
+      [
+        "2026-12-23",
+        1,
+        null
       ]
     ],
     "gog:1462182139": [
@@ -17785,6 +17958,11 @@
       ],
       [
         "2026-12-22",
+        3,
+        null
+      ],
+      [
+        "2026-12-23",
         3,
         null
       ]
@@ -17994,6 +18172,11 @@
         "2026-12-22",
         2,
         null
+      ],
+      [
+        "2026-12-23",
+        2,
+        null
       ]
     ],
     "gog:1323998332": [
@@ -18199,6 +18382,11 @@
       ],
       [
         "2026-12-22",
+        2,
+        null
+      ],
+      [
+        "2026-12-23",
         2,
         null
       ]
@@ -18411,6 +18599,11 @@
       ],
       [
         "2026-12-22",
+        7,
+        null
+      ],
+      [
+        "2026-12-23",
         7,
         null
       ]
@@ -18685,6 +18878,11 @@
         "2026-12-22",
         5,
         null
+      ],
+      [
+        "2026-12-23",
+        5,
+        null
       ]
     ],
     "gog:1599346921": [
@@ -18957,6 +19155,11 @@
         "2026-12-22",
         8,
         null
+      ],
+      [
+        "2026-12-23",
+        8,
+        null
       ]
     ],
     "gog:1170675521": [
@@ -19224,6 +19427,11 @@
         "2026-12-22",
         3,
         null
+      ],
+      [
+        "2026-12-23",
+        3,
+        null
       ]
     ],
     "gog:1638321975": [
@@ -19429,6 +19637,11 @@
       ],
       [
         "2026-12-22",
+        5,
+        null
+      ],
+      [
+        "2026-12-23",
         5,
         null
       ]
@@ -21720,6 +21933,11 @@
         "2026-12-22",
         193.7,
         22950
+      ],
+      [
+        "2026-12-23",
+        193.7,
+        25168
       ]
     ],
     "steam:1086940": [
@@ -21992,6 +22210,11 @@
         "2026-12-22",
         174.2,
         26953
+      ],
+      [
+        "2026-12-23",
+        174.2,
+        30716
       ]
     ],
     "steam:2358720": [
@@ -22264,6 +22487,11 @@
         "2026-12-22",
         187.6,
         8719
+      ],
+      [
+        "2026-12-23",
+        187.6,
+        9153
       ]
     ],
     "steam:1091500": [
@@ -22536,6 +22764,11 @@
         "2026-12-22",
         89.4,
         34747
+      ],
+      [
+        "2026-12-23",
+        89.4,
+        37151
       ]
     ],
     "steam:292030": [
@@ -22808,6 +23041,11 @@
         "2026-12-22",
         79.6,
         10611
+      ],
+      [
+        "2026-12-23",
+        79.6,
+        10996
       ]
     ],
     "steam:413150": [
@@ -23080,6 +23318,11 @@
         "2026-12-22",
         28.8,
         50873
+      ],
+      [
+        "2026-12-23",
+        28.8,
+        53648
       ]
     ],
     "steam:105600": [
@@ -23352,6 +23595,11 @@
         "2026-12-22",
         21,
         25466
+      ],
+      [
+        "2026-12-23",
+        21,
+        27568
       ]
     ],
     "switch:70050000081337": [
@@ -24018,6 +24266,11 @@
         "2026-12-22",
         33.49,
         null
+      ],
+      [
+        "2026-12-23",
+        33.49,
+        null
       ]
     ],
     "epic:3be0a0d8479946d78f60d90c9442a0b4": [
@@ -24324,6 +24577,11 @@
       ],
       [
         "2026-12-22",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-23",
         69.99,
         null
       ]
@@ -28756,6 +29014,11 @@
         "2026-12-22",
         1,
         null
+      ],
+      [
+        "2026-12-23",
+        1,
+        null
       ]
     ],
     "steam-specials:817628": [
@@ -29723,6 +29986,11 @@
         "2026-12-22",
         990,
         null
+      ],
+      [
+        "2026-12-23",
+        990,
+        null
       ]
     ],
     "switch:70010000137027": [
@@ -29925,6 +30193,11 @@
       ],
       [
         "2026-12-22",
+        800,
+        null
+      ],
+      [
+        "2026-12-23",
         800,
         null
       ]
@@ -30818,6 +31091,11 @@
         "2026-12-22",
         39.6,
         null
+      ],
+      [
+        "2026-12-23",
+        39.6,
+        null
       ]
     ],
     "xbox:9N97RC576957": [
@@ -31200,6 +31478,11 @@
         "2026-12-22",
         14.99,
         null
+      ],
+      [
+        "2026-12-23",
+        14.99,
+        null
       ]
     ],
     "xbox:9MVBJ3NX67DS": [
@@ -31552,6 +31835,11 @@
         "2026-12-22",
         69.99,
         null
+      ],
+      [
+        "2026-12-23",
+        69.99,
+        null
       ]
     ],
     "xbox:9NFC7H34D632": [
@@ -31682,6 +31970,11 @@
       ],
       [
         "2026-12-22",
+        21,
+        null
+      ],
+      [
+        "2026-12-23",
         21,
         null
       ]
@@ -32126,6 +32419,11 @@
         "2026-12-22",
         69.75,
         null
+      ],
+      [
+        "2026-12-23",
+        69.75,
+        null
       ]
     ],
     "steam-specials:2001120": [
@@ -32208,6 +32506,11 @@
         "2026-12-22",
         118.8,
         null
+      ],
+      [
+        "2026-12-23",
+        118.8,
+        null
       ]
     ],
     "steam-specials:1086940": [
@@ -32268,6 +32571,11 @@
       ],
       [
         "2026-12-22",
+        174.2,
+        null
+      ],
+      [
+        "2026-12-23",
         174.2,
         null
       ]
@@ -32403,6 +32711,11 @@
         "2026-12-22",
         2,
         null
+      ],
+      [
+        "2026-12-23",
+        2,
+        null
       ]
     ],
     "gog:1313679424": [
@@ -32498,6 +32811,11 @@
       ],
       [
         "2026-12-22",
+        2,
+        null
+      ],
+      [
+        "2026-12-23",
         2,
         null
       ]
@@ -33604,6 +33922,11 @@
       ],
       [
         "2026-12-22",
+        89.4,
+        null
+      ],
+      [
+        "2026-12-23",
         89.4,
         null
       ]
@@ -35445,6 +35768,11 @@
         "2026-12-22",
         1640,
         null
+      ],
+      [
+        "2026-12-23",
+        1640,
+        null
       ]
     ],
     "steam-specials:1623730": [
@@ -35656,6 +35984,11 @@
         "2026-12-22",
         5380,
         null
+      ],
+      [
+        "2026-12-23",
+        5380,
+        null
       ]
     ],
     "switch:70070000041640": [
@@ -35726,6 +36059,11 @@
       ],
       [
         "2026-12-22",
+        5610,
+        null
+      ],
+      [
+        "2026-12-23",
         5610,
         null
       ]
@@ -36130,6 +36468,11 @@
         "2026-12-17",
         1372,
         null
+      ],
+      [
+        "2026-12-23",
+        1372,
+        null
       ]
     ],
     "switch:70010000130078": [
@@ -36195,6 +36538,11 @@
       ],
       [
         "2026-12-22",
+        2550,
+        null
+      ],
+      [
+        "2026-12-23",
         2550,
         null
       ]
@@ -36320,6 +36668,11 @@
         "2026-12-22",
         4980,
         null
+      ],
+      [
+        "2026-12-23",
+        4980,
+        null
       ]
     ],
     "switch:70070000042179": [
@@ -36387,6 +36740,11 @@
         "2026-12-22",
         5980,
         null
+      ],
+      [
+        "2026-12-23",
+        5980,
+        null
       ]
     ],
     "switch:70010000138873": [
@@ -36452,6 +36810,11 @@
       ],
       [
         "2026-12-22",
+        4980,
+        null
+      ],
+      [
+        "2026-12-23",
         4980,
         null
       ]
@@ -36577,6 +36940,11 @@
         "2026-12-22",
         1,
         null
+      ],
+      [
+        "2026-12-23",
+        1,
+        null
       ]
     ],
     "gog:1922431071": [
@@ -36637,6 +37005,11 @@
       ],
       [
         "2026-12-22",
+        3,
+        null
+      ],
+      [
+        "2026-12-23",
         3,
         null
       ]
@@ -36701,6 +37074,11 @@
         "2026-12-22",
         5,
         null
+      ],
+      [
+        "2026-12-23",
+        5,
+        null
       ]
     ],
     "gog:1613568205": [
@@ -36763,6 +37141,11 @@
         "2026-12-22",
         3,
         null
+      ],
+      [
+        "2026-12-23",
+        3,
+        null
       ]
     ],
     "gog:1497661846": [
@@ -36823,6 +37206,11 @@
       ],
       [
         "2026-12-22",
+        5,
+        null
+      ],
+      [
+        "2026-12-23",
         5,
         null
       ]
@@ -36983,6 +37371,11 @@
         "2026-12-22",
         1900,
         null
+      ],
+      [
+        "2026-12-23",
+        1900,
+        null
       ]
     ],
     "switch:70070000041442": [
@@ -37043,6 +37436,11 @@
       ],
       [
         "2026-12-22",
+        2470,
+        null
+      ],
+      [
+        "2026-12-23",
         2470,
         null
       ]
@@ -37259,6 +37657,11 @@
         "2026-12-22",
         900,
         null
+      ],
+      [
+        "2026-12-23",
+        900,
+        null
       ]
     ],
     "steam-specials:448510": [
@@ -37367,6 +37770,11 @@
         "2026-12-22",
         10980,
         null
+      ],
+      [
+        "2026-12-23",
+        10980,
+        null
       ]
     ],
     "switch:70010000142554": [
@@ -37462,6 +37870,11 @@
         "2026-12-22",
         2800,
         null
+      ],
+      [
+        "2026-12-23",
+        2800,
+        null
       ]
     ],
     "switch:70050000082258": [
@@ -37502,6 +37915,11 @@
       ],
       [
         "2026-12-22",
+        2310,
+        null
+      ],
+      [
+        "2026-12-23",
         2310,
         null
       ]
@@ -37546,6 +37964,11 @@
         "2026-12-22",
         2310,
         null
+      ],
+      [
+        "2026-12-23",
+        2310,
+        null
       ]
     ],
     "switch:70010000133793": [
@@ -37588,6 +38011,11 @@
         "2026-12-22",
         8690,
         null
+      ],
+      [
+        "2026-12-23",
+        8690,
+        null
       ]
     ],
     "switch:70010000134167": [
@@ -37618,6 +38046,11 @@
       ],
       [
         "2026-12-22",
+        999,
+        null
+      ],
+      [
+        "2026-12-23",
         999,
         null
       ]
@@ -37652,6 +38085,11 @@
         "2026-12-22",
         1450,
         null
+      ],
+      [
+        "2026-12-23",
+        1450,
+        null
       ]
     ],
     "switch:70010000137185": [
@@ -37682,6 +38120,11 @@
       ],
       [
         "2026-12-22",
+        1999,
+        null
+      ],
+      [
+        "2026-12-23",
         1999,
         null
       ]
@@ -37721,6 +38164,11 @@
       ],
       [
         "2026-12-22",
+        777,
+        null
+      ],
+      [
+        "2026-12-23",
         777,
         null
       ]
@@ -37809,6 +38257,11 @@
         "2026-12-22",
         2.99,
         null
+      ],
+      [
+        "2026-12-23",
+        2.99,
+        null
       ]
     ],
     "xbox:9P5JQ1XPRGN6": [
@@ -37862,6 +38315,11 @@
         "2026-12-22",
         500,
         null
+      ],
+      [
+        "2026-12-23",
+        500,
+        null
       ]
     ],
     "switch:70070000042936": [
@@ -37894,6 +38352,11 @@
         "2026-12-22",
         1500,
         null
+      ],
+      [
+        "2026-12-23",
+        1500,
+        null
       ]
     ],
     "switch:70010000146120": [
@@ -37924,6 +38387,11 @@
       ],
       [
         "2026-12-22",
+        1640,
+        null
+      ],
+      [
+        "2026-12-23",
         1640,
         null
       ]
@@ -37979,6 +38447,11 @@
         "2026-12-22",
         980,
         null
+      ],
+      [
+        "2026-12-23",
+        980,
+        null
       ]
     ],
     "switch:70010000073325": [
@@ -38011,6 +38484,11 @@
         "2026-12-22",
         1700,
         null
+      ],
+      [
+        "2026-12-23",
+        1700,
+        null
       ]
     ],
     "switch:70010000142324": [
@@ -38041,6 +38519,11 @@
       ],
       [
         "2026-12-22",
+        2800,
+        null
+      ],
+      [
+        "2026-12-23",
         2800,
         null
       ]
@@ -38158,6 +38641,11 @@
         "2026-12-22",
         420,
         null
+      ],
+      [
+        "2026-12-23",
+        420,
+        null
       ]
     ],
     "switch:70010000137715": [
@@ -38190,6 +38678,11 @@
         "2026-12-22",
         1650,
         null
+      ],
+      [
+        "2026-12-23",
+        1650,
+        null
       ]
     ],
     "xbox:9MX03XXGRSB4": [
@@ -38215,6 +38708,11 @@
       ],
       [
         "2026-12-22",
+        1.99,
+        null
+      ],
+      [
+        "2026-12-23",
         1.99,
         null
       ]
@@ -38271,6 +38769,11 @@
         "2026-12-22",
         4.49,
         null
+      ],
+      [
+        "2026-12-23",
+        4.49,
+        null
       ]
     ],
     "switch:70070000043214": [
@@ -38322,6 +38825,11 @@
         "2026-12-22",
         11.99,
         null
+      ],
+      [
+        "2026-12-23",
+        11.99,
+        null
       ]
     ],
     "xbox:9NHDFTCL691C": [
@@ -38347,6 +38855,11 @@
       ],
       [
         "2026-12-22",
+        5.99,
+        null
+      ],
+      [
+        "2026-12-23",
         5.99,
         null
       ]
@@ -38376,6 +38889,11 @@
         "2026-12-22",
         24.99,
         null
+      ],
+      [
+        "2026-12-23",
+        24.99,
+        null
       ]
     ],
     "xbox:9NDW00T8MN1Z": [
@@ -38401,6 +38919,11 @@
       ],
       [
         "2026-12-22",
+        23.09,
+        null
+      ],
+      [
+        "2026-12-23",
         23.09,
         null
       ]
@@ -38430,6 +38953,11 @@
         "2026-12-22",
         31.49,
         null
+      ],
+      [
+        "2026-12-23",
+        31.49,
+        null
       ]
     ],
     "xbox:9MZ0SR207MG8": [
@@ -38455,6 +38983,11 @@
       ],
       [
         "2026-12-22",
+        19.99,
+        null
+      ],
+      [
+        "2026-12-23",
         19.99,
         null
       ]
@@ -38484,6 +39017,11 @@
         "2026-12-22",
         19.99,
         null
+      ],
+      [
+        "2026-12-23",
+        19.99,
+        null
       ]
     ],
     "switch:70010000098359": [
@@ -38509,6 +39047,11 @@
       ],
       [
         "2026-12-22",
+        5478,
+        null
+      ],
+      [
+        "2026-12-23",
         5478,
         null
       ]
@@ -38538,6 +39081,11 @@
         "2026-12-22",
         34.99,
         null
+      ],
+      [
+        "2026-12-23",
+        34.99,
+        null
       ]
     ],
     "xbox:9N6184JJ7NSG": [
@@ -38563,6 +39111,11 @@
       ],
       [
         "2026-12-22",
+        2.99,
+        null
+      ],
+      [
+        "2026-12-23",
         2.99,
         null
       ]
@@ -38599,6 +39152,11 @@
         "2026-12-22",
         7678,
         null
+      ],
+      [
+        "2026-12-23",
+        7678,
+        null
       ]
     ],
     "xbox:9P7ZBF3S7PSS": [
@@ -38624,6 +39182,11 @@
       ],
       [
         "2026-12-22",
+        35.99,
+        null
+      ],
+      [
+        "2026-12-23",
         35.99,
         null
       ]
@@ -38653,6 +39216,11 @@
         "2026-12-22",
         28.8,
         null
+      ],
+      [
+        "2026-12-23",
+        28.8,
+        null
       ]
     ],
     "steam-specials:1245620": [
@@ -38678,6 +39246,11 @@
       ],
       [
         "2026-12-22",
+        193.7,
+        null
+      ],
+      [
+        "2026-12-23",
         193.7,
         null
       ]
@@ -38724,6 +39297,11 @@
         "2026-12-22",
         18.89,
         null
+      ],
+      [
+        "2026-12-23",
+        18.89,
+        null
       ]
     ],
     "xbox:9N78VXSP217Q": [
@@ -38749,6 +39327,11 @@
       ],
       [
         "2026-12-22",
+        15.99,
+        null
+      ],
+      [
+        "2026-12-23",
         15.99,
         null
       ]
@@ -38778,6 +39361,11 @@
         "2026-12-22",
         7.99,
         null
+      ],
+      [
+        "2026-12-23",
+        7.99,
+        null
       ]
     ],
     "switch:70010000147245": [
@@ -38805,6 +39393,11 @@
         "2026-12-22",
         1500,
         null
+      ],
+      [
+        "2026-12-23",
+        1500,
+        null
       ]
     ],
     "switch:70070000042983": [
@@ -38820,6 +39413,11 @@
       ],
       [
         "2026-12-22",
+        1099,
+        null
+      ],
+      [
+        "2026-12-23",
         1099,
         null
       ]
@@ -38839,6 +39437,11 @@
         "2026-12-22",
         1489,
         null
+      ],
+      [
+        "2026-12-23",
+        1489,
+        null
       ]
     ],
     "switch:70070000043224": [
@@ -38849,6 +39452,11 @@
       ],
       [
         "2026-12-22",
+        5857,
+        null
+      ],
+      [
+        "2026-12-23",
         5857,
         null
       ]
@@ -38863,11 +39471,21 @@
         "2026-12-22",
         2124,
         null
+      ],
+      [
+        "2026-12-23",
+        2124,
+        null
       ]
     ],
     "switch:70070000043230": [
       [
         "2026-12-22",
+        1754,
+        null
+      ],
+      [
+        "2026-12-23",
         1754,
         null
       ]
@@ -38877,12 +39495,29 @@
         "2026-12-22",
         1564,
         null
+      ],
+      [
+        "2026-12-23",
+        1564,
+        null
       ]
     ],
     "switch:70010000141130": [
       [
         "2026-12-22",
         2640,
+        null
+      ],
+      [
+        "2026-12-23",
+        2640,
+        null
+      ]
+    ],
+    "xbox:9NM8JC2ZNKMT": [
+      [
+        "2026-12-23",
+        3.99,
         null
       ]
     ]
