@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T06:05:37.323Z",
-  "generated_at_bj": "2026-12-30 14:05",
+  "generated_at": "2026-12-31T06:05:16.290Z",
+  "generated_at_bj": "2026-12-31 14:05",
   "timezone_display": "Asia/Shanghai (UTC+8)",
   "region": "CN",
   "counts": {
@@ -965,6 +965,32 @@
     },
     {
       "promo_start": null,
+      "promo_end": "2027-01-14T14:59:59.000Z",
+      "tags": [
+        "パズル",
+        "シミュレーション",
+        "ストラテジー"
+      ],
+      "supports_zh": "unknown",
+      "lowest_price": null,
+      "is_new_low": null,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "JPY",
+      "source": "switch",
+      "id": "70010000140908",
+      "name": "Hentai Puzzle Club 2",
+      "price": 2999,
+      "initial": 15015,
+      "cut": 80,
+      "url": "https://store-jp.nintendo.com/list/software/70010000140908.html",
+      "cover": "https://img-eshop.cdn.nintendo.net/i/9a9ebe3912bc580cafbaa82d0da393dff812a2ccf42e4c16e6c0c9a0d66fca6d.jpg",
+      "needs_base": null,
+      "release_date": "2026.12.24",
+      "region": "JP"
+    },
+    {
+      "promo_start": null,
       "promo_end": "2027-01-19T14:59:59.000Z",
       "tags": [
         "シミュレーション",
@@ -1125,26 +1151,6 @@
     },
     {
       "promo_start": null,
-      "promo_end": "2027-01-04T18:00:00.000Z",
-      "tags": [],
-      "supports_zh": "unknown",
-      "lowest_price": 29.16,
-      "is_new_low": false,
-      "players_online": null,
-      "free_kind": null,
-      "currency": "CNY",
-      "source": "steam-specials",
-      "id": "1326470",
-      "name": "Sons Of The Forest",
-      "free": false,
-      "price": 29.16,
-      "initial": 108,
-      "cut": 73,
-      "url": "https://store.steampowered.com/app/1326470/",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1326470/header.jpg"
-    },
-    {
-      "promo_start": null,
       "promo_end": "2027-01-13T14:59:59.000Z",
       "tags": [
         "アーケード",
@@ -1203,7 +1209,7 @@
       "supports_zh": true,
       "lowest_price": 89.4,
       "is_new_low": false,
-      "players_online": 38125,
+      "players_online": 39732,
       "free_kind": null,
       "currency": "CNY",
       "source": "steam",
@@ -1373,7 +1379,7 @@
       "supports_zh": true,
       "lowest_price": 79.6,
       "is_new_low": false,
-      "players_online": 11345,
+      "players_online": 11738,
       "free_kind": null,
       "currency": "CNY",
       "source": "steam",
@@ -1767,7 +1773,7 @@
       "supports_zh": true,
       "lowest_price": 21,
       "is_new_low": false,
-      "players_online": 31337,
+      "players_online": 32316,
       "free_kind": null,
       "currency": "CNY",
       "source": "steam",
@@ -1857,6 +1863,31 @@
     },
     {
       "promo_start": null,
+      "promo_end": "2027-02-01T14:59:59.000Z",
+      "tags": [
+        "アドベンチャー",
+        "ロールプレイング"
+      ],
+      "supports_zh": "unknown",
+      "lowest_price": null,
+      "is_new_low": null,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "JPY",
+      "source": "switch",
+      "id": "70010000141242",
+      "name": "RPG風これが勇者の生きる道",
+      "price": 1500,
+      "initial": 2500,
+      "cut": 40,
+      "url": "https://store-jp.nintendo.com/list/software/70010000141242.html",
+      "cover": "https://img-eshop.cdn.nintendo.net/i/33e4853dbf4b22b528b524e75a3763415328bf78700cb6e13aa1fc01fb643c7d.jpg",
+      "needs_base": null,
+      "release_date": "2026.12.24",
+      "region": "JP"
+    },
+    {
+      "promo_start": null,
       "promo_end": null,
       "tags": [
         "Shooter",
@@ -1881,6 +1912,26 @@
     },
     {
       "promo_start": null,
+      "promo_end": "2027-01-04T18:00:00.000Z",
+      "tags": [],
+      "supports_zh": "unknown",
+      "lowest_price": 28.8,
+      "is_new_low": false,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "CNY",
+      "source": "steam-specials",
+      "id": "413150",
+      "name": "Stardew Valley",
+      "free": false,
+      "price": 28.8,
+      "initial": 48,
+      "cut": 40,
+      "url": "https://store.steampowered.com/app/413150/",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/413150/header.jpg"
+    },
+    {
+      "promo_start": null,
       "promo_end": null,
       "tags": [
         "独立",
@@ -1893,7 +1944,7 @@
       "supports_zh": true,
       "lowest_price": 28.8,
       "is_new_low": false,
-      "players_online": 57499,
+      "players_online": 56827,
       "free_kind": null,
       "currency": "CNY",
       "source": "steam",
@@ -1912,26 +1963,6 @@
       "initial": 48,
       "cut": 40,
       "name_en": "Stardew Valley"
-    },
-    {
-      "promo_start": null,
-      "promo_end": "2027-01-04T18:00:00.000Z",
-      "tags": [],
-      "supports_zh": "unknown",
-      "lowest_price": 28.8,
-      "is_new_low": false,
-      "players_online": null,
-      "free_kind": null,
-      "currency": "CNY",
-      "source": "steam-specials",
-      "id": "413150",
-      "name": "Stardew Valley",
-      "free": false,
-      "price": 28.8,
-      "initial": 48,
-      "cut": 40,
-      "url": "https://store.steampowered.com/app/413150/",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/413150/header.jpg"
     },
     {
       "promo_start": null,
@@ -1989,7 +2020,7 @@
       "supports_zh": true,
       "lowest_price": 193.7,
       "is_new_low": false,
-      "players_online": 30734,
+      "players_online": 32385,
       "free_kind": null,
       "currency": "CNY",
       "source": "steam",
@@ -2008,40 +2039,6 @@
       "initial": 298,
       "cut": 35,
       "name_en": "ELDEN RING"
-    },
-    {
-      "promo_start": null,
-      "promo_end": null,
-      "tags": [
-        "冒险",
-        "角色扮演",
-        "策略",
-        "单人",
-        "多人",
-        "合作"
-      ],
-      "supports_zh": true,
-      "lowest_price": 174.2,
-      "is_new_low": false,
-      "players_online": 36686,
-      "free_kind": null,
-      "currency": "CNY",
-      "source": "steam",
-      "id": "1086940",
-      "name": "博德之门3",
-      "url": "https://store.steampowered.com/app/1086940/",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1086940/header.jpg",
-      "developer": "Larian Studios",
-      "publishers": "Larian Studios",
-      "release_date": "2023 年 8 月 3 日",
-      "short_desc": "《博德之门3》是一款以“龙与地下城”世界为背景的、强调故事与队伍冒险体验的角色扮演游戏。你的每一个选择，都会编织出一段关于同伴与背叛、生存与牺牲，以及至上力量诱惑的故事。",
-      "metacritic": 96,
-      "always_show": false,
-      "free": false,
-      "price": 174.2,
-      "initial": 268,
-      "cut": 35,
-      "name_en": "Baldur's Gate 3"
     },
     {
       "promo_start": null,
@@ -2067,6 +2064,40 @@
       "promo_start": null,
       "promo_end": null,
       "tags": [
+        "冒险",
+        "角色扮演",
+        "策略",
+        "单人",
+        "多人",
+        "合作"
+      ],
+      "supports_zh": true,
+      "lowest_price": 174.2,
+      "is_new_low": false,
+      "players_online": 38699,
+      "free_kind": null,
+      "currency": "CNY",
+      "source": "steam",
+      "id": "1086940",
+      "name": "博德之门3",
+      "url": "https://store.steampowered.com/app/1086940/",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1086940/header.jpg",
+      "developer": "Larian Studios",
+      "publishers": "Larian Studios",
+      "release_date": "2023 年 8 月 3 日",
+      "short_desc": "《博德之门3》是一款以“龙与地下城”世界为背景的、强调故事与队伍冒险体验的角色扮演游戏。你的每一个选择，都会编织出一段关于同伴与背叛、生存与牺牲，以及至上力量诱惑的故事。",
+      "metacritic": 96,
+      "always_show": false,
+      "free": false,
+      "price": 174.2,
+      "initial": 268,
+      "cut": 35,
+      "name_en": "Baldur's Gate 3"
+    },
+    {
+      "promo_start": null,
+      "promo_end": null,
+      "tags": [
         "Action & adventure"
       ],
       "supports_zh": "unknown",
@@ -2087,6 +2118,26 @@
     },
     {
       "promo_start": null,
+      "promo_end": "2027-01-04T18:00:00.000Z",
+      "tags": [],
+      "supports_zh": "unknown",
+      "lowest_price": 187.6,
+      "is_new_low": false,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "CNY",
+      "source": "steam-specials",
+      "id": "2358720",
+      "name": "黑神话：悟空",
+      "free": false,
+      "price": 187.6,
+      "initial": 268,
+      "cut": 30,
+      "url": "https://store.steampowered.com/app/2358720/",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2358720/header.jpg"
+    },
+    {
+      "promo_start": null,
       "promo_end": null,
       "tags": [
         "动作",
@@ -2099,7 +2150,7 @@
       "supports_zh": true,
       "lowest_price": 187.6,
       "is_new_low": false,
-      "players_online": 8987,
+      "players_online": 9539,
       "free_kind": null,
       "currency": "CNY",
       "source": "steam",
@@ -2301,54 +2352,6 @@
     },
     {
       "promo_start": null,
-      "promo_end": "2026-12-30T14:59:59.000Z",
-      "tags": [
-        "シミュレーション",
-        "アドベンチャー",
-        "その他"
-      ],
-      "supports_zh": "unknown",
-      "lowest_price": null,
-      "is_new_low": null,
-      "players_online": null,
-      "free_kind": null,
-      "currency": "JPY",
-      "source": "switch",
-      "id": "70010000140489",
-      "name": "Sugardew Island - 島の生活と農園のお店 - Nintendo Switch™ 2 Edition",
-      "price": 1900,
-      "initial": 2714,
-      "cut": 30,
-      "url": "https://store-jp.nintendo.com/list/software/70010000140489.html",
-      "cover": "https://img-eshop.cdn.nintendo.net/i/3ac919710a0ce3be2e8060f213acf0285340e3633c14f40d40ec9c9cfed01f72.jpg",
-      "needs_base": null,
-      "release_date": "2026.12.10",
-      "region": "JP"
-    },
-    {
-      "promo_start": null,
-      "promo_end": "2026-12-30T14:59:59.000Z",
-      "tags": [],
-      "supports_zh": "unknown",
-      "lowest_price": null,
-      "is_new_low": null,
-      "players_online": null,
-      "free_kind": null,
-      "currency": "JPY",
-      "source": "switch",
-      "id": "70070000041442",
-      "name": "Sugardews Island - Nintendo Switch™ 2 Edition - Complete Collection",
-      "price": 2470,
-      "initial": 3529,
-      "cut": 30,
-      "url": "https://store-jp.nintendo.com/list/software/70070000041442.html",
-      "cover": "https://img-eshop.cdn.nintendo.net/i/e8a517d21ac00e53080f275ca428ecf86b2b38c3d86765a91657e9e4c8719746.jpg",
-      "needs_base": null,
-      "release_date": "2026.12.10",
-      "region": "JP"
-    },
-    {
-      "promo_start": null,
       "promo_end": "2027-01-06T14:59:59.000Z",
       "tags": [
         "ロールプレイング",
@@ -2370,31 +2373,6 @@
       "cover": "https://img-eshop.cdn.nintendo.net/i/4b2ca269425854dbb8b80703975f85437bd90daf0f4ef2d10385a64a5494caff.jpg",
       "needs_base": null,
       "release_date": "2026.12.17",
-      "region": "JP"
-    },
-    {
-      "promo_start": null,
-      "promo_end": "2026-12-30T14:59:59.000Z",
-      "tags": [
-        "シミュレーション",
-        "パズル"
-      ],
-      "supports_zh": "unknown",
-      "lowest_price": null,
-      "is_new_low": null,
-      "players_online": null,
-      "free_kind": null,
-      "currency": "JPY",
-      "source": "switch",
-      "id": "70010000130078",
-      "name": "パーセルシミュレーター",
-      "price": 2550,
-      "initial": 3643,
-      "cut": 30,
-      "url": "https://store-jp.nintendo.com/list/software/70010000130078.html",
-      "cover": "https://img-eshop.cdn.nintendo.net/i/689f2fa831c529ccb52e00d4deec72de68863f8d69dd790ccef2e01191f6c265.jpg",
-      "needs_base": null,
-      "release_date": "2026.12.10",
       "region": "JP"
     },
     {
@@ -2735,6 +2713,32 @@
       "cover": "https://img-eshop.cdn.nintendo.net/i/c76d72d212ef0447d6f6545fb07121e542c8d8d341d82058cf653473a107a3a3.jpg",
       "needs_base": null,
       "release_date": "2026.12.17",
+      "region": "JP"
+    },
+    {
+      "promo_start": null,
+      "promo_end": "2027-01-06T14:59:59.000Z",
+      "tags": [
+        "ロールプレイング",
+        "アドベンチャー",
+        "ストラテジー"
+      ],
+      "supports_zh": "unknown",
+      "lowest_price": null,
+      "is_new_low": null,
+      "players_online": null,
+      "free_kind": null,
+      "currency": "JPY",
+      "source": "switch",
+      "id": "70010000142337",
+      "name": "キャットガールファンタジー ～夜の誓い～",
+      "price": 2200,
+      "initial": 2750,
+      "cut": 20,
+      "url": "https://store-jp.nintendo.com/list/software/70010000142337.html",
+      "cover": "https://img-eshop.cdn.nintendo.net/i/70f226cbe13a0d76358fb27668deb8fdcacc1d3a0597660ec19b88b5a4179cd4.jpg",
+      "needs_base": null,
+      "release_date": "2026.12.24",
       "region": "JP"
     },
     {
@@ -3211,7 +3215,7 @@
       "supports_zh": true,
       "lowest_price": null,
       "is_new_low": null,
-      "players_online": 2253,
+      "players_online": 2143,
       "free_kind": "permanent",
       "currency": "CNY",
       "source": "steam",
@@ -3236,11 +3240,6 @@
   "series": {
     "gog:1810099340": [
       [
-        "2026-10-30",
-        3,
-        null
-      ],
-      [
         "2026-10-31",
         3,
         null
@@ -3437,17 +3436,17 @@
       ],
       [
         "2026-12-29",
+        3,
+        null
+      ],
+      [
+        "2026-12-30",
         3,
         null
       ]
     ],
     "gog:1254210921": [
       [
-        "2026-10-30",
-        2,
-        null
-      ],
-      [
         "2026-10-31",
         2,
         null
@@ -3679,17 +3678,17 @@
       ],
       [
         "2026-12-29",
+        2,
+        null
+      ],
+      [
+        "2026-12-30",
         2,
         null
       ]
     ],
     "gog:2137859649": [
       [
-        "2026-10-30",
-        2,
-        null
-      ],
-      [
         "2026-10-31",
         2,
         null
@@ -3901,17 +3900,17 @@
       ],
       [
         "2026-12-29",
+        2,
+        null
+      ],
+      [
+        "2026-12-30",
         2,
         null
       ]
     ],
     "gog:1207667163": [
       [
-        "2026-10-30",
-        2,
-        null
-      ],
-      [
         "2026-10-31",
         2,
         null
@@ -4183,17 +4182,17 @@
       ],
       [
         "2026-12-29",
+        2,
+        null
+      ],
+      [
+        "2026-12-30",
         2,
         null
       ]
     ],
     "gog:1207658958": [
       [
-        "2026-10-30",
-        1,
-        null
-      ],
-      [
         "2026-10-31",
         1,
         null
@@ -4475,17 +4474,17 @@
       ],
       [
         "2026-12-29",
+        1,
+        null
+      ],
+      [
+        "2026-12-30",
         1,
         null
       ]
     ],
     "gog:1462182139": [
       [
-        "2026-10-30",
-        3,
-        null
-      ],
-      [
         "2026-10-31",
         3,
         null
@@ -4712,17 +4711,17 @@
       ],
       [
         "2026-12-29",
+        3,
+        null
+      ],
+      [
+        "2026-12-30",
         3,
         null
       ]
     ],
     "gog:1321737474": [
       [
-        "2026-10-30",
-        2,
-        null
-      ],
-      [
         "2026-10-31",
         2,
         null
@@ -4949,17 +4948,17 @@
       ],
       [
         "2026-12-29",
+        2,
+        null
+      ],
+      [
+        "2026-12-30",
         2,
         null
       ]
     ],
     "gog:1323998332": [
       [
-        "2026-10-30",
-        2,
-        null
-      ],
-      [
         "2026-10-31",
         2,
         null
@@ -5186,17 +5185,17 @@
       ],
       [
         "2026-12-29",
+        2,
+        null
+      ],
+      [
+        "2026-12-30",
         2,
         null
       ]
     ],
     "gog:1091409855": [
       [
-        "2026-10-30",
-        7,
-        null
-      ],
-      [
         "2026-10-31",
         7,
         null
@@ -5428,17 +5427,17 @@
       ],
       [
         "2026-12-29",
+        7,
+        null
+      ],
+      [
+        "2026-12-30",
         7,
         null
       ]
     ],
     "gog:1116827902": [
       [
-        "2026-10-30",
-        5,
-        null
-      ],
-      [
         "2026-10-31",
         5,
         null
@@ -5730,17 +5729,17 @@
       ],
       [
         "2026-12-29",
+        5,
+        null
+      ],
+      [
+        "2026-12-30",
         5,
         null
       ]
     ],
     "gog:1599346921": [
       [
-        "2026-10-30",
-        8,
-        null
-      ],
-      [
         "2026-10-31",
         8,
         null
@@ -6032,17 +6031,17 @@
       ],
       [
         "2026-12-29",
+        8,
+        null
+      ],
+      [
+        "2026-12-30",
         8,
         null
       ]
     ],
     "gog:1170675521": [
       [
-        "2026-10-30",
-        3,
-        null
-      ],
-      [
         "2026-10-31",
         3,
         null
@@ -6331,14 +6330,14 @@
         "2026-12-29",
         3,
         null
+      ],
+      [
+        "2026-12-30",
+        3,
+        null
       ]
     ],
     "gog:1638321975": [
-      [
-        "2026-10-30",
-        5,
-        null
-      ],
       [
         "2026-10-31",
         5,
@@ -6568,14 +6567,14 @@
         "2026-12-29",
         5,
         null
+      ],
+      [
+        "2026-12-30",
+        5,
+        null
       ]
     ],
     "gog:1084856569": [
-      [
-        "2026-10-30",
-        7,
-        null
-      ],
       [
         "2026-10-31",
         7,
@@ -6769,11 +6768,6 @@
     ],
     "gog:1207658897": [
       [
-        "2026-10-30",
-        1,
-        null
-      ],
-      [
         "2026-10-31",
         1,
         null
@@ -6810,11 +6804,6 @@
       ]
     ],
     "gog:1249359495": [
-      [
-        "2026-10-30",
-        5,
-        null
-      ],
       [
         "2026-10-31",
         5,
@@ -6938,11 +6927,6 @@
     ],
     "switch:70050000082474": [
       [
-        "2026-10-30",
-        1239,
-        null
-      ],
-      [
         "2026-10-31",
         1239,
         null
@@ -6969,11 +6953,6 @@
       ]
     ],
     "steam-specials:391220": [
-      [
-        "2026-10-30",
-        14.7,
-        null
-      ],
       [
         "2026-10-31",
         14.7,
@@ -7011,11 +6990,6 @@
       ]
     ],
     "xbox:BNQQ3WVBNZCQ": [
-      [
-        "2026-10-30",
-        3.99,
-        null
-      ],
       [
         "2026-10-31",
         3.99,
@@ -7145,14 +7119,14 @@
         "2026-12-29",
         3.99,
         null
+      ],
+      [
+        "2026-12-30",
+        3.99,
+        null
       ]
     ],
     "xbox:9MW10GX140N1": [
-      [
-        "2026-10-30",
-        11.99,
-        null
-      ],
       [
         "2026-10-31",
         11.99,
@@ -7291,11 +7265,6 @@
     ],
     "switch:70050000081337": [
       [
-        "2026-10-30",
-        655,
-        null
-      ],
-      [
         "2026-10-31",
         655,
         null
@@ -7362,11 +7331,6 @@
       ]
     ],
     "epic:921e40c4c69f4d728914ca2a4f0aa407": [
-      [
-        "2026-10-30",
-        12.4,
-        null
-      ],
       [
         "2026-10-31",
         12.4,
@@ -7575,11 +7539,6 @@
     ],
     "steam-specials:2050650": [
       [
-        "2026-10-30",
-        49.5,
-        null
-      ],
-      [
         "2026-10-31",
         49.5,
         null
@@ -7607,11 +7566,6 @@
     ],
     "steam-specials:264710": [
       [
-        "2026-10-30",
-        37.25,
-        null
-      ],
-      [
         "2026-10-31",
         37.25,
         null
@@ -7628,11 +7582,6 @@
       ]
     ],
     "steam-specials:1326470": [
-      [
-        "2026-10-30",
-        30.24,
-        null
-      ],
       [
         "2026-10-31",
         30.24,
@@ -7702,14 +7651,14 @@
         "2026-12-29",
         29.16,
         null
+      ],
+      [
+        "2026-12-30",
+        29.16,
+        null
       ]
     ],
     "steam-specials:1304930": [
-      [
-        "2026-10-30",
-        40.8,
-        null
-      ],
       [
         "2026-10-31",
         40.8,
@@ -7727,11 +7676,6 @@
       ]
     ],
     "epic:f967cff9761c4198b4e972cfd71e40d7": [
-      [
-        "2026-10-30",
-        11.55,
-        null
-      ],
       [
         "2026-10-31",
         11.55,
@@ -7940,11 +7884,6 @@
     ],
     "xbox:9NH8N0M7CWLN": [
       [
-        "2026-10-30",
-        31.49,
-        null
-      ],
-      [
         "2026-10-31",
         31.49,
         null
@@ -8236,17 +8175,17 @@
       ],
       [
         "2026-12-29",
+        31.49,
+        null
+      ],
+      [
+        "2026-12-30",
         31.49,
         null
       ]
     ],
     "xbox:9PJ15D3RDXMV": [
       [
-        "2026-10-30",
-        41.99,
-        null
-      ],
-      [
         "2026-10-31",
         41.99,
         null
@@ -8538,17 +8477,17 @@
       ],
       [
         "2026-12-29",
+        41.99,
+        null
+      ],
+      [
+        "2026-12-30",
         41.99,
         null
       ]
     ],
     "xbox:9N1WWHGKBX3P": [
       [
-        "2026-10-30",
-        17.49,
-        null
-      ],
-      [
         "2026-10-31",
         17.49,
         null
@@ -8840,17 +8779,17 @@
       ],
       [
         "2026-12-29",
+        12.49,
+        null
+      ],
+      [
+        "2026-12-30",
         12.49,
         null
       ]
     ],
     "xbox:9MWNNM41MB6D": [
       [
-        "2026-10-30",
-        27.99,
-        null
-      ],
-      [
         "2026-10-31",
         27.99,
         null
@@ -9144,68 +9083,14 @@
         "2026-12-29",
         19.99,
         null
-      ]
-    ],
-    "switch:70010000129290": [
-      [
-        "2026-10-30",
-        3990,
-        null
       ],
       [
-        "2026-11-01",
-        3990,
-        null
-      ],
-      [
-        "2026-11-02",
-        3990,
-        null
-      ],
-      [
-        "2026-11-03",
-        3990,
-        null
-      ],
-      [
-        "2026-11-04",
-        3990,
-        null
-      ]
-    ],
-    "switch:70010000129296": [
-      [
-        "2026-10-30",
-        3990,
-        null
-      ],
-      [
-        "2026-11-01",
-        3990,
-        null
-      ],
-      [
-        "2026-11-02",
-        3990,
-        null
-      ],
-      [
-        "2026-11-03",
-        3990,
-        null
-      ],
-      [
-        "2026-11-04",
-        3990,
+        "2026-12-30",
+        19.99,
         null
       ]
     ],
     "switch:70010000120015": [
-      [
-        "2026-10-30",
-        3990,
-        null
-      ],
       [
         "2026-10-31",
         3990,
@@ -9234,11 +9119,6 @@
     ],
     "switch:70010000120043": [
       [
-        "2026-10-30",
-        3990,
-        null
-      ],
-      [
         "2026-10-31",
         3990,
         null
@@ -9265,11 +9145,6 @@
       ]
     ],
     "xbox:9P6ZXP2ZRQCV": [
-      [
-        "2026-10-30",
-        20.24,
-        null
-      ],
       [
         "2026-10-31",
         20.24,
@@ -9371,12 +9246,29 @@
         null
       ]
     ],
-    "steam-specials:3240220": [
+    "switch:70070000041487": [
       [
-        "2026-10-30",
-        74.5,
+        "2026-10-31",
+        2101,
         null
       ],
+      [
+        "2026-11-01",
+        2101,
+        null
+      ],
+      [
+        "2026-11-02",
+        2101,
+        null
+      ],
+      [
+        "2026-11-04",
+        2101,
+        null
+      ]
+    ],
+    "steam-specials:3240220": [
       [
         "2026-10-31",
         74.5,
@@ -9581,14 +9473,14 @@
         "2026-12-29",
         74.5,
         null
+      ],
+      [
+        "2026-12-30",
+        74.5,
+        null
       ]
     ],
     "switch:70010000128653": [
-      [
-        "2026-10-30",
-        7920,
-        null
-      ],
       [
         "2026-10-31",
         7920,
@@ -9612,11 +9504,6 @@
     ],
     "switch:70070000040759": [
       [
-        "2026-10-30",
-        19800,
-        null
-      ],
-      [
         "2026-10-31",
         19800,
         null
@@ -9639,11 +9526,6 @@
     ],
     "switch:70070000040758": [
       [
-        "2026-10-30",
-        12000,
-        null
-      ],
-      [
         "2026-10-31",
         12000,
         null
@@ -9665,11 +9547,6 @@
       ]
     ],
     "xbox:9P0617LN3SF9": [
-      [
-        "2026-10-30",
-        24.46,
-        null
-      ],
       [
         "2026-10-31",
         24.46,
@@ -9823,11 +9700,6 @@
     ],
     "switch:70010000131610": [
       [
-        "2026-10-30",
-        1505,
-        null
-      ],
-      [
         "2026-10-31",
         1505,
         null
@@ -9853,12 +9725,54 @@
         null
       ]
     ],
-    "steam-specials:648800": [
+    "steam-specials:3241660": [
       [
-        "2026-10-30",
-        51.59,
+        "2026-10-31",
+        22.75,
         null
       ],
+      [
+        "2026-11-01",
+        22.75,
+        null
+      ],
+      [
+        "2026-11-03",
+        22.75,
+        null
+      ],
+      [
+        "2026-11-04",
+        22.75,
+        null
+      ],
+      [
+        "2026-11-05",
+        22.75,
+        null
+      ],
+      [
+        "2026-11-06",
+        22.75,
+        null
+      ],
+      [
+        "2026-11-07",
+        22.75,
+        null
+      ],
+      [
+        "2026-11-08",
+        22.75,
+        null
+      ],
+      [
+        "2026-11-09",
+        22.75,
+        null
+      ]
+    ],
+    "steam-specials:648800": [
       [
         "2026-10-31",
         51.59,
@@ -9890,12 +9804,19 @@
         null
       ]
     ],
-    "switch:70010000131540": [
+    "switch:70010000136605": [
       [
-        "2026-10-30",
-        6908,
+        "2026-10-31",
+        990,
         null
       ],
+      [
+        "2026-11-01",
+        990,
+        null
+      ]
+    ],
+    "switch:70010000131540": [
       [
         "2026-10-31",
         6908,
@@ -9952,84 +9873,7 @@
         null
       ]
     ],
-    "steam-specials:3764200": [
-      [
-        "2026-10-30",
-        243.6,
-        null
-      ],
-      [
-        "2026-11-03",
-        243.6,
-        null
-      ],
-      [
-        "2026-12-04",
-        198.36,
-        null
-      ],
-      [
-        "2026-12-05",
-        198.36,
-        null
-      ],
-      [
-        "2026-12-06",
-        198.36,
-        null
-      ],
-      [
-        "2026-12-07",
-        198.36,
-        null
-      ],
-      [
-        "2026-12-08",
-        198.36,
-        null
-      ],
-      [
-        "2026-12-09",
-        198.36,
-        null
-      ],
-      [
-        "2026-12-11",
-        198.36,
-        null
-      ],
-      [
-        "2026-12-12",
-        198.36,
-        null
-      ],
-      [
-        "2026-12-13",
-        198.36,
-        null
-      ],
-      [
-        "2026-12-15",
-        198.36,
-        null
-      ],
-      [
-        "2026-12-16",
-        198.36,
-        null
-      ],
-      [
-        "2026-12-17",
-        198.36,
-        null
-      ]
-    ],
     "switch:70010000125948": [
-      [
-        "2026-10-30",
-        3900,
-        null
-      ],
       [
         "2026-10-31",
         3900,
@@ -10058,11 +9902,6 @@
     ],
     "switch:70070000036269": [
       [
-        "2026-10-30",
-        4300,
-        null
-      ],
-      [
         "2026-10-31",
         4300,
         null
@@ -10090,22 +9929,12 @@
     ],
     "switch:70070000036536": [
       [
-        "2026-10-30",
-        13900,
-        null
-      ],
-      [
         "2026-10-31",
         13900,
         null
       ]
     ],
     "xbox:9P8479BFGDDW": [
-      [
-        "2026-10-30",
-        29.99,
-        null
-      ],
       [
         "2026-10-31",
         29.99,
@@ -10260,14 +10089,14 @@
         "2026-12-29",
         23.99,
         null
+      ],
+      [
+        "2026-12-30",
+        23.99,
+        null
       ]
     ],
     "switch:70010000102604": [
-      [
-        "2026-10-30",
-        4990,
-        null
-      ],
       [
         "2026-10-31",
         4990,
@@ -10356,11 +10185,6 @@
     ],
     "switch:70010000135983": [
       [
-        "2026-10-30",
-        6480,
-        null
-      ],
-      [
         "2026-10-31",
         6480,
         null
@@ -10387,11 +10211,6 @@
       ]
     ],
     "switch:70010000128733": [
-      [
-        "2026-10-30",
-        4380,
-        null
-      ],
       [
         "2026-10-31",
         4380,
@@ -10475,11 +10294,6 @@
     ],
     "xbox:9NBH81H3VB7P": [
       [
-        "2026-10-30",
-        95.99,
-        null
-      ],
-      [
         "2026-10-31",
         95.99,
         null
@@ -10771,17 +10585,17 @@
       ],
       [
         "2026-12-29",
+        95.99,
+        null
+      ],
+      [
+        "2026-12-30",
         95.99,
         null
       ]
     ],
     "xbox:9NN144QSW0T0": [
       [
-        "2026-10-30",
-        39.99,
-        null
-      ],
-      [
         "2026-10-31",
         39.99,
         null
@@ -11075,14 +10889,14 @@
         "2026-12-29",
         24.99,
         null
+      ],
+      [
+        "2026-12-30",
+        24.99,
+        null
       ]
     ],
     "xbox:9N8TRM7F6KGC": [
-      [
-        "2026-10-30",
-        39.99,
-        null
-      ],
       [
         "2026-10-31",
         39.99,
@@ -11316,11 +11130,6 @@
     ],
     "xbox:9PFRG44XZCFJ": [
       [
-        "2026-10-30",
-        47.99,
-        null
-      ],
-      [
         "2026-10-31",
         47.99,
         null
@@ -11553,11 +11362,6 @@
     ],
     "xbox:9P1HX37NMJLT": [
       [
-        "2026-10-30",
-        63.99,
-        null
-      ],
-      [
         "2026-10-31",
         63.99,
         null
@@ -11844,17 +11648,17 @@
       ],
       [
         "2026-12-29",
+        31.99,
+        null
+      ],
+      [
+        "2026-12-30",
         31.99,
         null
       ]
     ],
     "xbox:9MTLKM2DJMZ2": [
       [
-        "2026-10-30",
-        79.99,
-        null
-      ],
-      [
         "2026-10-31",
         79.99,
         null
@@ -12141,17 +11945,17 @@
       ],
       [
         "2026-12-29",
+        39.99,
+        null
+      ],
+      [
+        "2026-12-30",
         39.99,
         null
       ]
     ],
     "xbox:9N4XW3N02MNJ": [
       [
-        "2026-10-30",
-        95.99,
-        null
-      ],
-      [
         "2026-10-31",
         95.99,
         null
@@ -12440,14 +12244,251 @@
         "2026-12-29",
         89.99,
         null
+      ],
+      [
+        "2026-12-30",
+        89.99,
+        null
+      ]
+    ],
+    "xbox:9N423C013B1F": [
+      [
+        "2026-10-31",
+        159.98,
+        null
+      ],
+      [
+        "2026-11-01",
+        159.98,
+        null
+      ],
+      [
+        "2026-11-14",
+        69.99,
+        null
+      ],
+      [
+        "2026-11-15",
+        69.99,
+        null
+      ],
+      [
+        "2026-11-16",
+        69.99,
+        null
+      ],
+      [
+        "2026-11-17",
+        69.99,
+        null
+      ],
+      [
+        "2026-11-18",
+        69.99,
+        null
+      ],
+      [
+        "2026-11-19",
+        69.99,
+        null
+      ],
+      [
+        "2026-11-20",
+        69.99,
+        null
+      ],
+      [
+        "2026-11-21",
+        69.99,
+        null
+      ],
+      [
+        "2026-11-22",
+        69.99,
+        null
+      ],
+      [
+        "2026-11-23",
+        69.99,
+        null
+      ],
+      [
+        "2026-11-24",
+        69.99,
+        null
+      ],
+      [
+        "2026-11-25",
+        69.99,
+        null
+      ],
+      [
+        "2026-11-26",
+        69.99,
+        null
+      ],
+      [
+        "2026-11-27",
+        69.99,
+        null
+      ],
+      [
+        "2026-11-28",
+        69.99,
+        null
+      ],
+      [
+        "2026-11-29",
+        69.99,
+        null
+      ],
+      [
+        "2026-11-30",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-01",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-02",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-04",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-05",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-06",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-07",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-08",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-09",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-10",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-11",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-12",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-13",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-14",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-15",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-16",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-17",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-18",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-19",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-20",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-21",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-22",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-23",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-24",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-26",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-27",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-28",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-29",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-30",
+        69.99,
+        null
       ]
     ],
     "switch:70010000131088": [
-      [
-        "2026-10-30",
-        980,
-        null
-      ],
       [
         "2026-10-31",
         980,
@@ -12511,11 +12552,6 @@
     ],
     "switch:70070000039879": [
       [
-        "2026-10-30",
-        1500,
-        null
-      ],
-      [
         "2026-10-31",
         1500,
         null
@@ -12577,11 +12613,6 @@
       ]
     ],
     "xbox:9NSRWS3C42PP": [
-      [
-        "2026-10-30",
-        31.99,
-        null
-      ],
       [
         "2026-10-31",
         31.99,
@@ -12814,11 +12845,6 @@
       ]
     ],
     "xbox:9PLSBTJB87Q7": [
-      [
-        "2026-10-30",
-        47.99,
-        null
-      ],
       [
         "2026-10-31",
         47.99,
@@ -13056,11 +13082,6 @@
       ]
     ],
     "xbox:9P0SWLC2F1XJ": [
-      [
-        "2026-10-30",
-        79.99,
-        null
-      ],
       [
         "2026-10-31",
         79.99,
@@ -13339,11 +13360,6 @@
     ],
     "xbox:9NJN1MC1X5FK": [
       [
-        "2026-10-30",
-        47.99,
-        null
-      ],
-      [
         "2026-10-31",
         47.99,
         null
@@ -13420,11 +13436,6 @@
       ]
     ],
     "xbox:9NLSQ26HM4X5": [
-      [
-        "2026-10-30",
-        63.99,
-        null
-      ],
       [
         "2026-10-31",
         63.99,
@@ -13543,11 +13554,6 @@
     ],
     "xbox:9PJRSMJ5PSD1": [
       [
-        "2026-10-30",
-        55.99,
-        null
-      ],
-      [
         "2026-10-31",
         55.99,
         null
@@ -13600,11 +13606,6 @@
     ],
     "switch:70010000140286": [
       [
-        "2026-10-30",
-        2200,
-        null
-      ],
-      [
         "2026-10-31",
         2200,
         null
@@ -13632,11 +13633,6 @@
     ],
     "xbox:9NV2Q5P1L5CC": [
       [
-        "2026-10-30",
-        159.99,
-        null
-      ],
-      [
         "2026-10-31",
         159.99,
         null
@@ -13928,17 +13924,17 @@
       ],
       [
         "2026-12-29",
+        139.99,
+        null
+      ],
+      [
+        "2026-12-30",
         139.99,
         null
       ]
     ],
     "xbox:9N7MNF1QC3X4": [
       [
-        "2026-10-30",
-        79.99,
-        null
-      ],
-      [
         "2026-10-31",
         79.99,
         null
@@ -14230,17 +14226,17 @@
       ],
       [
         "2026-12-29",
+        69.99,
+        null
+      ],
+      [
+        "2026-12-30",
         69.99,
         null
       ]
     ],
     "xbox:9N7J4DKK7V15": [
       [
-        "2026-10-30",
-        103.99,
-        null
-      ],
-      [
         "2026-10-31",
         103.99,
         null
@@ -14532,17 +14528,17 @@
       ],
       [
         "2026-12-29",
+        90.99,
+        null
+      ],
+      [
+        "2026-12-30",
         90.99,
         null
       ]
     ],
     "xbox:9MV69L4JSD31": [
       [
-        "2026-10-30",
-        39.99,
-        null
-      ],
-      [
         "2026-10-31",
         39.99,
         null
@@ -14836,14 +14832,14 @@
         "2026-12-29",
         19.99,
         null
+      ],
+      [
+        "2026-12-30",
+        19.99,
+        null
       ]
     ],
     "switch:70010000125542": [
-      [
-        "2026-10-30",
-        1200,
-        null
-      ],
       [
         "2026-10-31",
         1200,
@@ -14911,11 +14907,6 @@
       ]
     ],
     "xbox:BZ271JBBZ9DC": [
-      [
-        "2026-10-30",
-        39.99,
-        null
-      ],
       [
         "2026-10-31",
         39.99,
@@ -15154,11 +15145,6 @@
     ],
     "xbox:9NKD5GJTS6FH": [
       [
-        "2026-10-30",
-        47.99,
-        null
-      ],
-      [
         "2026-10-31",
         47.99,
         null
@@ -15452,14 +15438,14 @@
         "2026-12-29",
         14.99,
         null
+      ],
+      [
+        "2026-12-30",
+        14.99,
+        null
       ]
     ],
     "switch:70010000132572": [
-      [
-        "2026-10-30",
-        1600,
-        null
-      ],
       [
         "2026-10-31",
         1600,
@@ -15522,11 +15508,6 @@
       ]
     ],
     "xbox:9PL9P3QZMRBM": [
-      [
-        "2026-10-30",
-        55.99,
-        null
-      ],
       [
         "2026-10-31",
         55.99,
@@ -15759,11 +15740,6 @@
       ]
     ],
     "xbox:9NF62X1QH3CM": [
-      [
-        "2026-10-30",
-        47.99,
-        null
-      ],
       [
         "2026-10-31",
         47.99,
@@ -16002,11 +15978,6 @@
     ],
     "xbox:9P1MLQ9QR8S8": [
       [
-        "2026-10-30",
-        47.99,
-        null
-      ],
-      [
         "2026-10-31",
         47.99,
         null
@@ -16139,11 +16110,6 @@
     ],
     "xbox:9NFW7GND3WNZ": [
       [
-        "2026-10-30",
-        39.99,
-        null
-      ],
-      [
         "2026-10-31",
         39.99,
         null
@@ -16275,11 +16241,6 @@
       ]
     ],
     "xbox:9P8M6BX9WKVS": [
-      [
-        "2026-10-30",
-        47.99,
-        null
-      ],
       [
         "2026-10-31",
         47.99,
@@ -16559,14 +16520,14 @@
         "2026-12-29",
         8.99,
         null
+      ],
+      [
+        "2026-12-30",
+        8.99,
+        null
       ]
     ],
     "switch:70010000140054": [
-      [
-        "2026-10-30",
-        3700,
-        null
-      ],
       [
         "2026-10-31",
         3700,
@@ -16680,11 +16641,6 @@
     ],
     "switch:70010000140059": [
       [
-        "2026-10-30",
-        3700,
-        null
-      ],
-      [
         "2026-10-31",
         3700,
         null
@@ -16711,11 +16667,6 @@
       ]
     ],
     "switch:70010000136510": [
-      [
-        "2026-10-30",
-        3980,
-        null
-      ],
       [
         "2026-10-31",
         3980,
@@ -16783,11 +16734,6 @@
       ]
     ],
     "switch:70010000126958": [
-      [
-        "2026-10-30",
-        1480,
-        null
-      ],
       [
         "2026-10-31",
         1480,
@@ -16939,19 +16885,7 @@
         null
       ]
     ],
-    "steam-specials:5335510": [
-      [
-        "2026-10-30",
-        30.6,
-        null
-      ]
-    ],
     "switch:70010000129934": [
-      [
-        "2026-10-30",
-        2350,
-        null
-      ],
       [
         "2026-10-31",
         2350,
@@ -16959,11 +16893,6 @@
       ]
     ],
     "switch:70070000041327": [
-      [
-        "2026-10-30",
-        2400,
-        null
-      ],
       [
         "2026-10-31",
         2400,
@@ -17047,11 +16976,6 @@
     ],
     "switch:70050000082160": [
       [
-        "2026-10-30",
-        1500,
-        null
-      ],
-      [
         "2026-10-31",
         1500,
         null
@@ -17078,11 +17002,6 @@
       ]
     ],
     "switch:70010000118760": [
-      [
-        "2026-10-30",
-        3290,
-        null
-      ],
       [
         "2026-10-31",
         3290,
@@ -17316,11 +17235,6 @@
     ],
     "switch:70070000039556": [
       [
-        "2026-10-30",
-        4156,
-        null
-      ],
-      [
         "2026-10-31",
         4156,
         null
@@ -17553,11 +17467,6 @@
     ],
     "switch:70010000137377": [
       [
-        "2026-10-30",
-        350,
-        null
-      ],
-      [
         "2026-10-31",
         350,
         null
@@ -17619,11 +17528,6 @@
       ]
     ],
     "steam-specials:4348910": [
-      [
-        "2026-10-30",
-        49.5,
-        null
-      ],
       [
         "2026-10-31",
         49.5,
@@ -17687,11 +17591,6 @@
     ],
     "switch:70010000130918": [
       [
-        "2026-10-30",
-        1540,
-        null
-      ],
-      [
         "2026-10-31",
         1540,
         null
@@ -17718,11 +17617,6 @@
       ]
     ],
     "switch:70010000140853": [
-      [
-        "2026-10-30",
-        1640,
-        null
-      ],
       [
         "2026-10-31",
         1640,
@@ -17825,11 +17719,6 @@
       ]
     ],
     "switch:70010000131664": [
-      [
-        "2026-10-30",
-        4180,
-        null
-      ],
       [
         "2026-10-31",
         4180,
@@ -18063,11 +17952,6 @@
     ],
     "switch:70010000133039": [
       [
-        "2026-10-30",
-        2600,
-        null
-      ],
-      [
         "2026-10-31",
         2600,
         null
@@ -18155,11 +18039,6 @@
     ],
     "switch:70010000119219": [
       [
-        "2026-10-30",
-        4700,
-        null
-      ],
-      [
         "2026-10-31",
         4700,
         null
@@ -18186,11 +18065,6 @@
       ]
     ],
     "xbox:9MZV840NDMBM": [
-      [
-        "2026-10-30",
-        44.99,
-        null
-      ],
       [
         "2026-10-31",
         44.99,
@@ -18485,14 +18359,71 @@
         "2026-12-29",
         33.49,
         null
+      ],
+      [
+        "2026-12-30",
+        33.49,
+        null
+      ]
+    ],
+    "steam-specials:2223980": [
+      [
+        "2026-10-31",
+        48.6,
+        null
+      ],
+      [
+        "2026-11-01",
+        48.6,
+        null
+      ],
+      [
+        "2026-11-02",
+        48.6,
+        null
+      ],
+      [
+        "2026-11-03",
+        48.6,
+        null
+      ],
+      [
+        "2026-11-04",
+        48.6,
+        null
+      ],
+      [
+        "2026-11-05",
+        48.6,
+        null
+      ],
+      [
+        "2026-11-06",
+        48.6,
+        null
+      ],
+      [
+        "2026-11-07",
+        48.6,
+        null
+      ],
+      [
+        "2026-11-08",
+        48.6,
+        null
+      ],
+      [
+        "2026-11-09",
+        48.6,
+        null
+      ],
+      [
+        "2026-11-10",
+        48.6,
+        null
       ]
     ],
     "switch:70010000125083": [
-      [
-        "2026-10-30",
-        3278,
-        null
-      ],
       [
         "2026-10-31",
         3278,
@@ -18521,11 +18452,6 @@
     ],
     "switch:70070000040446": [
       [
-        "2026-10-30",
-        6578,
-        null
-      ],
-      [
         "2026-10-31",
         6578,
         null
@@ -18552,11 +18478,6 @@
       ]
     ],
     "switch:70010000131049": [
-      [
-        "2026-10-30",
-        2860,
-        null
-      ],
       [
         "2026-10-31",
         2860,
@@ -18589,11 +18510,6 @@
       ]
     ],
     "epic:be5600439b434624802764f704755cde": [
-      [
-        "2026-10-30",
-        169,
-        null
-      ],
       [
         "2026-10-31",
         169,
@@ -18802,11 +18718,6 @@
     ],
     "epic:944b5b5d646d46bc92bc33edfe983d26": [
       [
-        "2026-10-30",
-        108,
-        null
-      ],
-      [
         "2026-10-31",
         108,
         null
@@ -19013,11 +18924,6 @@
       ]
     ],
     "steam:1245620": [
-      [
-        "2026-10-30",
-        298,
-        15218
-      ],
       [
         "2026-10-31",
         298,
@@ -19312,14 +19218,14 @@
         "2026-12-29",
         193.7,
         28661
+      ],
+      [
+        "2026-12-30",
+        193.7,
+        30734
       ]
     ],
     "appstore:1544190466": [
-      [
-        "2026-10-30",
-        6,
-        null
-      ],
       [
         "2026-10-31",
         6,
@@ -19614,14 +19520,14 @@
         "2026-12-29",
         6,
         null
+      ],
+      [
+        "2026-12-30",
+        6,
+        null
       ]
     ],
     "steam:1086940": [
-      [
-        "2026-10-30",
-        268,
-        22241
-      ],
       [
         "2026-10-31",
         268,
@@ -19916,14 +19822,14 @@
         "2026-12-29",
         174.2,
         33032
+      ],
+      [
+        "2026-12-30",
+        174.2,
+        36686
       ]
     ],
     "epic:3be0a0d8479946d78f60d90c9442a0b4": [
-      [
-        "2026-10-30",
-        75,
-        null
-      ],
       [
         "2026-10-31",
         75,
@@ -19956,11 +19862,6 @@
       ]
     ],
     "steam:2358720": [
-      [
-        "2026-10-30",
-        268,
-        9320
-      ],
       [
         "2026-10-31",
         268,
@@ -20255,14 +20156,14 @@
         "2026-12-29",
         187.6,
         8998
+      ],
+      [
+        "2026-12-30",
+        187.6,
+        8987
       ]
     ],
     "appstore:6446614518": [
-      [
-        "2026-10-30",
-        20,
-        null
-      ],
       [
         "2026-10-31",
         20,
@@ -20555,17 +20456,17 @@
       ],
       [
         "2026-12-29",
+        15,
+        null
+      ],
+      [
+        "2026-12-30",
         15,
         null
       ]
     ],
     "appstore:1238778050": [
       [
-        "2026-10-30",
-        24,
-        null
-      ],
-      [
         "2026-10-31",
         24,
         null
@@ -20857,17 +20758,17 @@
       ],
       [
         "2026-12-29",
+        24,
+        null
+      ],
+      [
+        "2026-12-30",
         24,
         null
       ]
     ],
     "appstore:6757729278": [
       [
-        "2026-10-30",
-        12,
-        null
-      ],
-      [
         "2026-10-31",
         12,
         null
@@ -21161,14 +21062,14 @@
         "2026-12-29",
         12,
         null
+      ],
+      [
+        "2026-12-30",
+        12,
+        null
       ]
     ],
     "steam:1091500": [
-      [
-        "2026-10-30",
-        298,
-        88065
-      ],
       [
         "2026-10-31",
         298,
@@ -21463,14 +21364,14 @@
         "2026-12-29",
         89.4,
         36929
+      ],
+      [
+        "2026-12-30",
+        89.4,
+        38125
       ]
     ],
     "epic:4a88d0dc64114b20b67339c74543f859": [
-      [
-        "2026-10-30",
-        12,
-        null
-      ],
       [
         "2026-10-31",
         12,
@@ -21679,11 +21580,6 @@
     ],
     "appstore:1157863540": [
       [
-        "2026-10-30",
-        18,
-        null
-      ],
-      [
         "2026-10-31",
         18,
         null
@@ -21975,17 +21871,17 @@
       ],
       [
         "2026-12-29",
+        12,
+        null
+      ],
+      [
+        "2026-12-30",
         12,
         null
       ]
     ],
     "appstore:6749045841": [
       [
-        "2026-10-30",
-        15,
-        null
-      ],
-      [
         "2026-10-31",
         15,
         null
@@ -22277,17 +22173,17 @@
       ],
       [
         "2026-12-29",
+        15,
+        null
+      ],
+      [
+        "2026-12-30",
         15,
         null
       ]
     ],
     "appstore:1452113719": [
       [
-        "2026-10-30",
-        6,
-        null
-      ],
-      [
         "2026-10-31",
         6,
         null
@@ -22581,14 +22477,14 @@
         "2026-12-29",
         6,
         null
+      ],
+      [
+        "2026-12-30",
+        6,
+        null
       ]
     ],
     "steam:292030": [
-      [
-        "2026-10-30",
-        199,
-        17128
-      ],
       [
         "2026-10-31",
         199,
@@ -22883,14 +22779,14 @@
         "2026-12-29",
         79.6,
         11275
+      ],
+      [
+        "2026-12-30",
+        79.6,
+        11345
       ]
     ],
     "epic:c76046dddcdb43619c33ce0395941033": [
-      [
-        "2026-10-30",
-        31,
-        null
-      ],
       [
         "2026-10-31",
         31,
@@ -23099,11 +22995,6 @@
     ],
     "epic:d3e5b556640144bfa5de2d5d3b283d68": [
       [
-        "2026-10-30",
-        70,
-        null
-      ],
-      [
         "2026-10-31",
         70,
         null
@@ -23310,11 +23201,6 @@
       ]
     ],
     "steam:413150": [
-      [
-        "2026-10-30",
-        48,
-        37470
-      ],
       [
         "2026-10-31",
         48,
@@ -23609,14 +23495,14 @@
         "2026-12-29",
         28.8,
         57030
+      ],
+      [
+        "2026-12-30",
+        28.8,
+        57499
       ]
     ],
     "steam:105600": [
-      [
-        "2026-10-30",
-        42,
-        22294
-      ],
       [
         "2026-10-31",
         42,
@@ -23911,14 +23797,14 @@
         "2026-12-29",
         21,
         30081
+      ],
+      [
+        "2026-12-30",
+        21,
+        31337
       ]
     ],
     "epic:af6b823b8698465f9aedc3bddf2e8686": [
-      [
-        "2026-10-30",
-        53,
-        null
-      ],
       [
         "2026-10-31",
         53,
@@ -24127,11 +24013,6 @@
     ],
     "epic:1f723b00df58467998c4984ca39915ad": [
       [
-        "2026-10-30",
-        60,
-        null
-      ],
-      [
         "2026-10-31",
         60,
         null
@@ -24337,373 +24218,47 @@
         null
       ]
     ],
-    "switch:70070000041487": [
-      [
-        "2026-10-31",
-        2101,
-        null
-      ],
+    "switch:70010000129290": [
       [
         "2026-11-01",
-        2101,
+        3990,
         null
       ],
       [
         "2026-11-02",
-        2101,
-        null
-      ],
-      [
-        "2026-11-04",
-        2101,
-        null
-      ]
-    ],
-    "steam-specials:3241660": [
-      [
-        "2026-10-31",
-        22.75,
-        null
-      ],
-      [
-        "2026-11-01",
-        22.75,
+        3990,
         null
       ],
       [
         "2026-11-03",
-        22.75,
+        3990,
         null
       ],
       [
         "2026-11-04",
-        22.75,
-        null
-      ],
-      [
-        "2026-11-05",
-        22.75,
-        null
-      ],
-      [
-        "2026-11-06",
-        22.75,
-        null
-      ],
-      [
-        "2026-11-07",
-        22.75,
-        null
-      ],
-      [
-        "2026-11-08",
-        22.75,
-        null
-      ],
-      [
-        "2026-11-09",
-        22.75,
+        3990,
         null
       ]
     ],
-    "switch:70010000136605": [
-      [
-        "2026-10-31",
-        990,
-        null
-      ],
+    "switch:70010000129296": [
       [
         "2026-11-01",
-        990,
-        null
-      ]
-    ],
-    "xbox:9N423C013B1F": [
-      [
-        "2026-10-31",
-        159.98,
-        null
-      ],
-      [
-        "2026-11-01",
-        159.98,
-        null
-      ],
-      [
-        "2026-11-14",
-        69.99,
-        null
-      ],
-      [
-        "2026-11-15",
-        69.99,
-        null
-      ],
-      [
-        "2026-11-16",
-        69.99,
-        null
-      ],
-      [
-        "2026-11-17",
-        69.99,
-        null
-      ],
-      [
-        "2026-11-18",
-        69.99,
-        null
-      ],
-      [
-        "2026-11-19",
-        69.99,
-        null
-      ],
-      [
-        "2026-11-20",
-        69.99,
-        null
-      ],
-      [
-        "2026-11-21",
-        69.99,
-        null
-      ],
-      [
-        "2026-11-22",
-        69.99,
-        null
-      ],
-      [
-        "2026-11-23",
-        69.99,
-        null
-      ],
-      [
-        "2026-11-24",
-        69.99,
-        null
-      ],
-      [
-        "2026-11-25",
-        69.99,
-        null
-      ],
-      [
-        "2026-11-26",
-        69.99,
-        null
-      ],
-      [
-        "2026-11-27",
-        69.99,
-        null
-      ],
-      [
-        "2026-11-28",
-        69.99,
-        null
-      ],
-      [
-        "2026-11-29",
-        69.99,
-        null
-      ],
-      [
-        "2026-11-30",
-        69.99,
-        null
-      ],
-      [
-        "2026-12-01",
-        69.99,
-        null
-      ],
-      [
-        "2026-12-02",
-        69.99,
-        null
-      ],
-      [
-        "2026-12-04",
-        69.99,
-        null
-      ],
-      [
-        "2026-12-05",
-        69.99,
-        null
-      ],
-      [
-        "2026-12-06",
-        69.99,
-        null
-      ],
-      [
-        "2026-12-07",
-        69.99,
-        null
-      ],
-      [
-        "2026-12-08",
-        69.99,
-        null
-      ],
-      [
-        "2026-12-09",
-        69.99,
-        null
-      ],
-      [
-        "2026-12-10",
-        69.99,
-        null
-      ],
-      [
-        "2026-12-11",
-        69.99,
-        null
-      ],
-      [
-        "2026-12-12",
-        69.99,
-        null
-      ],
-      [
-        "2026-12-13",
-        69.99,
-        null
-      ],
-      [
-        "2026-12-14",
-        69.99,
-        null
-      ],
-      [
-        "2026-12-15",
-        69.99,
-        null
-      ],
-      [
-        "2026-12-16",
-        69.99,
-        null
-      ],
-      [
-        "2026-12-17",
-        69.99,
-        null
-      ],
-      [
-        "2026-12-18",
-        69.99,
-        null
-      ],
-      [
-        "2026-12-19",
-        69.99,
-        null
-      ],
-      [
-        "2026-12-20",
-        69.99,
-        null
-      ],
-      [
-        "2026-12-21",
-        69.99,
-        null
-      ],
-      [
-        "2026-12-22",
-        69.99,
-        null
-      ],
-      [
-        "2026-12-23",
-        69.99,
-        null
-      ],
-      [
-        "2026-12-24",
-        69.99,
-        null
-      ],
-      [
-        "2026-12-26",
-        69.99,
-        null
-      ],
-      [
-        "2026-12-27",
-        69.99,
-        null
-      ],
-      [
-        "2026-12-28",
-        69.99,
-        null
-      ],
-      [
-        "2026-12-29",
-        69.99,
-        null
-      ]
-    ],
-    "steam-specials:2223980": [
-      [
-        "2026-10-31",
-        48.6,
-        null
-      ],
-      [
-        "2026-11-01",
-        48.6,
+        3990,
         null
       ],
       [
         "2026-11-02",
-        48.6,
+        3990,
         null
       ],
       [
         "2026-11-03",
-        48.6,
+        3990,
         null
       ],
       [
         "2026-11-04",
-        48.6,
-        null
-      ],
-      [
-        "2026-11-05",
-        48.6,
-        null
-      ],
-      [
-        "2026-11-06",
-        48.6,
-        null
-      ],
-      [
-        "2026-11-07",
-        48.6,
-        null
-      ],
-      [
-        "2026-11-08",
-        48.6,
-        null
-      ],
-      [
-        "2026-11-09",
-        48.6,
-        null
-      ],
-      [
-        "2026-11-10",
-        48.6,
+        3990,
         null
       ]
     ],
@@ -24817,6 +24372,73 @@
       [
         "2026-12-15",
         169,
+        null
+      ]
+    ],
+    "steam-specials:3764200": [
+      [
+        "2026-11-03",
+        243.6,
+        null
+      ],
+      [
+        "2026-12-04",
+        198.36,
+        null
+      ],
+      [
+        "2026-12-05",
+        198.36,
+        null
+      ],
+      [
+        "2026-12-06",
+        198.36,
+        null
+      ],
+      [
+        "2026-12-07",
+        198.36,
+        null
+      ],
+      [
+        "2026-12-08",
+        198.36,
+        null
+      ],
+      [
+        "2026-12-09",
+        198.36,
+        null
+      ],
+      [
+        "2026-12-11",
+        198.36,
+        null
+      ],
+      [
+        "2026-12-12",
+        198.36,
+        null
+      ],
+      [
+        "2026-12-13",
+        198.36,
+        null
+      ],
+      [
+        "2026-12-15",
+        198.36,
+        null
+      ],
+      [
+        "2026-12-16",
+        198.36,
+        null
+      ],
+      [
+        "2026-12-17",
+        198.36,
         null
       ]
     ],
@@ -29120,6 +28742,11 @@
         "2026-12-29",
         1,
         null
+      ],
+      [
+        "2026-12-30",
+        1,
+        null
       ]
     ],
     "steam-specials:817628": [
@@ -31227,6 +30854,11 @@
         "2026-12-29",
         39.6,
         null
+      ],
+      [
+        "2026-12-30",
+        39.6,
+        null
       ]
     ],
     "xbox:9N97RC576957": [
@@ -31644,6 +31276,11 @@
         "2026-12-29",
         14.99,
         null
+      ],
+      [
+        "2026-12-30",
+        14.99,
+        null
       ]
     ],
     "xbox:9MVBJ3NX67DS": [
@@ -32031,6 +31668,11 @@
         "2026-12-29",
         69.99,
         null
+      ],
+      [
+        "2026-12-30",
+        69.99,
+        null
       ]
     ],
     "xbox:9NFC7H34D632": [
@@ -32196,6 +31838,11 @@
       ],
       [
         "2026-12-29",
+        21,
+        null
+      ],
+      [
+        "2026-12-30",
         21,
         null
       ]
@@ -32675,6 +32322,11 @@
         "2026-12-29",
         69.75,
         null
+      ],
+      [
+        "2026-12-30",
+        69.75,
+        null
       ]
     ],
     "steam-specials:2001120": [
@@ -32792,6 +32444,11 @@
         "2026-12-29",
         118.8,
         null
+      ],
+      [
+        "2026-12-30",
+        118.8,
+        null
       ]
     ],
     "steam-specials:1086940": [
@@ -32887,6 +32544,11 @@
       ],
       [
         "2026-12-29",
+        174.2,
+        null
+      ],
+      [
+        "2026-12-30",
         174.2,
         null
       ]
@@ -33057,6 +32719,11 @@
         "2026-12-29",
         2,
         null
+      ],
+      [
+        "2026-12-30",
+        2,
+        null
       ]
     ],
     "gog:1313679424": [
@@ -33187,6 +32854,11 @@
       ],
       [
         "2026-12-29",
+        2,
+        null
+      ],
+      [
+        "2026-12-30",
         2,
         null
       ]
@@ -34328,6 +34000,11 @@
       ],
       [
         "2026-12-29",
+        89.4,
+        null
+      ],
+      [
+        "2026-12-30",
         89.4,
         null
       ]
@@ -37001,6 +36678,11 @@
         "2026-12-29",
         2550,
         null
+      ],
+      [
+        "2026-12-30",
+        2550,
+        null
       ]
     ],
     "switch:70010000135330": [
@@ -37159,6 +36841,11 @@
         "2026-12-29",
         4980,
         null
+      ],
+      [
+        "2026-12-30",
+        4980,
+        null
       ]
     ],
     "switch:70070000042179": [
@@ -37261,6 +36948,11 @@
         "2026-12-29",
         5980,
         null
+      ],
+      [
+        "2026-12-30",
+        5980,
+        null
       ]
     ],
     "switch:70010000138873": [
@@ -37361,6 +37053,11 @@
       ],
       [
         "2026-12-29",
+        4980,
+        null
+      ],
+      [
+        "2026-12-30",
         4980,
         null
       ]
@@ -37521,6 +37218,11 @@
         "2026-12-29",
         1,
         null
+      ],
+      [
+        "2026-12-30",
+        1,
+        null
       ]
     ],
     "gog:1922431071": [
@@ -37616,6 +37318,11 @@
       ],
       [
         "2026-12-29",
+        3,
+        null
+      ],
+      [
+        "2026-12-30",
         3,
         null
       ]
@@ -37715,6 +37422,11 @@
         "2026-12-29",
         5,
         null
+      ],
+      [
+        "2026-12-30",
+        5,
+        null
       ]
     ],
     "gog:1613568205": [
@@ -37812,6 +37524,11 @@
         "2026-12-29",
         3,
         null
+      ],
+      [
+        "2026-12-30",
+        3,
+        null
       ]
     ],
     "gog:1497661846": [
@@ -37907,6 +37624,11 @@
       ],
       [
         "2026-12-29",
+        5,
+        null
+      ],
+      [
+        "2026-12-30",
         5,
         null
       ]
@@ -38102,6 +37824,11 @@
         "2026-12-29",
         1900,
         null
+      ],
+      [
+        "2026-12-30",
+        1900,
+        null
       ]
     ],
     "switch:70070000041442": [
@@ -38197,6 +37924,11 @@
       ],
       [
         "2026-12-29",
+        2470,
+        null
+      ],
+      [
+        "2026-12-30",
         2470,
         null
       ]
@@ -38453,6 +38185,11 @@
         "2026-12-29",
         900,
         null
+      ],
+      [
+        "2026-12-30",
+        900,
+        null
       ]
     ],
     "steam-specials:448510": [
@@ -38596,6 +38333,11 @@
         "2026-12-29",
         10980,
         null
+      ],
+      [
+        "2026-12-30",
+        10980,
+        null
       ]
     ],
     "switch:70010000142554": [
@@ -38726,6 +38468,11 @@
         "2026-12-29",
         2800,
         null
+      ],
+      [
+        "2026-12-30",
+        2800,
+        null
       ]
     ],
     "switch:70050000082258": [
@@ -38801,6 +38548,11 @@
       ],
       [
         "2026-12-29",
+        2310,
+        null
+      ],
+      [
+        "2026-12-30",
         2310,
         null
       ]
@@ -38880,6 +38632,11 @@
         "2026-12-29",
         2310,
         null
+      ],
+      [
+        "2026-12-30",
+        2310,
+        null
       ]
     ],
     "switch:70010000133793": [
@@ -38955,6 +38712,11 @@
       ],
       [
         "2026-12-29",
+        8690,
+        null
+      ],
+      [
+        "2026-12-30",
         8690,
         null
       ]
@@ -39233,6 +38995,11 @@
         "2026-12-29",
         2.99,
         null
+      ],
+      [
+        "2026-12-30",
+        2.99,
+        null
       ]
     ],
     "xbox:9P5JQ1XPRGN6": [
@@ -39395,6 +39162,11 @@
         "2026-12-29",
         1640,
         null
+      ],
+      [
+        "2026-12-30",
+        1640,
+        null
       ]
     ],
     "switch:70070000043257": [
@@ -39555,6 +39327,11 @@
       ],
       [
         "2026-12-29",
+        2800,
+        null
+      ],
+      [
+        "2026-12-30",
         2800,
         null
       ]
@@ -39776,6 +39553,11 @@
         "2026-12-29",
         1.99,
         null
+      ],
+      [
+        "2026-12-30",
+        1.99,
+        null
       ]
     ],
     "xbox:9NR0BF9693HC": [
@@ -39865,6 +39647,11 @@
         "2026-12-29",
         4.49,
         null
+      ],
+      [
+        "2026-12-30",
+        4.49,
+        null
       ]
     ],
     "switch:70070000043214": [
@@ -39949,6 +39736,11 @@
       ],
       [
         "2026-12-29",
+        11.99,
+        null
+      ],
+      [
+        "2026-12-30",
         11.99,
         null
       ]
@@ -40075,6 +39867,11 @@
         "2026-12-29",
         24.99,
         null
+      ],
+      [
+        "2026-12-30",
+        24.99,
+        null
       ]
     ],
     "xbox:9NDW00T8MN1Z": [
@@ -40137,6 +39934,11 @@
         "2026-12-29",
         23.09,
         null
+      ],
+      [
+        "2026-12-30",
+        23.09,
+        null
       ]
     ],
     "xbox:9NGKMPB3S10P": [
@@ -40194,6 +39996,11 @@
         "2026-12-29",
         31.49,
         null
+      ],
+      [
+        "2026-12-30",
+        31.49,
+        null
       ]
     ],
     "xbox:9MZ0SR207MG8": [
@@ -40249,6 +40056,11 @@
       ],
       [
         "2026-12-29",
+        19.99,
+        null
+      ],
+      [
+        "2026-12-30",
         19.99,
         null
       ]
@@ -40313,6 +40125,11 @@
         "2026-12-29",
         19.99,
         null
+      ],
+      [
+        "2026-12-30",
+        19.99,
+        null
       ]
     ],
     "switch:70010000098359": [
@@ -40373,6 +40190,11 @@
       ],
       [
         "2026-12-29",
+        5478,
+        null
+      ],
+      [
+        "2026-12-30",
         5478,
         null
       ]
@@ -40437,6 +40259,11 @@
         "2026-12-29",
         34.99,
         null
+      ],
+      [
+        "2026-12-30",
+        34.99,
+        null
       ]
     ],
     "xbox:9N6184JJ7NSG": [
@@ -40497,6 +40324,11 @@
       ],
       [
         "2026-12-29",
+        2.99,
+        null
+      ],
+      [
+        "2026-12-30",
         2.99,
         null
       ]
@@ -40568,6 +40400,11 @@
         "2026-12-29",
         7678,
         null
+      ],
+      [
+        "2026-12-30",
+        7678,
+        null
       ]
     ],
     "xbox:9P7ZBF3S7PSS": [
@@ -40628,6 +40465,11 @@
       ],
       [
         "2026-12-29",
+        35.99,
+        null
+      ],
+      [
+        "2026-12-30",
         35.99,
         null
       ]
@@ -40692,6 +40534,11 @@
         "2026-12-29",
         28.8,
         null
+      ],
+      [
+        "2026-12-30",
+        28.8,
+        null
       ]
     ],
     "steam-specials:1245620": [
@@ -40752,6 +40599,11 @@
       ],
       [
         "2026-12-29",
+        193.7,
+        null
+      ],
+      [
+        "2026-12-30",
         193.7,
         null
       ]
@@ -40833,6 +40685,11 @@
         "2026-12-29",
         18.89,
         null
+      ],
+      [
+        "2026-12-30",
+        18.89,
+        null
       ]
     ],
     "xbox:9N78VXSP217Q": [
@@ -40895,6 +40752,11 @@
         "2026-12-29",
         15.99,
         null
+      ],
+      [
+        "2026-12-30",
+        15.99,
+        null
       ]
     ],
     "xbox:9N3W3PJ8MC47": [
@@ -40955,6 +40817,11 @@
       ],
       [
         "2026-12-29",
+        7.99,
+        null
+      ],
+      [
+        "2026-12-30",
         7.99,
         null
       ]
@@ -41133,6 +41000,11 @@
         "2026-12-29",
         2640,
         null
+      ],
+      [
+        "2026-12-30",
+        2640,
+        null
       ]
     ],
     "xbox:9NM8JC2ZNKMT": [
@@ -41206,6 +41078,11 @@
         "2026-12-29",
         599,
         null
+      ],
+      [
+        "2026-12-30",
+        599,
+        null
       ]
     ],
     "switch:70010000138815": [
@@ -41236,6 +41113,11 @@
       ],
       [
         "2026-12-29",
+        1098,
+        null
+      ],
+      [
+        "2026-12-30",
         1098,
         null
       ]
@@ -41270,6 +41152,11 @@
         "2026-12-29",
         1000,
         null
+      ],
+      [
+        "2026-12-30",
+        1000,
+        null
       ]
     ],
     "switch:70010000114508": [
@@ -41300,6 +41187,11 @@
       ],
       [
         "2026-12-29",
+        3490,
+        null
+      ],
+      [
+        "2026-12-30",
         3490,
         null
       ]
@@ -41334,6 +41226,11 @@
         "2026-12-29",
         1200,
         null
+      ],
+      [
+        "2026-12-30",
+        1200,
+        null
       ]
     ],
     "switch:70010000142414": [
@@ -41364,6 +41261,11 @@
       ],
       [
         "2026-12-29",
+        1499,
+        null
+      ],
+      [
+        "2026-12-30",
         1499,
         null
       ]
@@ -41398,6 +41300,11 @@
         "2026-12-29",
         449,
         null
+      ],
+      [
+        "2026-12-30",
+        449,
+        null
       ]
     ],
     "switch:70010000087788": [
@@ -41428,6 +41335,11 @@
       ],
       [
         "2026-12-29",
+        1179,
+        null
+      ],
+      [
+        "2026-12-30",
         1179,
         null
       ]
@@ -41462,6 +41374,11 @@
         "2026-12-29",
         2300,
         null
+      ],
+      [
+        "2026-12-30",
+        2300,
+        null
       ]
     ],
     "switch:70010000144752": [
@@ -41492,6 +41409,11 @@
       ],
       [
         "2026-12-29",
+        990,
+        null
+      ],
+      [
+        "2026-12-30",
         990,
         null
       ]
@@ -41526,6 +41448,11 @@
         "2026-12-29",
         990,
         null
+      ],
+      [
+        "2026-12-30",
+        990,
+        null
       ]
     ],
     "switch:70010000145423": [
@@ -41556,6 +41483,11 @@
       ],
       [
         "2026-12-29",
+        700,
+        null
+      ],
+      [
+        "2026-12-30",
         700,
         null
       ]
@@ -41590,6 +41522,11 @@
         "2026-12-29",
         1340,
         null
+      ],
+      [
+        "2026-12-30",
+        1340,
+        null
       ]
     ],
     "switch:70010000146378": [
@@ -41620,6 +41557,11 @@
       ],
       [
         "2026-12-29",
+        990,
+        null
+      ],
+      [
+        "2026-12-30",
         990,
         null
       ]
@@ -41654,6 +41596,11 @@
         "2026-12-29",
         2300,
         null
+      ],
+      [
+        "2026-12-30",
+        2300,
+        null
       ]
     ],
     "switch:70010000137240": [
@@ -41684,6 +41631,11 @@
       ],
       [
         "2026-12-29",
+        400,
+        null
+      ],
+      [
+        "2026-12-30",
         400,
         null
       ]
@@ -41718,6 +41670,11 @@
         "2026-12-29",
         3300,
         null
+      ],
+      [
+        "2026-12-30",
+        3300,
+        null
       ]
     ],
     "switch:70010000138714": [
@@ -41748,6 +41705,11 @@
       ],
       [
         "2026-12-29",
+        3960,
+        null
+      ],
+      [
+        "2026-12-30",
         3960,
         null
       ]
@@ -41782,6 +41744,11 @@
         "2026-12-29",
         6490,
         null
+      ],
+      [
+        "2026-12-30",
+        6490,
+        null
       ]
     ],
     "switch:70010000122583": [
@@ -41809,6 +41776,11 @@
         "2026-12-29",
         2999,
         null
+      ],
+      [
+        "2026-12-30",
+        2999,
+        null
       ]
     ],
     "xbox:9MSPCTN183CS": [
@@ -41821,6 +41793,11 @@
     "xbox:9NN5X3GN4K5F": [
       [
         "2026-12-25",
+        9.99,
+        null
+      ],
+      [
+        "2026-12-30",
         9.99,
         null
       ]
@@ -41848,6 +41825,11 @@
       ],
       [
         "2026-12-29",
+        55.99,
+        null
+      ],
+      [
+        "2026-12-30",
         55.99,
         null
       ]
@@ -41882,6 +41864,11 @@
       ],
       [
         "2026-12-29",
+        31.99,
+        null
+      ],
+      [
+        "2026-12-30",
         31.99,
         null
       ]
@@ -41925,6 +41912,11 @@
         "2026-12-29",
         1670,
         null
+      ],
+      [
+        "2026-12-30",
+        1670,
+        null
       ]
     ],
     "switch:70010000136585": [
@@ -41937,11 +41929,21 @@
         "2026-12-29",
         1200,
         null
+      ],
+      [
+        "2026-12-30",
+        1200,
+        null
       ]
     ],
     "switch:70070000043233": [
       [
         "2026-12-29",
+        2191,
+        null
+      ],
+      [
+        "2026-12-30",
         2191,
         null
       ]
